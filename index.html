@@ -8,41 +8,45 @@
 </head>
 <body>
 <header class="topbar">
-  <div class="brand" title="Back to all documents">
+  <div class="brand" data-i18n-title="brandTitle">
     <span class="brand-mark">§</span>
-    <span class="brand-text">Metrical records</span>
+    <span class="brand-text" data-i18n="brand">Metrical records</span>
   </div>
 
   <div class="doc-picker">
-    <button id="prevDoc" class="icon-btn" title="Previous document (Alt+←)">‹</button>
-    <select id="docSelect" aria-label="Choose document"></select>
-    <button id="nextDoc" class="icon-btn" title="Next document (Alt+→)">›</button>
+    <button id="prevDoc" class="icon-btn" data-i18n-title="prevDoc">‹</button>
+    <select id="docSelect" data-i18n-aria="chooseDoc"></select>
+    <button id="nextDoc" class="icon-btn" data-i18n-title="nextDoc">›</button>
   </div>
 
   <div class="spacer"></div>
 
-  <label class="toggle" title="Show every word box on the image">
-    <input type="checkbox" id="showBoxes"><span class="track"></span><span>All boxes</span>
+  <label class="toggle" data-i18n-title="allBoxesTitle">
+    <input type="checkbox" id="showBoxes"><span class="track"></span><span data-i18n="allBoxes">All boxes</span>
   </label>
-  <label class="toggle" title="Raise contrast to make faint ink easier to read">
-    <input type="checkbox" id="enhance"><span class="track"></span><span>Enhance</span>
+  <label class="toggle" data-i18n-title="enhanceTitle">
+    <input type="checkbox" id="enhance"><span class="track"></span><span data-i18n="enhance">Enhance</span>
   </label>
-  <label class="toggle edit-toggle" title="Edit words, boxes, translation and notes (E)">
-    <input type="checkbox" id="editMode"><span class="track"></span><span>Edit mode</span>
+  <label class="toggle edit-toggle" data-i18n-title="editModeTitle">
+    <input type="checkbox" id="editMode"><span class="track"></span><span data-i18n="editMode">Edit mode</span>
   </label>
 
+  <div class="lang-switch" role="group" data-i18n-title="langTitle" data-i18n-aria="langTitle">
+    <button data-lang="en">EN</button><button data-lang="pl">PL</button>
+  </div>
+
   <div class="edit-actions" id="editActions" hidden>
-    <span class="dirty-pill" id="dirtyPill" hidden>Unsaved changes</span>
-    <button id="undoBtn" class="btn ghost" title="Undo (Ctrl+Z)">Undo</button>
-    <button id="discardBtn" class="btn ghost" title="Throw away edits not yet saved to the data file">Discard</button>
-    <button id="saveBtn" class="btn primary" title="Write the data file (Ctrl+S)">Save file</button>
+    <span class="dirty-pill" id="dirtyPill" hidden data-i18n="unsaved">Unsaved changes</span>
+    <button id="undoBtn" class="btn ghost" data-i18n-title="undoTitle" data-i18n="undo">Undo</button>
+    <button id="discardBtn" class="btn ghost" data-i18n-title="discardTitle" data-i18n="discard">Discard</button>
+    <button id="saveBtn" class="btn primary" data-i18n-title="saveTitle" data-i18n="save">Save file</button>
   </div>
 </header>
 
 <main id="home" class="home" hidden>
   <div class="home-inner">
-    <h1>Metrical records</h1>
-    <p class="lede">Pick a record to compare the scan with its transcription. Hover a word on the scan or in the text to see its match.</p>
+    <h1 data-i18n="homeTitle">Metrical records</h1>
+    <p class="lede" data-i18n="homeLede">Pick a record to compare the scan with its transcription. Hover a word on the scan or in the text to see its match.</p>
     <div id="cards" class="cards"></div>
   </div>
 </main>
@@ -58,14 +62,14 @@
       </div>
     </div>
     <div class="zoom-controls">
-      <button class="icon-btn" id="zoomOut" title="Zoom out (−)">−</button>
-      <button class="icon-btn wide" id="zoomFit" title="Fit page (0)">Fit</button>
-      <button class="icon-btn" id="zoomIn" title="Zoom in (+)">+</button>
+      <button class="icon-btn" id="zoomOut" data-i18n-title="zoomOut">−</button>
+      <button class="icon-btn wide" id="zoomFit" data-i18n-title="fitTitle" data-i18n="fit">Fit</button>
+      <button class="icon-btn" id="zoomIn" data-i18n-title="zoomIn">+</button>
     </div>
-    <div class="draw-hint" id="drawHint" hidden>Drag on the scan to draw the new box for <b id="drawWord"></b> · Esc to cancel</div>
+    <div class="draw-hint" id="drawHint" hidden></div>
   </section>
 
-  <div class="splitter" id="splitter" title="Drag to resize"></div>
+  <div class="splitter" id="splitter" data-i18n-title="splitterTitle"></div>
 
   <section class="pane text-pane" id="textPane">
     <div class="doc-head">
@@ -74,58 +78,59 @@
         <div class="doc-meta" id="docMeta"></div>
       </div>
       <nav class="tabs" id="tabs">
-        <button data-tab="transcript" class="active">Transcript</button>
-        <button data-tab="details">Summary &amp; notes</button>
+        <button data-tab="transcript" class="active" data-i18n="tabTranscript">Transcript</button>
+        <button data-tab="details" data-i18n="tabDetails">Summary &amp; notes</button>
       </nav>
     </div>
 
     <div class="tab-body" id="tab-transcript">
-      <div class="local-banner" id="localBanner" hidden>
+      <div class="local-banner" id="localBanner" hidden data-i18n-html="localBanner">
         This document shows edits stored only in this browser. Use <b>Save file</b> in Edit mode to write them to the data file.
       </div>
       <div class="transcript-wrap" id="transcriptWrap">
         <div id="transcript" class="transcript"></div>
       </div>
-      <div class="hsplit" id="hsplit" hidden title="Drag to resize"></div>
+      <div class="hsplit" id="hsplit" hidden data-i18n-title="splitterTitle"></div>
       <div class="translation-wrap" id="translationWrap" hidden>
-        <div class="section-label"><span id="translationLabel">Polish translation</span><span class="hint">hover a word to find its sentence</span></div>
+        <div class="section-label"><span id="translationLabel">Polish translation</span><span class="hint" data-i18n="translationHint">hover a word to find its sentence</span></div>
         <div id="translation" class="translation"></div>
       </div>
     </div>
 
     <div class="tab-body" id="tab-details" hidden>
       <div class="details">
-        <h3>Record summary</h3>
+        <h3 data-i18n="recordSummary">Record summary</h3>
         <dl id="facts" class="facts"></dl>
-        <h3>Transcription notes</h3>
+        <h3 data-i18n="transcriptionNotes">Transcription notes</h3>
         <ul id="notes" class="notes"></ul>
-        <h3>File</h3>
+        <h3 data-i18n="fileHeading">File</h3>
         <dl id="fileInfo" class="facts small"></dl>
       </div>
     </div>
 
-    <footer class="infobar" id="infobar"><span class="muted">Hover a word on the scan or in the transcript.</span></footer>
+    <footer class="infobar" id="infobar"></footer>
   </section>
 </main>
 
 <div class="editor" id="editor" hidden>
   <div class="editor-head">
     <span id="edPos" class="muted"></span>
-    <button class="icon-btn small" id="edClose" title="Close (Esc)">×</button>
+    <button class="icon-btn small" id="edClose" data-i18n-title="close">×</button>
   </div>
   <input id="edText" type="text" spellcheck="false" autocomplete="off">
-  <label class="check"><input type="checkbox" id="edUncertain"> Uncertain reading</label>
-  <textarea id="edNote" rows="2" placeholder="Note (optional): why uncertain, other possible readings…"></textarea>
+  <label class="check"><input type="checkbox" id="edUncertain"> <span data-i18n="uncertainReading">Uncertain reading</span></label>
+  <textarea id="edNote" rows="2" data-i18n-placeholder="notePlaceholder"></textarea>
   <div class="editor-actions">
-    <button class="btn ghost small" id="edRedraw" title="Draw a new box on the scan (B)">Redraw box</button>
-    <button class="btn ghost small" id="edInsert" title="Insert a new word after this one">+ Word after</button>
-    <button class="btn ghost small danger" id="edDelete" title="Delete this word">Delete</button>
+    <button class="btn ghost small" id="edRedraw" data-i18n-title="redrawTitle" data-i18n="redraw">Redraw box</button>
+    <button class="btn ghost small" id="edInsert" data-i18n-title="insertAfterTitle" data-i18n="insertAfter">+ Word after</button>
+    <button class="btn ghost small danger" id="edDelete" data-i18n-title="delTitle" data-i18n="del">Delete</button>
   </div>
-  <div class="editor-foot muted">Enter = apply · Tab / Shift+Tab = next / previous word</div>
+  <div class="editor-foot muted" data-i18n="editorFoot"></div>
 </div>
 
 <div class="toast" id="toast" hidden></div>
 
+<script src="viewer/i18n.js"></script>
 <script src="documents/manifest.js"></script>
 <script src="viewer/app.js"></script>
 </body>

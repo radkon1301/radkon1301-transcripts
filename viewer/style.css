@@ -97,6 +97,14 @@ button { font: inherit; color: inherit; }
 .edit-toggle { padding: 4px 10px; border-radius: 8px; border: 1px dashed transparent; }
 body.editing .edit-toggle { border-color: var(--accent); background: var(--accent-soft); }
 
+.lang-switch { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: #fff; }
+.lang-switch button {
+  border: none; background: none; padding: 5px 10px; font-size: 12.5px; font-weight: 700; letter-spacing: .4px;
+  color: var(--muted); cursor: pointer; transition: background .15s, color .15s;
+}
+.lang-switch button + button { border-left: 1px solid var(--line); }
+.lang-switch button:hover { background: var(--panel-2); }
+.lang-switch button.active { background: var(--accent); color: #fff; }
 .edit-actions { display: flex; align-items: center; gap: 6px; }
 .dirty-pill {
   font-size: 12px; font-weight: 600; color: #8a5a00; background: #fff1c9;

@@ -17,6 +17,7 @@ updates within a minute or two. GitHub Pages sites are public.
 ```
 index.html                 viewer (open by double-click)
 viewer/app.js, style.css   viewer code
+viewer/i18n.js             interface strings, English and Polish
 documents/
   images/<id>.jpeg         renamed scans:  <Firstname>_<Surname>_<birth year>.jpeg
   sources/<id>.txt         first-pass transcription in the source format (below)
@@ -118,6 +119,10 @@ Read and write it with `tools/doclib.py` (`load_doc`, `save_doc`), then run
 - Hovering a word on the scan shows a box and highlights the word in the
   transcript, and also the sentence in the translation. It works the same in reverse.
 - Mouse wheel zooms, drag pans, `0` fits the page. Clicking a transcript word centres it on the scan.
+- The EN | PL switch in the top bar changes the interface language. The strings
+  are in `viewer/i18n.js`; any new UI text must go into both tables. Never
+  translate transcripts, translations, facts, notes or region labels: they are
+  document content.
 - "All boxes" shows every box. "Enhance" raises contrast.
 - **Edit mode** (`E`): click a word to change its text, mark it uncertain, add a
   note, redraw its box (`B`), insert a word after it, or delete it. Tab moves to the next word.

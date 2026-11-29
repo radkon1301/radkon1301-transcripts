@@ -30,12 +30,45 @@
     drawing: false,
     fileHandles: {},
   };
-  const ui = Object.assign({ split: 55, tsplit: 34, showBoxes: false, enhance: false }, readJSON(localStorage.getItem(LS_UI)) || {});
+  const ui = Object.assign({ split: 55, tsplit: 34, showBoxes: false, enhance: false, lang: (navigator.language || "en").toLowerCase().startsWith("pl") ? "pl" : "en" }, readJSON(localStorage.getItem(LS_UI)) || {});
 
   function readJSON(s) { try { return s ? JSON.parse(s) : null; } catch (e) { return null; } }
   function saveUI() { localStorage.setItem(LS_UI, JSON.stringify(ui)); }
   function esc(s) { return String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
-  function langName(l) { return { pl: "Polish", ru: "Russian", la: "Latin", de: "German", uk: "Ukrainian" }[l] || l || "?"; }
+  function strings() { return (window.I18N || {})[ui.lang] || (window.I18N || {}).en || {}; }
+  function t(key, vars) {
+    let s = strings()[key];
+    if (s == null) s = ((window.I18N || {}).en || {})[key];
+    if (s == null) return key;
+    if (vars) s = s.replace(/\{(\w+)\}/g, (m, k) => (vars[k] != null ? vars[k] : m));
+    return s;
+  }
+  function langName(l) { return (strings().langs || {})[l] || l || "?"; }
+
+  // Static interface text in index.html (data-i18n* attributes).
+  function applyStaticText() {
+    document.documentElement.lang = ui.lang;
+    document.querySelectorAll("[data-i18n]").forEach((el) => { el.textContent = t(el.dataset.i18n); });
+    document.querySelectorAll("[data-i18n-html]").forEach((el) => { el.innerHTML = t(el.dataset.i18nHtml); });
+    document.querySelectorAll("[data-i18n-title]").forEach((el) => { el.title = t(el.dataset.i18nTitle); });
+    document.querySelectorAll("[data-i18n-aria]").forEach((el) => { el.setAttribute("aria-label", t(el.dataset.i18nAria)); });
+    document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => { el.placeholder = t(el.dataset.i18nPlaceholder); });
+    document.querySelectorAll(".lang-switch button").forEach((b) => b.classList.toggle("active", b.dataset.lang === ui.lang));
+  }
+
+  function setLang(lang) {
+    if (!(window.I18N || {})[lang]) return;
+    ui.lang = lang;
+    saveUI();
+    applyStaticText();
+    buildPicker();
+    if (state.id && state.doc) {
+      $("docSelect").value = state.id;
+      renderAll();
+      if (state.selected) { const r = refByKey(state.selected); if (r) $("edPos").textContent = t("linePos", { region: r.reg.label || r.reg.id, line: r.li + 1, word: r.wi + 1 }); }
+    } else document.title = t("appTitle");
+    clearHover();
+  }
 
   /* ---------------------------------------------------------------- loading */
 
@@ -126,7 +159,7 @@
     $("docMeta").innerHTML =
       '<span class="badge ' + esc(d.language) + '">' + esc(langName(d.language)) + "</span>" +
       "<span>" + esc(d.script || "") + "</span>" +
-      "<span>· " + total + " words" + (unc ? " · " + unc + " uncertain" : "") + "</span>";
+      "<span>· " + t("words", { n: total }) + (unc ? " · " + t("uncertainCount", { n: unc }) : "") + "</span>";
   }
 
   function renderTranscript() {
@@ -177,7 +210,7 @@
     $("translationWrap").hidden = !has;
     $("hsplit").hidden = !has;
     if (!has) return;
-    $("translationLabel").textContent = langName(tr.language) + " translation";
+    $("translationLabel").textContent = t("translationLabel", { lang: (strings().langsTo || {})[tr.language] || tr.language });
     $("translationWrap").style.flexBasis = ui.tsplit + "%";
     const root = $("translation");
     root.innerHTML = "";
@@ -219,13 +252,13 @@
       li.appendChild(sp);
       notes.appendChild(li);
     });
-    if (!(d.notes || []).length) notes.innerHTML = '<li class="muted">None.</li>';
+    if (!(d.notes || []).length) notes.innerHTML = '<li class="muted">' + esc(t("none")) + '</li>';
     const unc = state.words.filter((r) => r.w.u);
     $("fileInfo").innerHTML =
-      "<dt>Image</dt><dd><code>" + esc(d.image) + "</code></dd>" +
-      "<dt>Data file</dt><dd><code>documents/data/" + esc(d.id) + ".js</code></dd>" +
-      (d.original ? "<dt>Original name</dt><dd><code>" + esc(d.original) + "</code></dd>" : "") +
-      "<dt>Uncertain words</dt><dd>" + (unc.length ? unc.map((r) => esc(r.w.t)).join(", ") : "none") + "</dd>";
+      "<dt>" + t("image") + "</dt><dd><code>" + esc(d.image) + "</code></dd>" +
+      "<dt>" + t("dataFile") + "</dt><dd><code>documents/data/" + esc(d.id) + ".js</code></dd>" +
+      (d.original ? "<dt>" + t("originalName") + "</dt><dd><code>" + esc(d.original) + "</code></dd>" : "") +
+      "<dt>" + t("uncertainWords") + "</dt><dd>" + (unc.length ? unc.map((r) => esc(r.w.t)).join(", ") : t("noneLower")) + "</dd>";
   }
 
   function renderBoxes() {
@@ -289,8 +322,8 @@
     const lineNo = r.li + 1;
     $("infobar").innerHTML =
       '<span class="iw">' + esc(r.w.t || "∅") + "</span>" +
-      '<span class="muted">' + esc(r.reg.label || r.reg.id) + " · line " + lineNo + " · word " + (r.wi + 1) + "</span>" +
-      (r.w.u ? '<span class="tag">uncertain</span>' : "") +
+      '<span class="muted">' + esc(t("linePos", { region: r.reg.label || r.reg.id, line: lineNo, word: r.wi + 1 })) + "</span>" +
+      (r.w.u ? '<span class="tag">' + esc(t("uncertain")) + "</span>" : "") +
       (r.w.n ? '<span class="muted">' + esc(r.w.n) + "</span>" : "");
   }
 
@@ -310,8 +343,7 @@
     document.querySelectorAll(".w.hl").forEach((e) => e.classList.remove("hl"));
     document.querySelectorAll(".tsent.hl").forEach((e) => e.classList.remove("hl"));
     $("infobar").innerHTML = '<span class="muted">' + (state.editing
-      ? "Edit mode: click a word (in the text or on the scan) to change it."
-      : "Hover a word on the scan or in the transcript. Click to jump to it.") + "</span>";
+      ? t("infoEdit") : t("infoView")) + "</span>";
   }
 
   function cssEsc(s) { return String(s).replace(/["\\]/g, "\\$&"); }
@@ -546,11 +578,11 @@
     afterChange();
     if (snapshot() === state.fileJson) state.dirty = false;
     updateDirty();
-    toast("Undone");
+    toast(t("tUndone"));
   }
 
   function discard() {
-    if (!confirm("Discard all edits to this document that are not saved in its data file?")) return;
+    if (!confirm(t("confirmDiscard"))) return;
     localStorage.removeItem(LS_EDITS + state.id);
     state.doc = JSON.parse(state.fileJson);
     state.undo = [];
@@ -559,7 +591,7 @@
     $("localBanner").hidden = true;
     renderAll();
     updateDirty();
-    toast("Edits discarded");
+    toast(t("tDiscarded"));
   }
 
   function fileText(doc) {
@@ -589,7 +621,7 @@
         await w.close();
         state.fileHandles[id] = handle;
         markSaved();
-        toast("Saved " + handle.name + ". Make sure it is documents/data/" + id + ".js.");
+        toast(t("tSaved", { file: handle.name, id }));
         return;
       } catch (e) {
         if (e && e.name === "AbortError") return;
@@ -601,7 +633,7 @@
     a.download = id + ".js";
     document.body.appendChild(a); a.click(); a.remove();
     markSaved();
-    toast("Downloaded " + id + ".js. Move it into documents/data/ and replace the old file.", 7000);
+    toast(t("tDownloaded", { id }), 7000);
   }
 
   function markSaved() {
@@ -622,7 +654,7 @@
     applySelection();
     const ed = $("editor");
     ed.hidden = false;
-    $("edPos").textContent = (r.reg.label || r.reg.id) + " · line " + (r.li + 1) + " · word " + (r.wi + 1);
+    $("edPos").textContent = t("linePos", { region: r.reg.label || r.reg.id, line: r.li + 1, word: r.wi + 1 });
     $("edText").value = r.w.t;
     $("edUncertain").checked = !!r.w.u;
     $("edNote").value = r.w.n || "";
@@ -692,7 +724,7 @@
     const r = refByKey(state.selected);
     state.drawing = true;
     stage.classList.add("drawing");
-    $("drawWord").textContent = r ? (r.w.t || "∅") : "";
+    $("drawHint").innerHTML = t("drawHint", { word: esc(r ? (r.w.t || "∅") : "") });
     $("drawHint").hidden = false;
     $("editor").hidden = true;
     clearHover();
@@ -727,7 +759,7 @@
     }, "insert");
     const nr = refByKey(ri + ":" + li + ":" + (wi + 1));
     openEditor(nr);
-    toast("New word added. Type it, then use Redraw box to place it.");
+    toast(t("tWordAdded"));
   };
   $("edDelete").onclick = () => {
     const r = refByKey(state.selected);
@@ -736,7 +768,7 @@
     $("editor").hidden = true;
     state.selected = null;
     commit(() => { state.doc.regions[ri].lines[li].words.splice(wi, 1); }, "delete");
-    toast("Word deleted (Undo to restore)");
+    toast(t("tWordDeleted"));
   };
 
   // contenteditable fields: translation sentences, facts, notes
@@ -769,14 +801,14 @@
     $("viewer").hidden = true;
     $("home").hidden = false;
     state.id = null;
-    document.title = "Metrical records — transcriptions";
+    document.title = t("appTitle");
     $("docSelect").value = "";
     if (location.hash) history.replaceState(null, "", location.pathname);
   }
 
   function buildPicker() {
     const sel = $("docSelect");
-    sel.innerHTML = '<option value="">— choose a record —</option>' +
+    sel.innerHTML = '<option value="">' + esc(t("chooseRecord")) + "</option>" +
       MANIFEST.map((m) => '<option value="' + esc(m.id) + '">' + esc(m.title) + " · " + esc(langName(m.language)) + "</option>").join("");
     sel.onchange = () => { if (sel.value) location.hash = encodeURIComponent(sel.value); else showHome(); };
     const cards = $("cards");
@@ -790,7 +822,7 @@
       c.onclick = () => { location.hash = encodeURIComponent(m.id); };
       cards.appendChild(c);
     });
-    if (!MANIFEST.length) cards.innerHTML = '<p class="muted">No documents yet. See CLAUDE.md for how to add one.</p>';
+    if (!MANIFEST.length) cards.innerHTML = '<p class="muted">' + esc(t("noDocs")) + "</p>";
   }
 
   function moveDoc(dir) {
@@ -804,7 +836,7 @@
     const id = decodeURIComponent(location.hash.slice(1));
     if (id && MANIFEST.some((m) => m.id === id)) {
       if (id !== state.id) {
-        if (state.editing && state.dirty) toast("Your edits to the previous record are kept in this browser until you save.");
+        if (state.editing && state.dirty) toast(t("tEditsKept"));
         openDoc(id);
       }
     } else showHome();
@@ -880,6 +912,9 @@
   window.addEventListener("resize", () => { if (!$("viewer").hidden) { fit(); fitTranscriptFont(); } });
   window.addEventListener("hashchange", route);
 
+  document.querySelectorAll(".lang-switch button").forEach((b) => { b.onclick = () => setLang(b.dataset.lang); });
+  applyStaticText();
   buildPicker();
   route();
+  clearHover();
 })();
