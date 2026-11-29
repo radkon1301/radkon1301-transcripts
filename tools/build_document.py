@@ -55,7 +55,7 @@ def parse_source(path):
             if line.startswith("@"):
                 key, _, val = line[1:].partition(" ")
                 val = val.strip()
-                if key in ("id", "title", "image", "original", "language", "script"):
+                if key in ("id", "title", "image", "original", "language", "script", "script_pl"):
                     doc[key] = val
                 elif key == "fact":
                     k, _, v = val.partition("=")

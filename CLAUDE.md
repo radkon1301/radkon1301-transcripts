@@ -72,6 +72,7 @@ may have corrected words in the viewer, and those edits live only in the data fi
 @original new_file_2.jpeg
 @language ru                    # pl | ru | la | de | uk
 @script Russian cursive, pre-1918 orthography (ѣ, і, ъ)
+@script_pl rosyjskie pismo odręczne, pisownia sprzed 1918 r.   # shown when the UI is Polish
 @fact Dziecko = Antoni Giej     # key = value, shown in "Summary & notes"
 @note Free-text note.
 
@@ -105,7 +106,7 @@ window.TRANSCRIPTS = window.TRANSCRIPTS || {};
 window.TRANSCRIPTS["<id>"] = { ...JSON... };
 ```
 
-The JSON has the keys `id, title, image, original, language, script, size, facts[{k,v}], notes[],
+The JSON has the keys `id, title, image, original, language, script, script_pl, size, facts[{k,v}], notes[],
 regions[{id,label,x,lines[{y,words[{t,b,u,n,s,g}]}]}], translation{language,
 sentences[{id,text}]}, status`.
 Word keys: `t` text, `b` box `[x,y,w,h]` in image pixels, `u` uncertain,
@@ -115,6 +116,21 @@ Read and write it with `tools/doclib.py` (`load_doc`, `save_doc`), then run
 
 ## Viewer behaviour (for the user)
 
+- **Simple mode** is on by default, because the site has to work for older
+  users. It hides the title and metadata line, line numbers, hints, the info bar,
+  "All boxes" and Edit mode, and it uses larger buttons. Turn it off ("Tryb
+  prosty" / "Simple mode") to reach the editing tools. Keep new advanced
+  controls out of simple mode by giving them `class="advanced"`.
+- A **guided tour** opens the first time a record is opened in simple mode, and
+  again from the **Help / Pomoc** button. The steps are `TOUR` in `viewer/app.js`;
+  the texts are `tour` in `viewer/i18n.js`, in both languages. Write tour texts in
+  plain, friendly language for seniors.
+- **Text size** (A A A) scales the transcript, translation and summary. If the
+  text no longer fits, manuscript lines wrap, with the continuation indented.
+- Clicking or tapping a word *pins* its highlight, so it stays after the mouse
+  moves away. Esc or clicking an empty part of the scan removes it.
+- Original text and translation each take half the height by default.
+
 - Pick a record in the top dropdown (or on the home page). Alt+←/→ moves between records.
 - Hovering a word on the scan shows a box and highlights the word in the
   transcript, and also the sentence in the translation. It works the same in reverse.
@@ -122,7 +138,8 @@ Read and write it with `tools/doclib.py` (`load_doc`, `save_doc`), then run
 - The EN | PL switch in the top bar changes the interface language. The strings
   are in `viewer/i18n.js`; any new UI text must go into both tables. Never
   translate transcripts, translations, facts, notes or region labels: they are
-  document content.
+  document content. Region labels in the data are Polish; their English forms
+  are under `regions` in `viewer/i18n.js`, keyed by region id.
 - "All boxes" shows every box. "Enhance" raises contrast.
 - **Edit mode** (`E`): click a word to change its text, mark it uncertain, add a
   note, redraw its box (`B`), insert a word after it, or delete it. Tab moves to the next word.

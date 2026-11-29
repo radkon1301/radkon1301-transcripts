@@ -21,14 +21,25 @@
 
   <div class="spacer"></div>
 
-  <label class="toggle" data-i18n-title="allBoxesTitle">
-    <input type="checkbox" id="showBoxes"><span class="track"></span><span data-i18n="allBoxes">All boxes</span>
-  </label>
+  <div class="font-size" role="group" data-i18n-aria="textSize">
+    <span class="fs-label" data-i18n="textSize">Text size</span>
+    <button data-fs="0" class="fs0" data-i18n-title="textSmall" data-i18n-aria="textSmall">A</button><button data-fs="1" class="fs1" data-i18n-title="textMedium" data-i18n-aria="textMedium">A</button><button data-fs="2" class="fs2" data-i18n-title="textLarge" data-i18n-aria="textLarge">A</button>
+  </div>
+
   <label class="toggle" data-i18n-title="enhanceTitle">
     <input type="checkbox" id="enhance"><span class="track"></span><span data-i18n="enhance">Enhance</span>
   </label>
-  <label class="toggle edit-toggle" data-i18n-title="editModeTitle">
+  <label class="toggle advanced" data-i18n-title="allBoxesTitle">
+    <input type="checkbox" id="showBoxes"><span class="track"></span><span data-i18n="allBoxes">All boxes</span>
+  </label>
+  <label class="toggle edit-toggle advanced" data-i18n-title="editModeTitle">
     <input type="checkbox" id="editMode"><span class="track"></span><span data-i18n="editMode">Edit mode</span>
+  </label>
+
+  <button class="btn help-btn" id="helpBtn" data-i18n-title="helpTitle"><span class="help-icon" aria-hidden="true">?</span> <span data-i18n="help">Help</span></button>
+
+  <label class="toggle" data-i18n-title="simpleTitle">
+    <input type="checkbox" id="simpleMode"><span class="track"></span><span data-i18n="simple">Simple mode</span>
   </label>
 
   <div class="lang-switch" role="group" data-i18n-title="langTitle" data-i18n-aria="langTitle">
@@ -88,6 +99,7 @@
         This document shows edits stored only in this browser. Use <b>Save file</b> in Edit mode to write them to the data file.
       </div>
       <div class="transcript-wrap" id="transcriptWrap">
+        <div class="section-label" id="originalLabel" hidden></div>
         <div id="transcript" class="transcript"></div>
       </div>
       <div class="hsplit" id="hsplit" hidden data-i18n-title="splitterTitle"></div>
@@ -103,8 +115,10 @@
         <dl id="facts" class="facts"></dl>
         <h3 data-i18n="transcriptionNotes">Transcription notes</h3>
         <ul id="notes" class="notes"></ul>
-        <h3 data-i18n="fileHeading">File</h3>
-        <dl id="fileInfo" class="facts small"></dl>
+        <div class="advanced">
+          <h3 data-i18n="fileHeading">File</h3>
+          <dl id="fileInfo" class="facts small"></dl>
+        </div>
       </div>
     </div>
 
@@ -128,7 +142,22 @@
   <div class="editor-foot muted" data-i18n="editorFoot"></div>
 </div>
 
-<div class="toast" id="toast" hidden></div>
+<div class="toast" id="toast" hidden role="status" aria-live="polite"></div>
+
+<div class="tour" id="tour" hidden>
+  <div class="tour-spot" id="tourSpot"></div>
+  <div class="tour-card" id="tourCard" role="dialog" aria-modal="true" aria-labelledby="tourTitle">
+    <div class="tour-step" id="tourStep"></div>
+    <h3 id="tourTitle"></h3>
+    <p id="tourText"></p>
+    <div class="tour-actions">
+      <button class="btn ghost" id="tourClose" data-i18n="tourClose">Close</button>
+      <span class="spacer"></span>
+      <button class="btn ghost" id="tourBack" data-i18n="tourBack">Back</button>
+      <button class="btn primary" id="tourNext" data-i18n="tourNext">Next</button>
+    </div>
+  </div>
+</div>
 
 <script src="viewer/i18n.js"></script>
 <script src="documents/manifest.js"></script>

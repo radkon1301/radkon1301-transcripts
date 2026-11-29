@@ -8,6 +8,7 @@
 @original new_file_2.jpeg
 @language ru
 @script Russian cursive, pre-1918 orthography (ѣ, і, ъ)
+@script_pl rosyjskie pismo odręczne, pisownia sprzed 1918 r. (ѣ, і, ъ)
 
 @fact Typ aktu = Akt urodzenia i chrztu nr 8 (akta stanu cywilnego, rzymskokatolickie)
 @fact Parafia / miejsce = osada Komarówka (Комарувка)

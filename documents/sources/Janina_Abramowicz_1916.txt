@@ -8,6 +8,7 @@
 @original new_file_1.jpeg
 @language pl
 @script Polish cursive (Latin script)
+@script_pl polskie pismo odręczne (alfabet łaciński)
 
 @fact Typ aktu = Akt urodzenia i chrztu nr 12
 @fact Parafia / miejsce = Komarówka (Podlaska)

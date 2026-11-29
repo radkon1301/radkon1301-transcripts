@@ -313,3 +313,97 @@ code { font-size: 12.5px; background: var(--panel-2); padding: 1px 5px; border-r
   .splitter { display: none; }
   .doc-picker select { min-width: 180px; }
 }
+
+/* ---------- text size control ---------- */
+.font-size {
+  display: inline-flex; align-items: center; gap: 2px;
+  border: 1px solid var(--line); border-radius: 8px; background: #fff; padding: 2px 2px 2px 10px;
+}
+.fs-label { font-size: 13px; color: var(--muted); margin-right: 6px; white-space: nowrap; }
+.font-size button {
+  border: none; background: none; min-width: 32px; height: 30px; border-radius: 6px; cursor: pointer;
+  font-family: var(--serif); font-weight: 700; line-height: 1; color: var(--ink);
+}
+.font-size button:hover { background: var(--panel-2); }
+.font-size .fs0 { font-size: 13px; }
+.font-size .fs1 { font-size: 17px; }
+.font-size .fs2 { font-size: 22px; }
+.font-size button.active { background: var(--accent); color: #fff; }
+
+.help-btn { display: inline-flex; align-items: center; gap: 7px; }
+.help-icon {
+  width: 20px; height: 20px; border-radius: 50%; background: var(--accent); color: #fff;
+  display: inline-grid; place-items: center; font-size: 13px; font-weight: 700;
+}
+
+/* text size applies to the translation, details and the label on the scan */
+.translation { font-size: calc(17px * var(--fscale, 1)); }
+.details .facts, .details .notes { font-size: calc(14.5px * var(--fscale, 1)); }
+.hover-label { font-size: calc(17px * var(--fscale, 1)); }
+.transcript.wrap .tline .words { white-space: normal; }
+.transcript.wrap .tline { line-height: 1.5; margin-bottom: .45em; }
+#originalLabel { margin-bottom: 10px; }
+.w.pinned:not(.hl) { background: var(--hl-soft); box-shadow: 0 0 0 2px var(--hl-soft); }
+
+/* ---------- simple mode ---------- */
+body.simple .advanced { display: none !important; }
+body.simple .doc-head > div:first-child { display: none; }
+body.simple .doc-head { padding-top: 8px; }
+body.simple .tline .ln,
+body.simple .section-label .hint,
+body.simple .translation .tag { display: none; }
+body.simple .tline { gap: 0; }
+body.simple .infobar:not(.has-note) { display: none; }
+body.simple .infobar .pos { display: none; }
+body.simple .infobar { font-size: calc(15px * var(--fscale, 1)); }
+body.simple .infobar .iw { font-size: calc(17px * var(--fscale, 1)); }
+body.simple .box-layer .wbox:not(.sentence):not(.selected) { display: none; }
+body.simple .topbar { gap: 12px; padding: 10px 16px; }
+body.simple .toggle { font-size: 15px; }
+body.simple .toggle .track { width: 38px; height: 22px; border-radius: 12px; }
+body.simple .toggle .track::after { width: 18px; height: 18px; }
+body.simple .toggle input:checked + .track::after { transform: translateX(16px); }
+body.simple .icon-btn { min-width: 40px; height: 40px; font-size: 22px; }
+body.simple .btn { font-size: 15px; padding: 9px 16px; }
+body.simple .doc-picker select { font-size: 15.5px; padding: 10px 34px 10px 12px; }
+body.simple .fs-label { font-size: 14.5px; }
+body.simple .font-size button { min-width: 38px; height: 36px; }
+body.simple .lang-switch button { padding: 9px 12px; font-size: 14px; }
+body.simple .tabs button { font-size: 16.5px; padding: 10px 16px; }
+body.simple .region-label, body.simple .section-label { font-size: 13px; }
+body.simple .zoom-controls { padding: 6px; gap: 6px; right: 18px; bottom: 18px; }
+body.simple .zoom-controls .icon-btn { min-width: 52px; height: 52px; font-size: 26px; }
+body.simple .zoom-controls .icon-btn.wide { font-size: 17px; padding: 0 16px; }
+body.simple .card .card-title { font-size: 19px; }
+body.simple .lede { font-size: 18px; line-height: 1.5; }
+
+/* ---------- guided tour ---------- */
+.tour { position: fixed; inset: 0; z-index: 100; }
+.tour-spot {
+  position: fixed; border-radius: 12px; pointer-events: none;
+  box-shadow: 0 0 0 9999px rgba(20, 14, 8, .62);
+  outline: 4px solid var(--hl); outline-offset: 2px;
+  transition: left .3s ease, top .3s ease, width .3s ease, height .3s ease;
+}
+.tour-spot.none { outline: none; }
+.tour-card {
+  position: fixed; width: min(460px, 92vw); background: #fff; border-radius: 16px;
+  padding: 22px 24px 18px; box-shadow: 0 20px 60px rgba(0, 0, 0, .45);
+}
+.tour-step { font-size: 14px; color: var(--muted); font-weight: 600; }
+.tour-card h3 { font-family: var(--serif); font-size: 25px; margin: 6px 0 10px; }
+.tour-card p { font-size: 18px; line-height: 1.55; margin: 0 0 20px; }
+.tour-actions { display: flex; gap: 8px; align-items: center; }
+.tour-actions .btn { font-size: 16px; padding: 11px 20px; }
+
+/* ---------- accessibility ---------- */
+:focus-visible { outline: 3px solid var(--sel); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+
+/* keep the top bar on one row on common laptop widths */
+.doc-picker select { min-width: 0; width: clamp(200px, 32vw, 520px); }
+@media (max-width: 1560px) { .brand-text { display: none; } }
+/* wrapped manuscript lines: continuation is indented so each original line stays recognisable */
+.transcript.wrap .tline .words { padding-left: 1.4em; text-indent: -1.4em; }

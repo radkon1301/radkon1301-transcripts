@@ -2048,5 +2048,6 @@ window.TRANSCRIPTS["Antoni_Giej_1913"] = {
   "transcription": "checked word by word against 2-3x zoomed crops",
   "boxes": "auto-detected, then checked with tools/overlay.py and hand-corrected",
   "reviewed": true
- }
+ },
+ "script_pl": "rosyjskie pismo odręczne, pisownia sprzed 1918 r. (ѣ, і, ъ)"
 };

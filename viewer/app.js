@@ -30,7 +30,10 @@
     drawing: false,
     fileHandles: {},
   };
-  const ui = Object.assign({ split: 55, tsplit: 34, showBoxes: false, enhance: false, lang: (navigator.language || "en").toLowerCase().startsWith("pl") ? "pl" : "en" }, readJSON(localStorage.getItem(LS_UI)) || {});
+  const ui = Object.assign({ split: 55, tsplit: 50, showBoxes: false, enhance: false, simple: true, fontStep: 0, tourDone: false, v: 2,
+    lang: (navigator.language || "en").toLowerCase().startsWith("pl") ? "pl" : "en" }, readJSON(localStorage.getItem(LS_UI)) || {});
+  if ((ui.v || 1) < 2) { ui.tsplit = 50; ui.simple = true; ui.v = 2; } // settings saved before simple mode existed
+  const FONT_SCALES = [1, 1.25, 1.55];
 
   function readJSON(s) { try { return s ? JSON.parse(s) : null; } catch (e) { return null; } }
   function saveUI() { localStorage.setItem(LS_UI, JSON.stringify(ui)); }
@@ -44,6 +47,7 @@
     return s;
   }
   function langName(l) { return (strings().langs || {})[l] || l || "?"; }
+  function regionLabel(reg) { return (strings().regions || {})[reg.id] || reg.label || reg.id; }
 
   // Static interface text in index.html (data-i18n* attributes).
   function applyStaticText() {
@@ -65,7 +69,8 @@
     if (state.id && state.doc) {
       $("docSelect").value = state.id;
       renderAll();
-      if (state.selected) { const r = refByKey(state.selected); if (r) $("edPos").textContent = t("linePos", { region: r.reg.label || r.reg.id, line: r.li + 1, word: r.wi + 1 }); }
+      if (state.selected) { const r = refByKey(state.selected); if (r) $("edPos").textContent = t("linePos", { region: regionLabel(r.reg), line: r.li + 1, word: r.wi + 1 }); }
+      if (!$("tour").hidden) showTourStep();
     } else document.title = t("appTitle");
     clearHover();
   }
@@ -99,6 +104,7 @@
     state.undo = [];
     state.selected = null;
     state.hover = null;
+    state.pinned = null;
     const local = readJSON(localStorage.getItem(LS_EDITS + id));
     let usingLocal = false;
     if (local && local.json && local.json !== state.fileJson) {
@@ -117,9 +123,13 @@
     document.title = state.doc.title || id;
 
     const img = $("pageImg");
-    img.onload = () => { renderAll(); fit(); };
+    const ready = () => {
+      renderAll(); fit();
+      if (ui.simple && !ui.tourDone && $("tour").hidden) setTimeout(openTour, 450);
+    };
+    img.onload = ready;
     img.src = state.doc.image;
-    if (img.complete && img.naturalWidth) { renderAll(); fit(); }
+    if (img.complete && img.naturalWidth) ready();
     updateDirty();
   }
 
@@ -158,7 +168,7 @@
     const unc = state.words.filter((r) => r.w.u).length;
     $("docMeta").innerHTML =
       '<span class="badge ' + esc(d.language) + '">' + esc(langName(d.language)) + "</span>" +
-      "<span>" + esc(d.script || "") + "</span>" +
+      "<span>" + esc(d["script_" + ui.lang] || d.script || "") + "</span>" +
       "<span>· " + t("words", { n: total }) + (unc ? " · " + t("uncertainCount", { n: unc }) : "") + "</span>";
   }
 
@@ -168,7 +178,7 @@
     state.doc.regions.forEach((reg, ri) => {
       const sec = document.createElement("section");
       sec.className = "region " + reg.id;
-      sec.innerHTML = '<div class="region-label">' + esc(reg.label || reg.id) + "</div>";
+      sec.innerHTML = '<div class="region-label">' + esc(regionLabel(reg)) + "</div>";
       reg.lines.forEach((ln, li) => {
         const row = document.createElement("div");
         row.className = "tline";
@@ -191,16 +201,25 @@
   }
 
   // Keep every manuscript line on one row: shrink the font until the widest
-  // line fits the pane (within 13–20px); wider lines then scroll sideways.
+  // line fits the pane (13–20px), then apply the user's text size. If that is
+  // too big to fit, lines wrap (with a hanging indent) instead of scrolling.
   function fitTranscriptFont() {
+    const scale = FONT_SCALES[ui.fontStep] || 1;
+    document.documentElement.style.setProperty("--fscale", scale);
     const root = $("transcript");
     const wrap = $("transcriptWrap");
     if (!wrap.clientWidth) return;
+    root.classList.remove("wrap");
     root.style.setProperty("--tfs", "20px");
     let widest = 0;
     root.querySelectorAll(".tline .words").forEach((el) => { widest = Math.max(widest, el.scrollWidth); });
-    const avail = wrap.clientWidth - 44 - 36; // padding + line-number gutter
-    const fs = Math.max(13, Math.min(20, Math.floor(20 * avail / Math.max(1, widest) * 10) / 10));
+    const gutter = ui.simple ? 0 : 36; // line numbers are hidden in simple mode
+    const avail = wrap.clientWidth - 44 - gutter;
+    const rawFit = 20 * avail / Math.max(1, widest);
+    let fs = Math.max(13, Math.min(20, rawFit)) * scale;
+    if (ui.simple) fs = Math.max(fs, 16);
+    fs = Math.floor(fs * 10) / 10;
+    root.classList.toggle("wrap", fs > rawFit + 0.05);
     root.style.setProperty("--tfs", fs + "px");
   }
 
@@ -209,7 +228,9 @@
     const has = !!(tr && tr.sentences && tr.sentences.length);
     $("translationWrap").hidden = !has;
     $("hsplit").hidden = !has;
+    $("originalLabel").hidden = !has;
     if (!has) return;
+    $("originalLabel").textContent = t("originalLabel", { lang: langName(state.doc.language) });
     $("translationLabel").textContent = t("translationLabel", { lang: (strings().langsTo || {})[tr.language] || tr.language });
     $("translationWrap").style.flexBasis = ui.tsplit + "%";
     const root = $("translation");
@@ -318,11 +339,12 @@
       const ts = $("translation").querySelector('.tsent[data-sid="' + cssEsc(r.w.s) + '"]');
       if (ts) { ts.classList.add("hl"); scrollIntoViewIfNeeded(ts, $("translationWrap")); }
     }
-    // info bar
+    // info bar (in simple mode it only appears for uncertain words / notes)
     const lineNo = r.li + 1;
+    $("infobar").classList.toggle("has-note", !!(r.w.u || r.w.n));
     $("infobar").innerHTML =
       '<span class="iw">' + esc(r.w.t || "∅") + "</span>" +
-      '<span class="muted">' + esc(t("linePos", { region: r.reg.label || r.reg.id, line: lineNo, word: r.wi + 1 })) + "</span>" +
+      '<span class="muted pos">' + esc(t("linePos", { region: regionLabel(r.reg), line: lineNo, word: r.wi + 1 })) + "</span>" +
       (r.w.u ? '<span class="tag">' + esc(t("uncertain")) + "</span>" : "") +
       (r.w.n ? '<span class="muted">' + esc(r.w.n) + "</span>" : "");
   }
@@ -342,8 +364,20 @@
     const h2 = $("hoverBox2"); if (h2) h2.remove();
     document.querySelectorAll(".w.hl").forEach((e) => e.classList.remove("hl"));
     document.querySelectorAll(".tsent.hl").forEach((e) => e.classList.remove("hl"));
+    $("infobar").classList.remove("has-note");
     $("infobar").innerHTML = '<span class="muted">' + (state.editing
       ? t("infoEdit") : t("infoView")) + "</span>";
+  }
+
+  // Leaving a word: go back to the clicked ("pinned") word, if any.
+  function unhover() {
+    if (state.pinned && refByKey(state.pinned.key) === state.pinned) setHover(state.pinned, null);
+    else { state.pinned = null; clearHover(); }
+  }
+  function pin(r) {
+    state.pinned = r || null;
+    document.querySelectorAll(".w.pinned").forEach((e) => e.classList.remove("pinned"));
+    const sp = spanFor(r); if (sp) sp.classList.add("pinned");
   }
 
   function cssEsc(s) { return String(s).replace(/["\\]/g, "\\$&"); }
@@ -490,12 +524,12 @@
     }
     if (!d.moved) {
       const r = wordAt(toImage(e.clientX, e.clientY));
-      if (!r) return;
-      if (state.editing) openEditor(r);
-      else { const sp = spanFor(r); if (sp) scrollIntoViewIfNeeded(sp, $("transcriptWrap")); }
+      if (state.editing) { if (r) openEditor(r); return; }
+      pin(r);
+      if (r) { state.hover = null; setHover(r, "image"); } else clearHover();
     }
   });
-  stage.addEventListener("pointerleave", () => { if (!drag) clearHover(); });
+  stage.addEventListener("pointerleave", () => { if (!drag) unhover(); });
 
   $("zoomIn").onclick = () => zoomAt(1.3, stage.clientWidth / 2, stage.clientHeight / 2, true);
   $("zoomOut").onclick = () => zoomAt(1 / 1.3, stage.clientWidth / 2, stage.clientHeight / 2, true);
@@ -507,13 +541,14 @@
     const sp = e.target.closest(".w");
     if (sp) setHover(refByKey(sp.dataset.key), "text");
   });
-  $("transcript").addEventListener("mouseleave", () => clearHover());
+  $("transcript").addEventListener("mouseleave", () => unhover());
   $("transcript").addEventListener("click", (e) => {
     const sp = e.target.closest(".w");
     if (!sp) return;
     const r = refByKey(sp.dataset.key);
-    if (state.editing) openEditor(r);
-    else centerOn(r, 1.0);
+    if (state.editing) { openEditor(r); return; }
+    pin(r);
+    centerOn(r, 1.0);
   });
 
   $("translation").addEventListener("mouseover", (e) => {
@@ -530,6 +565,7 @@
   /* -------------------------------------------------------------- edit mode */
 
   function setEditing(on) {
+    if (on && ui.simple) on = false;
     state.editing = on;
     $("editMode").checked = on;
     document.body.classList.toggle("editing", on);
@@ -654,7 +690,7 @@
     applySelection();
     const ed = $("editor");
     ed.hidden = false;
-    $("edPos").textContent = t("linePos", { region: r.reg.label || r.reg.id, line: r.li + 1, word: r.wi + 1 });
+    $("edPos").textContent = t("linePos", { region: regionLabel(r.reg), line: r.li + 1, word: r.wi + 1 });
     $("edText").value = r.w.t;
     $("edUncertain").checked = !!r.w.u;
     $("edNote").value = r.w.n || "";
@@ -809,7 +845,7 @@
   function buildPicker() {
     const sel = $("docSelect");
     sel.innerHTML = '<option value="">' + esc(t("chooseRecord")) + "</option>" +
-      MANIFEST.map((m) => '<option value="' + esc(m.id) + '">' + esc(m.title) + " · " + esc(langName(m.language)) + "</option>").join("");
+      MANIFEST.map((m) => '<option value="' + esc(m.id) + '">' + esc(m.title) + (ui.simple ? "" : " · " + esc(langName(m.language))) + "</option>").join("");
     sel.onchange = () => { if (sel.value) location.hash = encodeURIComponent(sel.value); else showHome(); };
     const cards = $("cards");
     cards.innerHTML = "";
@@ -894,10 +930,20 @@
   })();
 
   document.addEventListener("keydown", (e) => {
+    if (!$("tour").hidden) {
+      if (e.key === "Escape") { e.preventDefault(); closeTour(); }
+      else if (e.key === "ArrowRight") { e.preventDefault(); tourGo(1); }
+      else if (e.key === "ArrowLeft") { e.preventDefault(); tourGo(-1); }
+      return;
+    }
     const typing = e.target.closest && e.target.closest("input, textarea, select, [contenteditable=true]");
     if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "s") { if (state.editing) { e.preventDefault(); save(); } return; }
     if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "z" && !typing) { if (state.editing) { e.preventDefault(); undo(); } return; }
-    if (e.key === "Escape") { if (state.drawing) { stopDrawing(); const r = refByKey(state.selected); if (r) openEditor(r); } return; }
+    if (e.key === "Escape") {
+      if (state.drawing) { stopDrawing(); const r = refByKey(state.selected); if (r) openEditor(r); }
+      else if (state.pinned) { pin(null); clearHover(); }
+      return;
+    }
     if (typing) return;
     if (e.altKey && e.key === "ArrowLeft") { moveDoc(-1); return; }
     if (e.altKey && e.key === "ArrowRight") { moveDoc(1); return; }
@@ -905,14 +951,146 @@
     if (e.key === "+" || e.key === "=") $("zoomIn").click();
     else if (e.key === "-") $("zoomOut").click();
     else if (e.key === "0") fit();
-    else if (e.key.toLowerCase() === "e") setEditing(!state.editing);
+    else if (e.key.toLowerCase() === "e" && !ui.simple) setEditing(!state.editing);
     else if (e.key.toLowerCase() === "b" && state.editing && state.selected) startDrawing();
   });
 
-  window.addEventListener("resize", () => { if (!$("viewer").hidden) { fit(); fitTranscriptFont(); } });
+  window.addEventListener("resize", () => {
+    if (!$("viewer").hidden) { fit(); fitTranscriptFont(); }
+    if (!$("tour").hidden) showTourStep();
+  });
   window.addEventListener("hashchange", route);
 
+  /* ------------------------------------------- simple mode and text size */
+
+  function setSimple(on) {
+    ui.simple = on;
+    saveUI();
+    $("simpleMode").checked = on;
+    document.body.classList.toggle("simple", on);
+    if (on && state.editing) setEditing(false);
+    buildPicker();
+    if (state.id) $("docSelect").value = state.id;
+    fitTranscriptFont();
+    clearHover();
+  }
+  $("simpleMode").onchange = (e) => setSimple(e.target.checked);
+
+  function setFontStep(i) {
+    ui.fontStep = Math.max(0, Math.min(FONT_SCALES.length - 1, i));
+    saveUI();
+    document.querySelectorAll(".font-size button").forEach((b) => {
+      const on = +b.dataset.fs === ui.fontStep;
+      b.classList.toggle("active", on);
+      b.setAttribute("aria-pressed", on ? "true" : "false");
+    });
+    fitTranscriptFont();
+  }
+  document.querySelectorAll(".font-size button").forEach((b) => { b.onclick = () => setFontStep(+b.dataset.fs); });
+
+  /* ------------------------------------------------------------ guided tour */
+
+  const TOUR = [
+    { id: "welcome" },
+    { id: "scan", target: "#imagePane", demo: true },
+    { id: "text", target: "#transcriptWrap", demo: true },
+    { id: "translation", target: "#translationWrap", demo: true, when: () => !$("translationWrap").hidden },
+    { id: "summary", target: '#tabs [data-tab="details"]' },
+    { id: "zoom", target: ".zoom-controls" },
+    { id: "size", target: ".font-size" },
+    { id: "docs", target: ".doc-picker" },
+  ];
+  let tourSteps = [], tourI = 0;
+
+  function demoWord() {
+    const body = state.doc && state.doc.regions.find((r) => r.id === "body");
+    if (!body) return state.words[0] || null;
+    const ri = state.doc.regions.indexOf(body);
+    const cands = state.words.filter((r) => r.ri === ri && r.li >= 2 && r.w.t.length >= 5 && r.w.b);
+    return cands[0] || state.words.find((r) => r.ri === ri) || null;
+  }
+
+  function openTour() {
+    if ($("viewer").hidden) {
+      if (MANIFEST.length) { ui.tourDone = false; location.hash = encodeURIComponent(MANIFEST[0].id); }
+      return;
+    }
+    if (state.editing) setEditing(false);
+    $("tabs").querySelector('[data-tab="transcript"]').click();
+    tourSteps = TOUR.filter((s) => !s.when || s.when());
+    tourI = 0;
+    $("tour").hidden = false;
+    showTourStep();
+  }
+
+  function closeTour() {
+    $("tour").hidden = true;
+    ui.tourDone = true;
+    saveUI();
+    unhover();
+    $("helpBtn").focus();
+  }
+
+  function tourGo(d) {
+    const n = tourI + d;
+    if (n < 0) return;
+    if (n >= tourSteps.length) { closeTour(); return; }
+    tourI = n;
+    showTourStep();
+  }
+
+  function showTourStep() {
+    const st = tourSteps[tourI];
+    if (!st) return;
+    const all = strings().tour || {};
+    const tx = all[st.id] || window.I18N.en.tour[st.id];
+    $("tourStep").textContent = t("tourStepOf", { n: tourI + 1, total: tourSteps.length });
+    $("tourTitle").textContent = tx[0];
+    $("tourText").textContent = tx[1];
+    $("tourBack").hidden = tourI === 0;
+    $("tourNext").textContent = tourI === tourSteps.length - 1 ? t("tourDone") : t("tourNext");
+
+    if (st.demo) { const r = demoWord(); state.hover = null; if (r) setHover(r, "image"); }
+    else clearHover();
+
+    const spot = $("tourSpot"), card = $("tourCard");
+    const W = window.innerWidth, H = window.innerHeight, m = 18;
+    const el = st.target && document.querySelector(st.target);
+    let rc = null;
+    if (el && el.offsetParent !== null) {
+      const b = el.getBoundingClientRect(), pad = 6;
+      rc = { left: Math.max(4, b.left - pad), top: Math.max(4, b.top - pad), right: Math.min(W - 4, b.right + pad), bottom: Math.min(H - 4, b.bottom + pad) };
+      Object.assign(spot.style, { left: rc.left + "px", top: rc.top + "px", width: rc.right - rc.left + "px", height: rc.bottom - rc.top + "px" });
+      spot.classList.remove("none");
+    } else {
+      Object.assign(spot.style, { left: W / 2 + "px", top: H / 2 + "px", width: "0px", height: "0px" });
+      spot.classList.add("none");
+    }
+    const cw = card.offsetWidth, ch = card.offsetHeight;
+    const clampX = (x) => Math.max(m, Math.min(W - cw - m, x));
+    const clampY = (y) => Math.max(m, Math.min(H - ch - m, y));
+    let x = (W - cw) / 2, y = (H - ch) / 2;
+    if (rc) {
+      const cy = clampY((rc.top + rc.bottom) / 2 - ch / 2), cx = clampX((rc.left + rc.right) / 2 - cw / 2);
+      if (rc.bottom + m + ch < H) { x = cx; y = rc.bottom + m; }
+      else if (rc.right + m + cw < W) { x = rc.right + m; y = cy; }
+      else if (rc.left - m - cw > 0) { x = rc.left - m - cw; y = cy; }
+      else if (rc.top - m - ch > 0) { x = cx; y = rc.top - m - ch; }
+    }
+    card.style.left = x + "px";
+    card.style.top = y + "px";
+    $("tourNext").focus();
+  }
+
+  $("tourNext").onclick = () => tourGo(1);
+  $("tourBack").onclick = () => tourGo(-1);
+  $("tourClose").onclick = closeTour;
+  $("helpBtn").onclick = openTour;
+
   document.querySelectorAll(".lang-switch button").forEach((b) => { b.onclick = () => setLang(b.dataset.lang); });
+  document.body.classList.toggle("simple", ui.simple);
+  $("simpleMode").checked = ui.simple;
+  setFontStep(ui.fontStep);
   applyStaticText();
   buildPicker();
   route();
