@@ -135,7 +135,7 @@ Read and write it with `tools/doclib.py` (`load_doc`, `save_doc`), then run
 - Hovering a word on the scan shows a box and highlights the word in the
   transcript, and also the sentence in the translation. It works the same in reverse.
 - Mouse wheel zooms, drag pans, `0` fits the page. Clicking a transcript word centres it on the scan.
-- The EN | PL switch in the top bar changes the interface language. The strings
+- The EN | PL switch in the top bar changes the interface language (Polish is the default). The strings
   are in `viewer/i18n.js`; any new UI text must go into both tables. Never
   translate transcripts, translations, facts, notes or region labels: they are
   document content. Region labels in the data are Polish; their English forms

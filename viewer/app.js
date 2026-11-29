@@ -31,7 +31,7 @@
     fileHandles: {},
   };
   const ui = Object.assign({ split: 55, tsplit: 50, showBoxes: false, enhance: false, simple: true, fontStep: 0, tourDone: false, v: 2,
-    lang: (navigator.language || "en").toLowerCase().startsWith("pl") ? "pl" : "en" }, readJSON(localStorage.getItem(LS_UI)) || {});
+    lang: "pl" }, readJSON(localStorage.getItem(LS_UI)) || {});
   if ((ui.v || 1) < 2) { ui.tsplit = 50; ui.simple = true; ui.v = 2; } // settings saved before simple mode existed
   const FONT_SCALES = [1, 1.25, 1.55];
 
