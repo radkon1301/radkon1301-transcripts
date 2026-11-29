@@ -407,3 +407,27 @@ body.simple .lede { font-size: 18px; line-height: 1.5; }
 @media (max-width: 1560px) { .brand-text { display: none; } }
 /* wrapped manuscript lines: continuation is indented so each original line stays recognisable */
 .transcript.wrap .tline .words { padding-left: 1.4em; text-indent: -1.4em; }
+
+/* ---------- translation / original / both switch ---------- */
+.view-switch-bar { display: flex; align-items: center; gap: 10px; padding: 12px 22px 4px; }
+.vs-label { font-size: 14px; color: var(--muted); font-weight: 600; }
+.view-switch { display: inline-flex; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: #fff; }
+.view-switch button {
+  border: none; background: none; padding: 8px 18px; font-size: 14.5px; font-weight: 600; cursor: pointer; color: var(--ink);
+  transition: background .15s, color .15s;
+}
+.view-switch button + button { border-left: 1px solid var(--line); }
+.view-switch button:hover { background: var(--panel-2); }
+.view-switch button.active { background: var(--accent); color: #fff; }
+body.simple .view-switch button { padding: 10px 22px; font-size: 16px; }
+body.simple .vs-label { font-size: 15px; }
+#tab-transcript.view-translation .transcript-wrap,
+#tab-transcript.view-translation .hsplit,
+#tab-transcript.view-original .translation-wrap,
+#tab-transcript.view-original .hsplit { display: none; }
+#tab-transcript.view-translation .translation-wrap { flex: 1 1 auto !important; background: var(--panel); padding-top: 16px; }
+.translation { font-size: calc(18px * var(--fscale, 1)); }
+body:not(.editing) .translation .tsent { cursor: pointer; }
+/* translation-only view: one sentence per paragraph, easier to follow */
+#tab-transcript.view-translation .translation .tsent { display: block; margin-bottom: .55em; }
+#tab-transcript.view-translation .translation br { display: none; }

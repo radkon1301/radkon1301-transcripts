@@ -129,7 +129,12 @@ Read and write it with `tools/doclib.py` (`load_doc`, `save_doc`), then run
   text no longer fits, manuscript lines wrap, with the continuation indented.
 - Clicking or tapping a word *pins* its highlight, so it stays after the mouse
   moves away. Esc or clicking an empty part of the scan removes it.
-- Original text and translation each take half the height by default.
+- For translated records a **Pokaż: Polski | Rosyjski | Oba** switch sits above
+  the text. The default is the translation only (`ui.textView` = "translation"),
+  shown one sentence per paragraph. The other choices are the original only, or
+  both (half the height each). Clicking a translation sentence zooms the scan to it.
+  The tour adapts: the scan step text depends on the view, and there is an extra
+  "view" step for translated records.
 
 - Pick a record in the top dropdown (or on the home page). Alt+←/→ moves between records.
 - Hovering a word on the scan shows a box and highlights the word in the

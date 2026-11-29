@@ -93,6 +93,12 @@
     </div>
 
     <div class="tab-body" id="tab-transcript">
+      <div class="view-switch-bar" id="viewSwitchBar" hidden>
+        <span class="vs-label" data-i18n="showLabel">Show:</span>
+        <div class="view-switch" id="viewSwitch" role="group" data-i18n-aria="showLabel">
+          <button data-view="translation"></button><button data-view="original"></button><button data-view="both" data-i18n="viewBoth">Both</button>
+        </div>
+      </div>
       <div class="local-banner" id="localBanner" hidden data-i18n-html="localBanner">
         This document shows edits stored only in this browser. Use <b>Save file</b> in Edit mode to write them to the data file.
       </div>

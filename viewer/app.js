@@ -30,7 +30,7 @@
     drawing: false,
     fileHandles: {},
   };
-  const ui = Object.assign({ split: 55, tsplit: 50, showBoxes: false, enhance: false, simple: true, fontStep: 0, tourDone: false, v: 2,
+  const ui = Object.assign({ split: 55, tsplit: 50, showBoxes: false, enhance: false, simple: true, fontStep: 0, tourDone: false, textView: "translation", v: 2,
     lang: "pl" }, readJSON(localStorage.getItem(LS_UI)) || {});
   if ((ui.v || 1) < 2) { ui.tsplit = 50; ui.simple = true; ui.v = 2; } // settings saved before simple mode existed
   const FONT_SCALES = [1, 1.25, 1.55];
@@ -223,16 +223,54 @@
     root.style.setProperty("--tfs", fs + "px");
   }
 
+  function hasTranslation() {
+    const tr = state.doc && state.doc.translation;
+    return !!(tr && tr.sentences && tr.sentences.length);
+  }
+  function cap(s) { return s ? s.charAt(0).toUpperCase() + s.slice(1) : s; }
+  function viewLabel(lang) { return cap(langName(lang)); }
+
+  // Which text the right pane shows for translated documents:
+  // "translation" (default), "original" or "both".
+  function applyTextView() {
+    const v = hasTranslation() ? (ui.textView || "translation") : "original";
+    const tab = $("tab-transcript");
+    ["translation", "original", "both"].forEach((x) => tab.classList.toggle("view-" + x, x === v));
+    $("viewSwitch").querySelectorAll("button").forEach((b) => {
+      const on = b.dataset.view === v;
+      b.classList.toggle("active", on);
+      b.setAttribute("aria-pressed", on ? "true" : "false");
+    });
+    if (v !== "translation") requestAnimationFrame(fitTranscriptFont);
+  }
+  function setTextView(v) {
+    ui.textView = v;
+    saveUI();
+    applyTextView();
+    if (state.hover) { const r = state.hover; state.hover = null; setHover(r, "image"); }
+  }
+
+  // Share the height between original and translation by ui.tsplit (%).
+  function setSplit() {
+    $("translationWrap").style.flex = ui.tsplit + " 1 0px";
+    $("transcriptWrap").style.flex = (100 - ui.tsplit) + " 1 0px";
+  }
+
   function renderTranslation() {
     const tr = state.doc.translation;
     const has = !!(tr && tr.sentences && tr.sentences.length);
     $("translationWrap").hidden = !has;
     $("hsplit").hidden = !has;
     $("originalLabel").hidden = !has;
+    $("viewSwitchBar").hidden = !has;
+    applyTextView();
     if (!has) return;
+    const vb = $("viewSwitch").querySelectorAll("button");
+    vb[0].textContent = viewLabel(tr.language);
+    vb[1].textContent = viewLabel(state.doc.language);
     $("originalLabel").textContent = t("originalLabel", { lang: langName(state.doc.language) });
     $("translationLabel").textContent = t("translationLabel", { lang: (strings().langsTo || {})[tr.language] || tr.language });
-    $("translationWrap").style.flexBasis = ui.tsplit + "%";
+    setSplit();
     const root = $("translation");
     root.innerHTML = "";
     tr.sentences.forEach((s, i) => {
@@ -556,6 +594,16 @@
     document.querySelectorAll(".hl2").forEach((x) => x.classList.remove("hl2"));
     document.querySelectorAll(".wbox.sentence").forEach((x) => x.classList.remove("sentence"));
     if (ts) { ts.classList.add("hl"); sentenceHighlight(ts.dataset.sid, true); }
+  });
+  $("translation").addEventListener("click", (e) => {
+    const ts = e.target.closest(".tsent");
+    if (!ts || state.editing) return;
+    const first = state.words.find((r) => r.w.s === ts.dataset.sid && r.w.b);
+    if (first) centerOn(first, 1.0);
+  });
+  $("viewSwitch").addEventListener("click", (e) => {
+    const b = e.target.closest("button[data-view]");
+    if (b) setTextView(b.dataset.view);
   });
   $("translation").addEventListener("mouseout", (e) => {
     const ts = e.target.closest(".tsent");
@@ -924,7 +972,7 @@
       if (!on) return;
       const r = $("tab-transcript").getBoundingClientRect();
       ui.tsplit = Math.min(75, Math.max(12, ((r.bottom - e.clientY) / r.height) * 100));
-      $("translationWrap").style.flexBasis = ui.tsplit + "%";
+      setSplit();
     });
     sp.addEventListener("pointerup", () => { on = false; sp.classList.remove("dragging"); saveUI(); });
   })();
@@ -992,9 +1040,10 @@
 
   const TOUR = [
     { id: "welcome" },
-    { id: "scan", target: "#imagePane", demo: true },
-    { id: "text", target: "#transcriptWrap", demo: true },
-    { id: "translation", target: "#translationWrap", demo: true, when: () => !$("translationWrap").hidden },
+    { id: "scan", target: "#imagePane", demo: true, key: () => (hasTranslation() && ui.textView === "translation" ? "scanTr" : "scan") },
+    { id: "view", target: "#viewSwitchBar", when: hasTranslation },
+    { id: "text", target: "#transcriptWrap", demo: true, when: () => !hasTranslation() || ui.textView !== "translation" },
+    { id: "translation", target: "#translationWrap", demo: true, when: () => hasTranslation() && ui.textView !== "original" },
     { id: "summary", target: '#tabs [data-tab="details"]' },
     { id: "zoom", target: ".zoom-controls" },
     { id: "size", target: ".font-size" },
@@ -1043,7 +1092,11 @@
     const st = tourSteps[tourI];
     if (!st) return;
     const all = strings().tour || {};
-    const tx = all[st.id] || window.I18N.en.tour[st.id];
+    const key = st.key ? st.key() : st.id;
+    const raw = all[key] || window.I18N.en.tour[key];
+    const vars = hasTranslation()
+      ? { tr: viewLabel(state.doc.translation.language), orig: viewLabel(state.doc.language) } : {};
+    const tx = raw.map((x) => x.replace(/\{(\w+)\}/g, (m, k) => (vars[k] != null ? vars[k] : m)));
     $("tourStep").textContent = t("tourStepOf", { n: tourI + 1, total: tourSteps.length });
     $("tourTitle").textContent = tx[0];
     $("tourText").textContent = tx[1];
