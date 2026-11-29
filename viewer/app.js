@@ -1,0 +1,885 @@
+/* Metrical records viewer.
+ *
+ * Opens straight from disk (file://). Documents are listed in
+ * documents/manifest.js and each one is a script documents/data/<id>.js that
+ * sets window.TRANSCRIPTS[id]. See CLAUDE.md for the data format.
+ *
+ * Edit mode keeps changes in localStorage until "Save file" writes the data
+ * file (File System Access API where available, otherwise a download).
+ */
+(function () {
+  "use strict";
+
+  const $ = (id) => document.getElementById(id);
+  const MANIFEST = window.MANIFEST || [];
+  window.TRANSCRIPTS = window.TRANSCRIPTS || {};
+  const LS_EDITS = "mr-edits:";
+  const LS_UI = "mr-ui";
+
+  const state = {
+    id: null,
+    doc: null,          // working copy
+    fileJson: "",       // JSON of the data file as loaded from disk
+    words: [],          // flat list of word refs
+    hover: null,
+    selected: null,
+    editing: false,
+    dirty: false,
+    undo: [],
+    view: { s: 1, tx: 0, ty: 0 },
+    drawing: false,
+    fileHandles: {},
+  };
+  const ui = Object.assign({ split: 55, tsplit: 34, showBoxes: false, enhance: false }, readJSON(localStorage.getItem(LS_UI)) || {});
+
+  function readJSON(s) { try { return s ? JSON.parse(s) : null; } catch (e) { return null; } }
+  function saveUI() { localStorage.setItem(LS_UI, JSON.stringify(ui)); }
+  function esc(s) { return String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c])); }
+  function langName(l) { return { pl: "Polish", ru: "Russian", la: "Latin", de: "German", uk: "Ukrainian" }[l] || l || "?"; }
+
+  /* ---------------------------------------------------------------- loading */
+
+  function loadScript(src) {
+    return new Promise((resolve, reject) => {
+      const s = document.createElement("script");
+      s.src = src + "?v=" + Date.now();
+      s.onload = () => { s.remove(); resolve(); };
+      s.onerror = () => { s.remove(); reject(new Error("Could not load " + src)); };
+      document.head.appendChild(s);
+    });
+  }
+
+  async function openDoc(id) {
+    const entry = MANIFEST.find((m) => m.id === id);
+    if (!entry) { showHome(); return; }
+    if (state.editing) closeEditor();
+    delete window.TRANSCRIPTS[id];
+    try {
+      await loadScript(entry.data);
+    } catch (e) {
+      toast(e.message);
+      return;
+    }
+    const fileDoc = window.TRANSCRIPTS[id];
+    state.id = id;
+    state.fileJson = JSON.stringify(fileDoc);
+    state.undo = [];
+    state.selected = null;
+    state.hover = null;
+    const local = readJSON(localStorage.getItem(LS_EDITS + id));
+    let usingLocal = false;
+    if (local && local.json && local.json !== state.fileJson) {
+      state.doc = JSON.parse(local.json);
+      usingLocal = true;
+    } else {
+      if (local) localStorage.removeItem(LS_EDITS + id);
+      state.doc = JSON.parse(state.fileJson);
+    }
+    state.dirty = usingLocal && !local.saved;
+    $("localBanner").hidden = !usingLocal;
+    $("home").hidden = true;
+    $("viewer").hidden = false;
+    $("docSelect").value = id;
+    if (location.hash.slice(1) !== id) history.replaceState(null, "", "#" + encodeURIComponent(id));
+    document.title = state.doc.title || id;
+
+    const img = $("pageImg");
+    img.onload = () => { renderAll(); fit(); };
+    img.src = state.doc.image;
+    if (img.complete && img.naturalWidth) { renderAll(); fit(); }
+    updateDirty();
+  }
+
+  function indexWords() {
+    state.words = [];
+    state.doc.regions.forEach((reg, ri) => {
+      reg.lines.forEach((ln, li) => {
+        ln.words.forEach((w, wi) => {
+          state.words.push({ ri, li, wi, w, reg, key: ri + ":" + li + ":" + wi });
+        });
+      });
+    });
+  }
+  function refByKey(key) { return state.words.find((r) => r.key === key) || null; }
+
+  /* -------------------------------------------------------------- rendering */
+
+  function renderAll() {
+    indexWords();
+    renderHeader();
+    renderTranscript();
+    renderTranslation();
+    renderDetails();
+    renderBoxes();
+    if (state.selected) {
+      const r = refByKey(state.selected);
+      if (!r) state.selected = null;
+    }
+    applySelection();
+  }
+
+  function renderHeader() {
+    const d = state.doc;
+    $("docTitle").textContent = d.title || d.id;
+    const total = state.words.length;
+    const unc = state.words.filter((r) => r.w.u).length;
+    $("docMeta").innerHTML =
+      '<span class="badge ' + esc(d.language) + '">' + esc(langName(d.language)) + "</span>" +
+      "<span>" + esc(d.script || "") + "</span>" +
+      "<span>· " + total + " words" + (unc ? " · " + unc + " uncertain" : "") + "</span>";
+  }
+
+  function renderTranscript() {
+    const root = $("transcript");
+    root.innerHTML = "";
+    state.doc.regions.forEach((reg, ri) => {
+      const sec = document.createElement("section");
+      sec.className = "region " + reg.id;
+      sec.innerHTML = '<div class="region-label">' + esc(reg.label || reg.id) + "</div>";
+      reg.lines.forEach((ln, li) => {
+        const row = document.createElement("div");
+        row.className = "tline";
+        row.innerHTML = '<span class="ln">' + (li + 1) + '</span><span class="words"></span>';
+        const wrap = row.lastChild;
+        ln.words.forEach((w, wi) => {
+          const sp = document.createElement("span");
+          sp.className = "w" + (w.u ? " uncertain" : "") + (w.t ? "" : " empty");
+          sp.textContent = w.t;
+          sp.dataset.key = ri + ":" + li + ":" + wi;
+          if (w.n) sp.title = w.n;
+          wrap.appendChild(sp);
+          wrap.appendChild(document.createTextNode(" "));
+        });
+        sec.appendChild(row);
+      });
+      root.appendChild(sec);
+    });
+    fitTranscriptFont();
+  }
+
+  // Keep every manuscript line on one row: shrink the font until the widest
+  // line fits the pane (within 13–20px); wider lines then scroll sideways.
+  function fitTranscriptFont() {
+    const root = $("transcript");
+    const wrap = $("transcriptWrap");
+    if (!wrap.clientWidth) return;
+    root.style.setProperty("--tfs", "20px");
+    let widest = 0;
+    root.querySelectorAll(".tline .words").forEach((el) => { widest = Math.max(widest, el.scrollWidth); });
+    const avail = wrap.clientWidth - 44 - 36; // padding + line-number gutter
+    const fs = Math.max(13, Math.min(20, Math.floor(20 * avail / Math.max(1, widest) * 10) / 10));
+    root.style.setProperty("--tfs", fs + "px");
+  }
+
+  function renderTranslation() {
+    const tr = state.doc.translation;
+    const has = !!(tr && tr.sentences && tr.sentences.length);
+    $("translationWrap").hidden = !has;
+    $("hsplit").hidden = !has;
+    if (!has) return;
+    $("translationLabel").textContent = langName(tr.language) + " translation";
+    $("translationWrap").style.flexBasis = ui.tsplit + "%";
+    const root = $("translation");
+    root.innerHTML = "";
+    tr.sentences.forEach((s, i) => {
+      const sp = document.createElement("span");
+      sp.className = "tsent";
+      sp.dataset.sid = s.id;
+      sp.innerHTML = '<span class="tag">' + esc(s.id) + '</span><span class="ttext"></span> ';
+      const tt = sp.querySelector(".ttext");
+      tt.textContent = s.text;
+      tt.contentEditable = state.editing ? "true" : "false";
+      tt.dataset.idx = i;
+      root.appendChild(sp);
+      if (/^[a-z]/i.test(s.id) && i + 1 < tr.sentences.length) root.appendChild(document.createElement("br"));
+    });
+  }
+
+  function renderDetails() {
+    const d = state.doc;
+    const facts = $("facts");
+    facts.innerHTML = "";
+    (d.facts || []).forEach((f, i) => {
+      const dt = document.createElement("dt");
+      dt.textContent = f.k;
+      const dd = document.createElement("dd");
+      dd.textContent = f.v;
+      dd.dataset.idx = i;
+      dd.contentEditable = state.editing ? "true" : "false";
+      facts.append(dt, dd);
+    });
+    const notes = $("notes");
+    notes.innerHTML = "";
+    (d.notes || []).forEach((n, i) => {
+      const li = document.createElement("li");
+      const sp = document.createElement("span");
+      sp.textContent = n;
+      sp.dataset.idx = i;
+      sp.contentEditable = state.editing ? "true" : "false";
+      li.appendChild(sp);
+      notes.appendChild(li);
+    });
+    if (!(d.notes || []).length) notes.innerHTML = '<li class="muted">None.</li>';
+    const unc = state.words.filter((r) => r.w.u);
+    $("fileInfo").innerHTML =
+      "<dt>Image</dt><dd><code>" + esc(d.image) + "</code></dd>" +
+      "<dt>Data file</dt><dd><code>documents/data/" + esc(d.id) + ".js</code></dd>" +
+      (d.original ? "<dt>Original name</dt><dd><code>" + esc(d.original) + "</code></dd>" : "") +
+      "<dt>Uncertain words</dt><dd>" + (unc.length ? unc.map((r) => esc(r.w.t)).join(", ") : "none") + "</dd>";
+  }
+
+  function renderBoxes() {
+    const layer = $("boxLayer");
+    layer.innerHTML = "";
+    state.words.forEach((r) => {
+      const b = r.w.b;
+      if (!b) return;
+      const el = document.createElement("div");
+      el.className = "wbox" + (r.w.u ? " uncertain" : "");
+      el.dataset.key = r.key;
+      setRect(el, b);
+      layer.appendChild(el);
+    });
+  }
+
+  function setRect(el, b) {
+    el.style.left = b[0] + "px";
+    el.style.top = b[1] + "px";
+    el.style.width = b[2] + "px";
+    el.style.height = b[3] + "px";
+  }
+
+  /* ------------------------------------------------------------ hover links */
+
+  function partnerOf(r) {
+    if (!r || r.w.g == null) return null;
+    return state.words.find((o) => o !== r && o.w.g === r.w.g && o.ri === r.ri) || null;
+  }
+
+  function spanFor(r) { return r ? $("transcript").querySelector('.w[data-key="' + r.key + '"]') : null; }
+
+  function setHover(r, source) {
+    if (r === state.hover) return;
+    clearHover();
+    state.hover = r;
+    if (!r) return;
+    const partner = partnerOf(r);
+    // image
+    showHoverBox($("hoverBox"), r, true);
+    if (partner && partner.w.b) {
+      const hb2 = document.createElement("div");
+      hb2.className = "hover-box second";
+      hb2.id = "hoverBox2";
+      setRect(hb2, partner.w.b);
+      $("layer").appendChild(hb2);
+    }
+    // transcript
+    [r, partner].forEach((x) => { const sp = spanFor(x); if (sp) sp.classList.add("hl"); });
+    if (source === "image") {
+      const sp = spanFor(r);
+      if (sp) scrollIntoViewIfNeeded(sp, $("transcriptWrap"));
+    }
+    if (source === "text") ensureBoxVisible(r);
+    // translation sentence
+    if (r.w.s != null) {
+      const ts = $("translation").querySelector('.tsent[data-sid="' + cssEsc(r.w.s) + '"]');
+      if (ts) { ts.classList.add("hl"); scrollIntoViewIfNeeded(ts, $("translationWrap")); }
+    }
+    // info bar
+    const lineNo = r.li + 1;
+    $("infobar").innerHTML =
+      '<span class="iw">' + esc(r.w.t || "∅") + "</span>" +
+      '<span class="muted">' + esc(r.reg.label || r.reg.id) + " · line " + lineNo + " · word " + (r.wi + 1) + "</span>" +
+      (r.w.u ? '<span class="tag">uncertain</span>' : "") +
+      (r.w.n ? '<span class="muted">' + esc(r.w.n) + "</span>" : "");
+  }
+
+  function showHoverBox(el, r) {
+    if (!r.w.b) { el.hidden = true; return; }
+    setRect(el, r.w.b);
+    $("hoverLabel").innerHTML = esc(r.w.t || "∅") + (r.w.u ? '<span class="q">?</span>' : "");
+    el.hidden = false;
+    // restart pop animation
+    el.style.animation = "none"; void el.offsetWidth; el.style.animation = "";
+  }
+
+  function clearHover() {
+    state.hover = null;
+    $("hoverBox").hidden = true;
+    const h2 = $("hoverBox2"); if (h2) h2.remove();
+    document.querySelectorAll(".w.hl").forEach((e) => e.classList.remove("hl"));
+    document.querySelectorAll(".tsent.hl").forEach((e) => e.classList.remove("hl"));
+    $("infobar").innerHTML = '<span class="muted">' + (state.editing
+      ? "Edit mode: click a word (in the text or on the scan) to change it."
+      : "Hover a word on the scan or in the transcript. Click to jump to it.") + "</span>";
+  }
+
+  function cssEsc(s) { return String(s).replace(/["\\]/g, "\\$&"); }
+
+  function scrollIntoViewIfNeeded(el, container) {
+    const c = container.getBoundingClientRect();
+    const e = el.getBoundingClientRect();
+    const pad = 30;
+    if (e.top < c.top + pad || e.bottom > c.bottom - pad) {
+      container.scrollTo({ top: container.scrollTop + (e.top - c.top) - c.height / 2 + e.height / 2, behavior: "smooth" });
+    }
+  }
+
+  function sentenceHighlight(sid, on) {
+    state.words.forEach((r) => {
+      if (r.w.s !== sid) return;
+      const sp = spanFor(r); if (sp) sp.classList.toggle("hl2", on);
+      const bx = $("boxLayer").querySelector('.wbox[data-key="' + r.key + '"]');
+      if (bx) bx.classList.toggle("sentence", on);
+    });
+  }
+
+  /* --------------------------------------------------------- image pan/zoom */
+
+  const stage = $("stage");
+  const layerEl = $("layer");
+
+  function applyView(animate) {
+    const v = state.view;
+    layerEl.style.transition = animate ? "transform .35s cubic-bezier(.2,.7,.2,1)" : "none";
+    layerEl.style.transform = "translate(" + v.tx + "px," + v.ty + "px) scale(" + v.s + ")";
+    layerEl.style.setProperty("--inv", (1 / v.s).toFixed(4));
+  }
+
+  function fit() {
+    const img = $("pageImg");
+    if (!img.naturalWidth) return;
+    const W = stage.clientWidth, H = stage.clientHeight;
+    const s = Math.min(W / img.naturalWidth, H / img.naturalHeight) * 0.97;
+    state.view = { s, tx: (W - img.naturalWidth * s) / 2, ty: (H - img.naturalHeight * s) / 2 };
+    applyView(true);
+  }
+
+  function zoomAt(factor, cx, cy, animate) {
+    const v = state.view;
+    const ns = Math.min(8, Math.max(0.1, v.s * factor));
+    const k = ns / v.s;
+    v.tx = cx - (cx - v.tx) * k;
+    v.ty = cy - (cy - v.ty) * k;
+    v.s = ns;
+    applyView(animate);
+  }
+
+  function toImage(clientX, clientY) {
+    const r = stage.getBoundingClientRect();
+    const v = state.view;
+    return { x: (clientX - r.left - v.tx) / v.s, y: (clientY - r.top - v.ty) / v.s };
+  }
+
+  function wordAt(p) {
+    let best = null, area = Infinity;
+    for (const r of state.words) {
+      const b = r.w.b;
+      if (!b) continue;
+      if (p.x >= b[0] && p.x <= b[0] + b[2] && p.y >= b[1] && p.y <= b[1] + b[3]) {
+        const a = b[2] * b[3];
+        if (a < area) { area = a; best = r; }
+      }
+    }
+    return best;
+  }
+
+  function centerOn(r, minScale) {
+    if (!r || !r.w.b) return;
+    const b = r.w.b, v = state.view;
+    if (minScale && v.s < minScale) v.s = minScale;
+    v.tx = stage.clientWidth / 2 - (b[0] + b[2] / 2) * v.s;
+    v.ty = stage.clientHeight / 2 - (b[1] + b[3] / 2) * v.s;
+    applyView(true);
+  }
+
+  function ensureBoxVisible(r) {
+    if (!r.w.b) return;
+    const b = r.w.b, v = state.view;
+    const x0 = b[0] * v.s + v.tx, y0 = b[1] * v.s + v.ty;
+    const x1 = x0 + b[2] * v.s, y1 = y0 + b[3] * v.s;
+    if (x1 < 20 || y1 < 20 || x0 > stage.clientWidth - 20 || y0 > stage.clientHeight - 20) centerOn(r);
+  }
+
+  stage.addEventListener("wheel", (e) => {
+    e.preventDefault();
+    const r = stage.getBoundingClientRect();
+    const f = Math.exp(-e.deltaY * (e.deltaMode === 1 ? 0.05 : 0.0016));
+    zoomAt(f, e.clientX - r.left, e.clientY - r.top, false);
+  }, { passive: false });
+
+  let drag = null;
+  stage.addEventListener("pointerdown", (e) => {
+    if (e.button !== 0) return;
+    stage.setPointerCapture(e.pointerId);
+    if (state.drawing) {
+      const p = toImage(e.clientX, e.clientY);
+      drag = { mode: "draw", x0: p.x, y0: p.y };
+      const db = $("drawBox");
+      setRect(db, [p.x, p.y, 0, 0]);
+      db.hidden = false;
+      return;
+    }
+    drag = { mode: "pan", sx: e.clientX, sy: e.clientY, tx: state.view.tx, ty: state.view.ty, moved: false };
+  });
+  stage.addEventListener("pointermove", (e) => {
+    if (drag && drag.mode === "pan") {
+      const dx = e.clientX - drag.sx, dy = e.clientY - drag.sy;
+      if (!drag.moved && Math.hypot(dx, dy) > 4) { drag.moved = true; stage.classList.add("panning"); clearHover(); }
+      if (drag.moved) {
+        state.view.tx = drag.tx + dx; state.view.ty = drag.ty + dy;
+        applyView(false);
+      }
+      return;
+    }
+    if (drag && drag.mode === "draw") {
+      const p = toImage(e.clientX, e.clientY);
+      setRect($("drawBox"), [Math.min(p.x, drag.x0), Math.min(p.y, drag.y0), Math.abs(p.x - drag.x0), Math.abs(p.y - drag.y0)]);
+      return;
+    }
+    if (state.drawing) return;
+    setHover(wordAt(toImage(e.clientX, e.clientY)), "image");
+  });
+  stage.addEventListener("pointerup", (e) => {
+    if (!drag) return;
+    const d = drag; drag = null;
+    stage.classList.remove("panning");
+    if (d.mode === "draw") {
+      $("drawBox").hidden = true;
+      const p = toImage(e.clientX, e.clientY);
+      const box = [Math.min(p.x, d.x0), Math.min(p.y, d.y0), Math.abs(p.x - d.x0), Math.abs(p.y - d.y0)].map(Math.round);
+      stopDrawing();
+      if (box[2] > 4 && box[3] > 4 && state.selected) {
+        const key = state.selected;
+        commit(() => { refByKey(key).w.b = box; }, "box");
+        openEditor(refByKey(key));
+      }
+      return;
+    }
+    if (!d.moved) {
+      const r = wordAt(toImage(e.clientX, e.clientY));
+      if (!r) return;
+      if (state.editing) openEditor(r);
+      else { const sp = spanFor(r); if (sp) scrollIntoViewIfNeeded(sp, $("transcriptWrap")); }
+    }
+  });
+  stage.addEventListener("pointerleave", () => { if (!drag) clearHover(); });
+
+  $("zoomIn").onclick = () => zoomAt(1.3, stage.clientWidth / 2, stage.clientHeight / 2, true);
+  $("zoomOut").onclick = () => zoomAt(1 / 1.3, stage.clientWidth / 2, stage.clientHeight / 2, true);
+  $("zoomFit").onclick = fit;
+
+  /* ------------------------------------------------------ transcript events */
+
+  $("transcript").addEventListener("mouseover", (e) => {
+    const sp = e.target.closest(".w");
+    if (sp) setHover(refByKey(sp.dataset.key), "text");
+  });
+  $("transcript").addEventListener("mouseleave", () => clearHover());
+  $("transcript").addEventListener("click", (e) => {
+    const sp = e.target.closest(".w");
+    if (!sp) return;
+    const r = refByKey(sp.dataset.key);
+    if (state.editing) openEditor(r);
+    else centerOn(r, 1.0);
+  });
+
+  $("translation").addEventListener("mouseover", (e) => {
+    const ts = e.target.closest(".tsent");
+    document.querySelectorAll(".hl2").forEach((x) => x.classList.remove("hl2"));
+    document.querySelectorAll(".wbox.sentence").forEach((x) => x.classList.remove("sentence"));
+    if (ts) { ts.classList.add("hl"); sentenceHighlight(ts.dataset.sid, true); }
+  });
+  $("translation").addEventListener("mouseout", (e) => {
+    const ts = e.target.closest(".tsent");
+    if (ts && !ts.contains(e.relatedTarget)) { ts.classList.remove("hl"); sentenceHighlight(ts.dataset.sid, false); }
+  });
+
+  /* -------------------------------------------------------------- edit mode */
+
+  function setEditing(on) {
+    state.editing = on;
+    $("editMode").checked = on;
+    document.body.classList.toggle("editing", on);
+    $("editActions").hidden = !on;
+    if (!on) { closeEditor(); stopDrawing(); }
+    if (state.doc) { renderTranslation(); renderDetails(); }
+    clearHover();
+    updateDirty();
+  }
+
+  function snapshot() { return JSON.stringify(state.doc); }
+
+  function commit(mutate, what) {
+    state.undo.push(snapshot());
+    if (state.undo.length > 200) state.undo.shift();
+    mutate();
+    afterChange();
+  }
+
+  function afterChange() {
+    state.dirty = true;
+    const json = snapshot();
+    if (json === state.fileJson) {
+      localStorage.removeItem(LS_EDITS + state.id);
+      state.dirty = false;
+    } else {
+      localStorage.setItem(LS_EDITS + state.id, JSON.stringify({ json, base: state.fileJson, at: new Date().toISOString(), saved: false }));
+    }
+    $("localBanner").hidden = !state.dirty && !localStorage.getItem(LS_EDITS + state.id);
+    const keepHover = state.hover && state.hover.key;
+    renderAll();
+    if (keepHover) state.hover = null;
+    updateDirty();
+  }
+
+  function updateDirty() {
+    $("dirtyPill").hidden = !state.dirty;
+    $("undoBtn").disabled = !state.undo.length;
+    $("discardBtn").disabled = !state.dirty && !localStorage.getItem(LS_EDITS + (state.id || ""));
+  }
+
+  function undo() {
+    if (!state.undo.length) return;
+    state.doc = JSON.parse(state.undo.pop());
+    closeEditor();
+    afterChange();
+    if (snapshot() === state.fileJson) state.dirty = false;
+    updateDirty();
+    toast("Undone");
+  }
+
+  function discard() {
+    if (!confirm("Discard all edits to this document that are not saved in its data file?")) return;
+    localStorage.removeItem(LS_EDITS + state.id);
+    state.doc = JSON.parse(state.fileJson);
+    state.undo = [];
+    state.dirty = false;
+    closeEditor();
+    $("localBanner").hidden = true;
+    renderAll();
+    updateDirty();
+    toast("Edits discarded");
+  }
+
+  function fileText(doc) {
+    return "// Transcript data for " + doc.id + ".\n" +
+      "// Source of truth for this document. Edited by index.html (Edit mode -> Save)\n" +
+      "// and by tools/*.py. Keep it valid JSON after the '=' sign.\n" +
+      "window.TRANSCRIPTS = window.TRANSCRIPTS || {};\n" +
+      "window.TRANSCRIPTS[" + JSON.stringify(doc.id) + "] = " + JSON.stringify(doc, null, 1) + ";\n";
+  }
+
+  async function save() {
+    if (!state.doc) return;
+    commitOpenEditor();
+    const text = fileText(state.doc);
+    const id = state.id;
+    if (window.showSaveFilePicker) {
+      try {
+        let handle = state.fileHandles[id];
+        if (!handle) {
+          handle = await window.showSaveFilePicker({
+            suggestedName: id + ".js",
+            types: [{ description: "Transcript data file", accept: { "text/javascript": [".js"] } }],
+          });
+        }
+        const w = await handle.createWritable();
+        await w.write(text);
+        await w.close();
+        state.fileHandles[id] = handle;
+        markSaved();
+        toast("Saved " + handle.name + ". Make sure it is documents/data/" + id + ".js.");
+        return;
+      } catch (e) {
+        if (e && e.name === "AbortError") return;
+        console.warn("Save picker failed, falling back to download", e);
+      }
+    }
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([text], { type: "text/javascript" }));
+    a.download = id + ".js";
+    document.body.appendChild(a); a.click(); a.remove();
+    markSaved();
+    toast("Downloaded " + id + ".js. Move it into documents/data/ and replace the old file.", 7000);
+  }
+
+  function markSaved() {
+    state.dirty = false;
+    const json = snapshot();
+    // Keep the local copy until the page sees the same content in the file
+    // (on the next load); then it is removed automatically.
+    localStorage.setItem(LS_EDITS + state.id, JSON.stringify({ json, base: state.fileJson, at: new Date().toISOString(), saved: true }));
+    $("localBanner").hidden = true;
+    updateDirty();
+  }
+
+  /* editor popover */
+  function openEditor(r) {
+    if (!r) return;
+    commitOpenEditor();
+    state.selected = r.key;
+    applySelection();
+    const ed = $("editor");
+    ed.hidden = false;
+    $("edPos").textContent = (r.reg.label || r.reg.id) + " · line " + (r.li + 1) + " · word " + (r.wi + 1);
+    $("edText").value = r.w.t;
+    $("edUncertain").checked = !!r.w.u;
+    $("edNote").value = r.w.n || "";
+    positionEditor(r);
+    $("edText").focus();
+    $("edText").select();
+  }
+
+  function positionEditor(r) {
+    const ed = $("editor");
+    const sp = spanFor(r);
+    const tp = $("textPane").getBoundingClientRect();
+    let x = tp.left + 20, y = tp.top + 120;
+    if (sp) {
+      const b = sp.getBoundingClientRect();
+      x = Math.min(Math.max(b.left - 10, 8), window.innerWidth - ed.offsetWidth - 8);
+      y = b.bottom + 8;
+      if (y + ed.offsetHeight > window.innerHeight - 8) y = b.top - ed.offsetHeight - 8;
+    }
+    ed.style.left = x + "px";
+    ed.style.top = Math.max(8, y) + "px";
+  }
+
+  function commitOpenEditor() {
+    if ($("editor").hidden || !state.selected) return;
+    const r = refByKey(state.selected);
+    if (!r) return;
+    const t = $("edText").value.trim();
+    const u = $("edUncertain").checked;
+    const n = $("edNote").value.trim();
+    if (t !== r.w.t || u !== !!r.w.u || n !== (r.w.n || "")) {
+      const key = r.key;
+      commit(() => { const w = refByKey(key).w; w.t = t; w.u = u; w.n = n; }, "text");
+    }
+  }
+
+  function closeEditor() {
+    $("editor").hidden = true;
+    state.selected = null;
+    applySelection();
+  }
+
+  function applySelection() {
+    document.querySelectorAll(".w.selected, .wbox.selected").forEach((e) => e.classList.remove("selected"));
+    if (!state.selected) return;
+    const sp = $("transcript").querySelector('.w[data-key="' + state.selected + '"]');
+    if (sp) sp.classList.add("selected");
+    const bx = $("boxLayer").querySelector('.wbox[data-key="' + state.selected + '"]');
+    if (bx) bx.classList.add("selected");
+  }
+
+  function step(dir) {
+    const i = state.words.findIndex((r) => r.key === state.selected);
+    commitOpenEditor();
+    const j = i + dir;
+    if (j >= 0 && j < state.words.length) {
+      const r = state.words[j];
+      openEditor(r);
+      ensureBoxVisible(r);
+      const sp = spanFor(r); if (sp) scrollIntoViewIfNeeded(sp, $("transcriptWrap"));
+    }
+  }
+
+  function startDrawing() {
+    if (!state.selected) return;
+    commitOpenEditor();
+    const r = refByKey(state.selected);
+    state.drawing = true;
+    stage.classList.add("drawing");
+    $("drawWord").textContent = r ? (r.w.t || "∅") : "";
+    $("drawHint").hidden = false;
+    $("editor").hidden = true;
+    clearHover();
+  }
+  function stopDrawing() {
+    state.drawing = false;
+    stage.classList.remove("drawing");
+    $("drawHint").hidden = true;
+    $("drawBox").hidden = true;
+  }
+
+  $("edText").addEventListener("keydown", (e) => {
+    if (e.key === "Enter") { e.preventDefault(); commitOpenEditor(); closeEditor(); }
+  });
+  $("editor").addEventListener("keydown", (e) => {
+    if (e.key === "Tab") { e.preventDefault(); step(e.shiftKey ? -1 : 1); }
+    else if (e.key === "Escape") { e.preventDefault(); commitOpenEditor(); closeEditor(); }
+    e.stopPropagation();
+  });
+  $("edClose").onclick = () => { commitOpenEditor(); closeEditor(); };
+  $("edRedraw").onclick = startDrawing;
+  $("edInsert").onclick = () => {
+    commitOpenEditor();
+    const r = refByKey(state.selected);
+    if (!r) return;
+    const { ri, li, wi } = r;
+    let nb = null;
+    if (r.w.b) { const b = r.w.b; nb = [b[0] + b[2] + 4, b[1], 80, b[3]]; }
+    commit(() => {
+      const words = state.doc.regions[ri].lines[li].words;
+      words.splice(wi + 1, 0, { t: "", b: nb, u: false, n: "", s: r.w.s != null ? r.w.s : null });
+    }, "insert");
+    const nr = refByKey(ri + ":" + li + ":" + (wi + 1));
+    openEditor(nr);
+    toast("New word added. Type it, then use Redraw box to place it.");
+  };
+  $("edDelete").onclick = () => {
+    const r = refByKey(state.selected);
+    if (!r) return;
+    const { ri, li, wi } = r;
+    $("editor").hidden = true;
+    state.selected = null;
+    commit(() => { state.doc.regions[ri].lines[li].words.splice(wi, 1); }, "delete");
+    toast("Word deleted (Undo to restore)");
+  };
+
+  // contenteditable fields: translation sentences, facts, notes
+  document.addEventListener("focusout", (e) => {
+    if (!state.editing || !state.doc) return;
+    const el = e.target;
+    if (el.classList && el.classList.contains("ttext")) {
+      const i = +el.dataset.idx, v = el.textContent.trim();
+      if (state.doc.translation.sentences[i].text !== v) commit(() => { state.doc.translation.sentences[i].text = v; });
+    } else if (el.tagName === "DD" && el.closest("#facts")) {
+      const i = +el.dataset.idx, v = el.textContent.trim();
+      if (state.doc.facts[i].v !== v) commit(() => { state.doc.facts[i].v = v; });
+    } else if (el.tagName === "SPAN" && el.closest("#notes")) {
+      const i = +el.dataset.idx, v = el.textContent.trim();
+      if (state.doc.notes[i] !== v) commit(() => { state.doc.notes[i] = v; });
+    }
+  });
+
+  /* ------------------------------------------------------------ chrome & ui */
+
+  function toast(msg, ms) {
+    const t = $("toast");
+    t.textContent = msg;
+    t.hidden = false;
+    clearTimeout(toast._t);
+    toast._t = setTimeout(() => { t.hidden = true; }, ms || 2600);
+  }
+
+  function showHome() {
+    $("viewer").hidden = true;
+    $("home").hidden = false;
+    state.id = null;
+    document.title = "Metrical records — transcriptions";
+    $("docSelect").value = "";
+    if (location.hash) history.replaceState(null, "", location.pathname);
+  }
+
+  function buildPicker() {
+    const sel = $("docSelect");
+    sel.innerHTML = '<option value="">— choose a record —</option>' +
+      MANIFEST.map((m) => '<option value="' + esc(m.id) + '">' + esc(m.title) + " · " + esc(langName(m.language)) + "</option>").join("");
+    sel.onchange = () => { if (sel.value) location.hash = encodeURIComponent(sel.value); else showHome(); };
+    const cards = $("cards");
+    cards.innerHTML = "";
+    MANIFEST.forEach((m) => {
+      const c = document.createElement("button");
+      c.className = "card";
+      c.innerHTML = '<div class="thumb" style="background-image:url(\'' + esc(m.image) + '\')"></div>' +
+        '<div class="card-body"><div class="card-title">' + esc(m.title) + '</div>' +
+        '<span class="badge ' + esc(m.language) + '">' + esc(langName(m.language)) + "</span></div>";
+      c.onclick = () => { location.hash = encodeURIComponent(m.id); };
+      cards.appendChild(c);
+    });
+    if (!MANIFEST.length) cards.innerHTML = '<p class="muted">No documents yet. See CLAUDE.md for how to add one.</p>';
+  }
+
+  function moveDoc(dir) {
+    if (!MANIFEST.length) return;
+    let i = MANIFEST.findIndex((m) => m.id === state.id);
+    i = (i + dir + MANIFEST.length) % MANIFEST.length;
+    location.hash = encodeURIComponent(MANIFEST[i].id);
+  }
+
+  function route() {
+    const id = decodeURIComponent(location.hash.slice(1));
+    if (id && MANIFEST.some((m) => m.id === id)) {
+      if (id !== state.id) {
+        if (state.editing && state.dirty) toast("Your edits to the previous record are kept in this browser until you save.");
+        openDoc(id);
+      }
+    } else showHome();
+  }
+
+  $("prevDoc").onclick = () => moveDoc(-1);
+  $("nextDoc").onclick = () => moveDoc(1);
+  document.querySelector(".brand").onclick = () => { location.hash = ""; showHome(); };
+  $("editMode").onchange = (e) => setEditing(e.target.checked);
+  $("saveBtn").onclick = save;
+  $("undoBtn").onclick = undo;
+  $("discardBtn").onclick = discard;
+
+  $("showBoxes").checked = ui.showBoxes;
+  document.body.classList.toggle("show-boxes", ui.showBoxes);
+  $("showBoxes").onchange = (e) => { ui.showBoxes = e.target.checked; document.body.classList.toggle("show-boxes", ui.showBoxes); saveUI(); };
+  $("enhance").checked = ui.enhance;
+  $("pageImg").classList.toggle("enhanced", ui.enhance);
+  $("enhance").onchange = (e) => { ui.enhance = e.target.checked; $("pageImg").classList.toggle("enhanced", ui.enhance); saveUI(); };
+
+  document.querySelectorAll("#tabs button").forEach((b) => {
+    b.onclick = () => {
+      document.querySelectorAll("#tabs button").forEach((x) => x.classList.toggle("active", x === b));
+      $("tab-transcript").hidden = b.dataset.tab !== "transcript";
+      $("tab-details").hidden = b.dataset.tab !== "details";
+    };
+  });
+
+  // vertical splitter (image | text)
+  $("imagePane").style.flexBasis = ui.split + "%";
+  (function () {
+    const sp = $("splitter");
+    let on = false;
+    sp.addEventListener("pointerdown", (e) => { on = true; sp.setPointerCapture(e.pointerId); sp.classList.add("dragging"); });
+    sp.addEventListener("pointermove", (e) => {
+      if (!on) return;
+      const r = $("viewer").getBoundingClientRect();
+      ui.split = Math.min(80, Math.max(25, ((e.clientX - r.left) / r.width) * 100));
+      $("imagePane").style.flexBasis = ui.split + "%";
+    });
+    sp.addEventListener("pointerup", () => { if (on) fitTranscriptFont(); on = false; sp.classList.remove("dragging"); saveUI(); });
+  })();
+  // horizontal splitter (transcript / translation)
+  (function () {
+    const sp = $("hsplit");
+    let on = false;
+    sp.addEventListener("pointerdown", (e) => { on = true; sp.setPointerCapture(e.pointerId); sp.classList.add("dragging"); });
+    sp.addEventListener("pointermove", (e) => {
+      if (!on) return;
+      const r = $("tab-transcript").getBoundingClientRect();
+      ui.tsplit = Math.min(75, Math.max(12, ((r.bottom - e.clientY) / r.height) * 100));
+      $("translationWrap").style.flexBasis = ui.tsplit + "%";
+    });
+    sp.addEventListener("pointerup", () => { on = false; sp.classList.remove("dragging"); saveUI(); });
+  })();
+
+  document.addEventListener("keydown", (e) => {
+    const typing = e.target.closest && e.target.closest("input, textarea, select, [contenteditable=true]");
+    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "s") { if (state.editing) { e.preventDefault(); save(); } return; }
+    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "z" && !typing) { if (state.editing) { e.preventDefault(); undo(); } return; }
+    if (e.key === "Escape") { if (state.drawing) { stopDrawing(); const r = refByKey(state.selected); if (r) openEditor(r); } return; }
+    if (typing) return;
+    if (e.altKey && e.key === "ArrowLeft") { moveDoc(-1); return; }
+    if (e.altKey && e.key === "ArrowRight") { moveDoc(1); return; }
+    if ($("viewer").hidden) return;
+    if (e.key === "+" || e.key === "=") $("zoomIn").click();
+    else if (e.key === "-") $("zoomOut").click();
+    else if (e.key === "0") fit();
+    else if (e.key.toLowerCase() === "e") setEditing(!state.editing);
+    else if (e.key.toLowerCase() === "b" && state.editing && state.selected) startDrawing();
+  });
+
+  window.addEventListener("resize", () => { if (!$("viewer").hidden) { fit(); fitTranscriptFont(); } });
+  window.addEventListener("hashchange", route);
+
+  buildPicker();
+  route();
+})();

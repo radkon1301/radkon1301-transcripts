@@ -1,0 +1,157 @@
+# Metrical records transcription project
+
+Scans of 19th–20th century civil/parish birth records (Polish in Latin-script
+cursive, and Russian in pre-1918 Cyrillic cursive) from the Komarówka
+Podlaska / Woroniec area. For each scan there is a word-by-word transcription
+linked to word boxes on the image, plus a Polish translation for Russian records.
+`index.html` is the viewer. It opens directly from disk with no server and no
+build step.
+
+Published as a GitHub Pages site from the GitHub repository
+`radkon1301-transcripts` (the `main` branch, root folder). The folder is a git
+repository. Commit and push only when the user asks. After a push, the site
+updates within a minute or two. GitHub Pages sites are public.
+
+## Layout
+
+```
+index.html                 viewer (open by double-click)
+viewer/app.js, style.css   viewer code
+documents/
+  images/<id>.jpeg         renamed scans:  <Firstname>_<Surname>_<birth year>.jpeg
+  sources/<id>.txt         first-pass transcription in the source format (below)
+  data/<id>.js             SOURCE OF TRUTH per document (JSON inside a .js wrapper)
+  manifest.js              generated list of documents, used by the viewer
+inbox/                     put NEW scans here (unprocessed)
+tools/                     Python (Pillow only, no numpy) helpers
+work/                      scratch output (overlays); safe to delete, may not exist
+.claude/launch.json        static server, only for previewing in the Claude app
+```
+
+`<id>` is the person born, ASCII only, `Firstname_Surname_YYYY`. Use the
+surname spelling from the record's margin or the Latin-script form if one is
+given, e.g. `Antoni_Giej_1913`. If two people have the same id, add `_2`.
+
+## Processing new files from inbox/
+
+1. **Read the scan carefully, word by word.** An earlier agent made mistakes
+   here. Make 2×–3× zoomed crops of horizontal bands, and zoom further on any
+   doubtful word (see "Reading tips"). Don't fill in what the formula
+   "should" say: transcribe what is written. Mark doubtful words `{?note}`.
+2. Move/rename the image to `documents/images/<id>.jpeg` (keep the original name
+   in `@original`).
+3. Find line centres for each column:
+   `python3 tools/find_lines.py documents/images/<id>.jpeg <x0> <x1>`
+4. Write `documents/sources/<id>.txt` (format below). One source line = one
+   manuscript line, with words separated by spaces exactly as on the page.
+5. `python3 tools/build_document.py documents/sources/<id>.txt`
+   This detects word boxes and writes `documents/data/<id>.js` and the manifest.
+6. **Verify the boxes**: `python3 tools/overlay.py <id> work/ov.jpg --crop 0,0,1750,700`
+   (and the lower half). Look at every line. Fix wrong boxes with
+   `{b=x,y,w,h}` on the word in the source and rebuild with `--force`. Only use
+   `--force` if nobody has edited the data file in the viewer; otherwise fix the
+   boxes in the viewer (Edit mode → Redraw box) or with `tools/doclib.py`.
+7. For Russian (or Latin/German…) records add an `@translation pl` section with
+   numbered sentences, and mark each sentence start in the text with `|n|`.
+   Hovering a word then highlights its sentence in the translation.
+8. Add `@fact` lines (child, dates, parents, witnesses, godparents, priest) and
+   `@note` lines for anything a reader should know: uncertain readings,
+   corrections by the scribe, omitted words, later annotations.
+9. Open `index.html` and hover over the words to check them.
+
+Once the data file exists, **edit the data file, not the source**: the user
+may have corrected words in the viewer, and those edits live only in the data file.
+
+## Source format (`documents/sources/<id>.txt`)
+
+```
+@id Antoni_Giej_1913
+@title Antoni Giej — akt urodzenia nr 8 (1913)
+@image documents/images/Antoni_Giej_1913.jpeg
+@original new_file_2.jpeg
+@language ru                    # pl | ru | la | de | uk
+@script Russian cursive, pre-1918 orthography (ѣ, і, ъ)
+@fact Dziecko = Antoni Giej     # key = value, shown in "Summary & notes"
+@note Free-text note.
+
+@region body | Treść aktu | x=385-1722      # id | label | x-range of the column
+@line y=119                                  # approximate line centre (pixels)
+|1| Состоялось въ посадѣ Комарувка ... ты-   # |1| = sentence 1 starts here
+@line y=190
+сяча девятьсотъ тринадцатаго года ...
+
+@translation pl
+[1] Działo się w osadzie Komarówka ...
+```
+
+Word modifiers (no spaces between the word and the braces):
+- `word{?why uncertain}` marks an uncertain reading with a note
+- `word{b=x,y,w,h}` sets the box by hand (image pixels)
+- `word{b=x,y,w,h|?note}` does both
+- `Ks.~J.~Rudnicki` keeps one token with spaces (`~` becomes a space), e.g. signatures
+
+A word ending in `-` at the end of a line is linked to the first word of the
+next line (hyphenation). Hovering either one highlights both.
+
+Common region ids: `margin` (number, village, name), `body`, `annotation`
+(later notes, e.g. blue-ink civil-registry entries), `prev` (fragments of
+the neighbouring record).
+
+## Data file format (`documents/data/<id>.js`)
+
+```js
+window.TRANSCRIPTS = window.TRANSCRIPTS || {};
+window.TRANSCRIPTS["<id>"] = { ...JSON... };
+```
+
+The JSON has the keys `id, title, image, original, language, script, size, facts[{k,v}], notes[],
+regions[{id,label,x,lines[{y,words[{t,b,u,n,s,g}]}]}], translation{language,
+sentences[{id,text}]}, status`.
+Word keys: `t` text, `b` box `[x,y,w,h]` in image pixels, `u` uncertain,
+`n` note, `s` translation sentence id, `g` hyphenation group.
+Read and write it with `tools/doclib.py` (`load_doc`, `save_doc`), then run
+`python3 tools/build_manifest.py` if you added or removed a file.
+
+## Viewer behaviour (for the user)
+
+- Pick a record in the top dropdown (or on the home page). Alt+←/→ moves between records.
+- Hovering a word on the scan shows a box and highlights the word in the
+  transcript, and also the sentence in the translation. It works the same in reverse.
+- Mouse wheel zooms, drag pans, `0` fits the page. Clicking a transcript word centres it on the scan.
+- "All boxes" shows every box. "Enhance" raises contrast.
+- **Edit mode** (`E`): click a word to change its text, mark it uncertain, add a
+  note, redraw its box (`B`), insert a word after it, or delete it. Tab moves to the next word.
+  Translation sentences, facts and notes become editable in place.
+  Edits are kept in the browser's localStorage until **Save file** writes
+  `documents/data/<id>.js`. Chrome/Edge show a save dialog: pick that file to
+  overwrite it. Firefox downloads the file instead, and the user must move it into
+  `documents/data/`. After a save, check the data file is valid with
+  `python3 -c "import sys; sys.path.insert(0,'tools'); import doclib; doclib.load_doc('<id>')"`.
+- On the hosted (GitHub Pages) site, Save file cannot change the repository.
+  It saves or downloads the data file to the user's computer. To publish the
+  edit, put that file into `documents/data/` in this folder, then commit and push.
+
+## Reading tips (these hands)
+
+- **Polish cursive (Janina 1916):** `z` looks like `r`, so `sz`/`rz` look like `rr`
+  (`szesnastego` reads like "rresnastego"). `c` looks like `e`. `ń`/`ś` take a
+  separate acute stroke. Month names: **Stycznia** (January) looks a lot like
+  "Sierpnia" (August). Check the letter shapes and the dates against each other.
+- **Russian cursive (Antoni 1913):** `д` has two forms, a `g`-like one and a looped
+  one that looks like `ф` (Рудницкимъ, Теодоры, предъявилъ). `т` is written like `m`.
+  `и` looks like `u`. `н.с.` = новаго стиля (Gregorian date). Names are often
+  repeated in Latin script in brackets: use these to check spellings.
+- These records follow a fixed formula: where the act was drawn up, the date and
+  hour, who appeared (age, occupation, residence), the witnesses, the child's sex,
+  place and date of birth, the mother (née…, age), the baptism and the priest,
+  the name given, the godparents, and "read to the illiterate, signed only by us".
+  Use the formula to *check* a reading, never to *replace* what is written.
+  For example, the 1916 act omits the word "imię", and the transcription keeps
+  that omission.
+
+## Status
+
+| id | language | status |
+|----|----------|--------|
+| Janina_Abramowicz_1916 | pl | checked word by word; boxes checked; mother's age "szesnaście" uncertain |
+| Antoni_Giej_1913 | ru | checked word by word; boxes checked; Polish translation done |

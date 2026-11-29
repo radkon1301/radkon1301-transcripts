@@ -1,0 +1,75 @@
+# Source transcription file (see CLAUDE.md, "Source format").
+# Used ONCE to create documents/data/<id>.js with tools/build_document.py.
+# After that, the .js data file is the source of truth (the website edits it).
+
+@id Janina_Abramowicz_1916
+@title Janina Abramowicz — akt urodzenia nr 12 (1916)
+@image documents/images/Janina_Abramowicz_1916.jpeg
+@original new_file_1.jpeg
+@language pl
+@script Polish cursive (Latin script)
+
+@fact Typ aktu = Akt urodzenia i chrztu nr 12
+@fact Parafia / miejsce = Komarówka (Podlaska)
+@fact Data spisania aktu = 23 stycznia 1916, godz. 13:00
+@fact Dziecko = Janina Abramowicz (płeć żeńska)
+@fact Data urodzenia = 20 stycznia 1916, godz. 6:00 rano, Woroniec
+@fact Ojciec = Jan Abramowicz, gospodarz, 33 lata, zam. w Worońcu
+@fact Matka = Anna z Lewczuków (Lewczuk), 16 lat (zob. uwagi)
+@fact Świadkowie = Aleksander Kalinowski (45 l., Woroniec); Tomasz Piotrowski (46 l., Kostry) — obaj gospodarze
+@fact Rodzice chrzestni = Tomasz Piotrowski i Zofja (Zofia) Dragan
+@fact Chrzcił = ks. Jan Rudnicki, proboszcz miejscowy
+
+@note Miesiąc w wierszach 2 i 8 to „Stycznia” (styczeń). Kursywne „St-y-cz” łatwo pomylić z „Sierpnia”; litery „cz” są tu pisane jak „er”.
+@note Pisarz pomija słowo „imię”: tekst brzmi „nadane zostało Janina”, a nie „nadane zostało imię Janina”. Transkrypcja oddaje tekst tak, jak jest zapisany.
+@note Wiek matki odczytany jako „szesnaście” (16). W rękopisie samogłoska po „n” wygląda jak „o” („szesnoście”); słowo oznaczono jako niepewne.
+@note Nazwę Woroniec w miejscowniku zapisano „Worońcu” (znak akcentu nad n). Pisarz pisze „z” podobnie do „r”, a „c” podobnie do „e”.
+@note Podpis w prawym górnym rogu zamyka poprzedni akt (nr 11) na tej stronie.
+
+@region prev | Podpis z poprzedniego aktu | x=1340-1720
+@line y=45
+Ks.~J.~Rudnicki
+
+@region margin | Margines | x=60-352
+@line y=108
+№ 12.
+@line y=180
+Woroniec
+@line y=258
+Janina
+@line y=330
+Abramowicz
+
+@region body | Treść aktu | x=362-1712
+@line y=108
+Działo się w mieście Komarówce dnia dwudziestego trzeciego
+@line y=183
+Stycznia tysiąc dziewięćset szesnastego roku o godzinie pier-
+@line y=260
+wszej po południu. Stawił się Jan Abramowicz gospodarz
+@line y=333
+lat trzydzieści trzy zamieszkały w Worońcu w obecności Alek-
+@line y=409
+sandra Kalinowskiego lat czterdzieści pięć zamieszkałego w
+@line y=486
+Worońcu i Tomasza Piotrowskiego lat czterdzieści sześć zamiesz-
+@line y=561
+kałego w Kostrach obu gospodarzy i okazał Nam dziecię płci
+@line y=632
+żeńskiej urodzone w Worońcu{b=865,592,232,72} dnia{b=1097,592,118,72} dwudziestego{b=1215,592,245,72} stycznia
+@line y=708
+roku bieżącego o godzinie szóstej rano z małżonki jego
+@line y=780
+Anny z Lewczuków{b=561,738,314,73} lat{b=875,738,85,73} szesnaście{b=960,738,208,73|?W rękopisie wygląda na „szesnoście”; odczyt: szesnaście (16)}. Dziecięciu temu na
+@line y=856
+Chrzcie Świętym odbytym w Dniu dzisiejszym przez Księdza
+@line y=927
+Jana Rudnickiego tutejszego Proboszcza nadane zostało
+@line y=1000
+Janina, a rodzicami chrzestnemi jego byli Tomasz
+@line y=1078
+Piotrowski i Zofja Dragan Akt ten stawającemu
+@line y=1155
+i świadkom niepiśmiennym przeczytany przez Nas
+@line y=1230
+tylko podpisany został. Ks.~J.~Rudnicki{b=995,1190,325,150}

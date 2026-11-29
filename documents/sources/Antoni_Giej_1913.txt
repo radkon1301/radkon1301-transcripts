@@ -1,0 +1,101 @@
+# Source transcription file (see CLAUDE.md, "Source format").
+# Used ONCE to create documents/data/<id>.js with tools/build_document.py.
+# After that, the .js data file is the source of truth (the website edits it).
+
+@id Antoni_Giej_1913
+@title Antoni Giej — akt urodzenia nr 8 (1913)
+@image documents/images/Antoni_Giej_1913.jpeg
+@original new_file_2.jpeg
+@language ru
+@script Russian cursive, pre-1918 orthography (ѣ, і, ъ)
+
+@fact Typ aktu = Akt urodzenia i chrztu nr 8 (akta stanu cywilnego, rzymskokatolickie)
+@fact Parafia / miejsce = osada Komarówka (Комарувка)
+@fact Data spisania aktu = 13 stycznia 1913 n.s., godz. 10:00 rano
+@fact Dziecko = Antoni Giej (Антоній Гей), płeć męska
+@fact Data urodzenia = 9 stycznia 1913 n.s., godz. 6:00 rano, Woroniec
+@fact Ojciec = Joachim Giej (Іоахимъ Гей), rolnik, 47 lat, mieszkaniec Worońca
+@fact Matka = Teodora z Mikitiuków (Mikitiuk), 44 lata
+@fact Świadkowie = Józefat Mikitiuk (52 l.); Mateusz Abramowicz (50 l.) — rolnicy z Worońca
+@fact Rodzice chrzestni = Józefat Mikitiuk i Makryna Abramowicz
+@fact Chrzcił = ks. Jan Rudnicki, miejscowy proboszcz
+@fact Adnotacja (niebieski długopis) = zmarł 8 lipca 1990 w Woroncu, akt zgonu nr 25/1990, USC Komarówka Podlaska
+
+@note „н.с.” = новаго стиля, czyli „nowego stylu” (kalendarz gregoriański).
+@note Imiona i nazwiska podano też alfabetem łacińskim w nawiasach: (Joachim Giej), (Teodory z Mikitiuków), (Antoni).
+@note Na marginesie zapisano „Антони” bez daszka nad й. W treści stoi „Антоній”. Oba miejsca transkrybowano jako „Антоній”.
+@note Końcówka „Микитюкъ” w wierszu 14 i „Абрамовичъ” w tym samym wierszu zostały poprawione przez pisarza (nadpisane litery).
+@note Niebieska adnotacja na marginesie to późniejszy dopisek urzędu stanu cywilnego, po polsku.
+
+@region margin | Margines | x=30-372
+@line y=119
+|m1| № 8
+@line y=187
+Деревня Воро-
+@line y=258
+нецъ{b=210,223,128,68}
+@line y=328
+Антоній{?Na marginesie zapisane „Антони” (bez й)} Гей.
+
+@region annotation | Adnotacja późniejsza (niebieski tusz, po polsku) | x=30-395
+@line y=462
+|a1| Giej{b=50,440,78,50} Antoni{b=129,440,150,46} —{b=280,440,42,40}
+@line y=512
+zmarł{b=48,489,103,40} dnia:{b=152,489,152,40}
+@line y=547
+08{b=55,529,40,38} lipca{b=96,529,115,38} 1990{b=212,529,100,38} r.{b=311,529,26,38}
+@line y=585
+w{b=48,568,36,40} Worońcu{b=85,568,168,40} —{b=255,568,44,40} gm.{b=299,568,62,40}
+@line y=632
+Komarówka{b=38,609,214,46} Podl.{b=252,609,96,46}
+@line y=675
+Akt{b=48,655,54,40} zgonu{b=104,655,135,40} Nr{b=241,655,48,40} 25/1990{b=290,650,106,80}
+@line y=720
+USC{b=51,697,68,40} Komarówka{b=121,697,195,40}
+@line y=752
+Podlaska{b=128,737,152,32}
+
+@region body | Treść aktu | x=385-1722
+@line y=119
+|1| Состоялось въ посадѣ Комарувка тринадцатаго января н.с. ты-
+@line y=190
+сяча девятьсотъ тринадцатаго года въ десять часовъ утра.
+@line y=258
+|2| Явился Іоахимъ Гей (Joachim Giej) земледѣлецъ, житель
+@line y=329
+Воронца сорока семи лѣтъ въ присутствіи Юзефата Мики-
+@line y=398
+тюкъ, пятидесяти двухъ лѣтъ и Матеуша Абрамовича, пяти-
+@line y=468
+десяти лѣтъ, земледѣльцевъ, жителей Воронца и предъявилъ
+@line y=538
+намъ младенца мужскаго пола, рожденнаго въ Воронцѣ, де-
+@line y=607
+вятаго января н.с. текущаго года въ шесть часовъ утра отъ
+@line y=677
+законной его жены Теодоры урожденной Микитюкъ (Тео-
+@line y=748
+dory z Mikitiuków) сорока четырехъ лѣтъ. |3| Младенцу этому
+@line y=817
+при Святомъ Крещеніи совершенномъ сего числа Ксендзомъ
+@line y=888
+Яномъ Рудницкимъ, мѣстнымъ настоятелемъ, дано
+@line y=956
+имя Антоній (Antoni) а воспріемниками были: Юзе-
+@line y=1026
+фатъ Микитюкъ{?Końcówka „къ” nadpisana przez pisarza} и Макрына Абрамовичъ{?Końcówka nadpisana przez pisarza}. |4| Актъ сей при-
+@line y=1097
+сутствующимъ неграмотнымъ прочитанъ нами только
+@line y=1167
+подписанъ. |5| Содержащій Акты Гражданскаго Состоянія.
+@line y=1245
+Кс.~Рудницкій{b=1130,1188,385,168}
+
+@translation pl
+[m1] Nr 8. Wieś Woroniec. Antoni Giej.
+[a1] (Adnotacja po polsku, bez tłumaczenia.)
+[1] Działo się w osadzie Komarówka dnia trzynastego stycznia nowego stylu tysiąc dziewięćset trzynastego roku o godzinie dziesiątej rano.
+[2] Stawił się Joachim Giej, rolnik, mieszkaniec Worońca, lat czterdzieści siedem, w obecności Józefata Mikitiuka, lat pięćdziesiąt dwa, i Mateusza Abramowicza, lat pięćdziesiąt, rolników, mieszkańców Worońca, i okazał Nam dziecię płci męskiej, urodzone w Worońcu dziewiątego stycznia nowego stylu roku bieżącego o godzinie szóstej rano z prawowitej jego żony Teodory z Mikitiuków, lat czterdzieści cztery.
+[3] Dziecięciu temu na Chrzcie Świętym, odbytym dnia dzisiejszego przez Księdza Jana Rudnickiego, miejscowego proboszcza, nadane zostało imię Antoni, a rodzicami chrzestnymi byli: Józefat Mikitiuk i Makryna Abramowicz.
+[4] Akt ten obecnym niepiśmiennym przeczytany, przez Nas tylko podpisany został.
+[5] Urzędnik Stanu Cywilnego (dosł. „Prowadzący Akta Stanu Cywilnego”). Ks. Rudnicki.
