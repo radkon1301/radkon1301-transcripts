@@ -2,6 +2,13 @@
 // Regenerate after adding/removing files in documents/data/.
 window.MANIFEST = [
  {
+  "id": "Andrzej_Tuszewski_1842",
+  "title": "Andrzej Tuszewski — akt urodzenia nr 27 (1842)",
+  "language": "pl",
+  "image": "documents/images/Andrzej_Tuszewski_1842.jpeg",
+  "data": "documents/data/Andrzej_Tuszewski_1842.js"
+ },
+ {
   "id": "Antoni_Giej_1913",
   "title": "Antoni Giej — akt urodzenia nr 8 (1913)",
   "language": "ru",

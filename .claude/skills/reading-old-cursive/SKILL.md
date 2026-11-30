@@ -12,6 +12,7 @@ Each one came from reading what the record *should* say, not what is written:
 |---|---|---|---|
 | 1818 | `ośmset`, `ośm`, `ośmdziesiątym` | `osimset`, `osim`, `osimdziesiątym` | modern spelling was assumed; the dot of the `i` sits over the `m`, so the `i` was not counted |
 | 1829 | `Józef` (father) | `Jędrzey` | a common name was guessed from the capital `J` and the word length |
+| 1842 | `Wandal…` (mother's maiden name) | `Kowalczyków` (uncertain) | a flourish from the line above ran into the word and looked like the loop of a `d`; the capital `K` was taken for `W`. Compare capitals with ones in known words (`Ka-tarzyny`) |
 | 1829 | `Kortowskiego`, `Kortowski` | `Kozłowskiego`, `Kozłowski` | `z` read as `r` (this hand writes them alike); the `ł` bar was taken for a `t` cross |
 
 Names, numbers and archaic spellings are where errors cluster. The formula
@@ -40,7 +41,10 @@ helps with the rest of the text, but it can't tell you a name.
    or the modern spelling is *not* evidence. Ask whether the letters you
    actually saw match it. If the record spells something an unexpected way, keep
    it (and add a `@note`).
-5. **Cross-check inside the record.** The same person is often named more than
+5. **Cross-check inside the record, and on the same page.** Clippings of
+   neighbouring acts on the scan are usually in the same hand. You don't
+   transcribe them, but they give more examples of a letter (in 1842 the `K` of `Kwietnia` in the next act
+   confirmed the `K` of `Kowalczyków`). The same person is often named more than
    once (father, then "Ociec"; a witness who is also a godparent; a name in the
    margin; Latin-script brackets in Russian records). Ages, dates and days of
    the week must agree. A surname that appears twice must be read the same way
@@ -84,7 +88,8 @@ Women: Marianna/Maryanna, Katarzyna, Agnieszka, Jadwiga, Zofia, Regina, Tekla,
 Petronela, Rozalia, Franciszka, Józefa, Małgorzata, Magdalena, Barbara, Anna, Ewa,
 Salomea, Konstancja, Wiktoria, Apolonia.
 Surnames from this area seen so far: Skorniewski/Skorniowski, Tuszewski/Tuszeski,
-Giej, Abramowicz, Cichocki, Kozłowski, Bartnicki, Kwaśniowski, Brzozowski.
+Giej, Abramowicz, Cichocki, Kozłowski, Bartnicki, Kwaśniowski, Brzozowski,
+Wolski, Madecki, Mazurkiewicz(owa), Kowalczyk, Dutkowski (priest, 1842).
 
 ## Older records (1700s and earlier): Latin parish books
 
@@ -126,3 +131,15 @@ See also the reading tips in `CLAUDE.md`. `д` comes in a `g`-like form and a
 looped `ф`-like form, `т` is written like `m`, `и` looks like `u`, `л`/`м` start
 with a small hook. Dates may be double (`ст.с.`/`н.с.`, 12 days apart in the
 19th c., 13 after 1900). Check the bracketed Latin-script names.
+
+## Online resources (checked 2026-11)
+
+- Dawne pismo (Archiwum Narodowe w Krakowie), reading tips:
+  https://dawnepismo.ank.gov.pl/pl/cwiczenia-praktyczne/wskazowki-pomocne-w-odczycie
+  It covers method: compare the same letter elsewhere, count minims, read backwards,
+  don't modernise. It is mostly about medieval and early-modern Latin hands, and has no
+  19th-century Polish letter charts.
+- FamilySearch Polish handwriting helps:
+  https://www.familysearch.org/en/help/helpcenter/article/polish-language-resources-and-handwriting-helps
+- No chart replaces the scribe's own hand. A letter key built from known words
+  on the same page (see Method) settled more than any chart did.

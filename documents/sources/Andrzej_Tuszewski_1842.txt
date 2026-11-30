@@ -1,0 +1,66 @@
+# Source transcription file (see CLAUDE.md, "Source format").
+# Used ONCE to create documents/data/<id>.js with tools/build_document.py.
+# After that, the .js data file is the source of truth (the website edits it).
+
+@id Andrzej_Tuszewski_1842
+@title Andrzej Tuszewski — akt urodzenia nr 27 (1842)
+@image documents/images/Andrzej_Tuszewski_1842.jpeg
+@original akt. andrzej tuszewski 1842.png
+@language pl
+@script Polish cursive (Latin script), 1840s orthography
+@script_pl polskie pismo odręczne (alfabet łaciński), pisownia z lat 40. XIX w.
+
+@fact Typ aktu = Akt urodzenia i chrztu nr 27 (akta stanu cywilnego parafii Puchaczów)
+@fact Miejsce = Puchaczów (miasto), w akcie „Puhaczów”, „w Puhaczowie”
+@fact Data spisania aktu = 25 marca 1842, godz. 17:00 („o godzinie piątey popołudnia”)
+@fact Dziecko = Andrzej (w akcie „Andrzey”) Tuszewski, płeć męska
+@fact Data urodzenia = 25 marca 1842 („dnia tegoż”), godz. 13:00 („o godzinie pierwszey popołudniu”), Puchaczów
+@fact Ojciec = Józef Tuszewski, w akcie „Tuszeski”, mieszczanin, 24 lata, zam. w Puchaczowie
+@fact Matka = Katarzyna z Kowalczyków (nazwisko odczytane niepewnie), 21 lat
+@fact Świadkowie = Antoni Wolski (23 l.) i Karol Madecki (24 l.), obaj mieszczanie zam. w Puchaczowie
+@fact Chrzest = w dniu spisania aktu; imię Andrzej
+@fact Rodzice chrzestni = Antoni Wolski (ten sam co pierwszy świadek) i Franciszka Mazurkiewiczowa
+@fact Podpisał = ks. Jakub (w akcie „Jakób”) Dutkowski, administrator parafii; stawający i świadkowie pisać nie umieli
+@fact Rodzina = Ojciec Józef to zapewne Józef Tuszewski ur. 14 lipca 1818 (akt nr 38 z 1818 r.): w 1842 r. miał 24 lata, tyle, ile podaje ten akt. Andrzej to zapewne Jędrzej/Andrzej Tuszewski, ojciec Jana ur. 1866: w akcie z 1866 r. ma 24 lata, co zgadza się z rokiem urodzenia 1842.
+@note Pismo tego aktu jest inne niż w pozostałych aktach: wąskie, mocno pochylone, z bardzo małymi literami. „z” pisze się zwykle z długim ogonkiem pod linią (np. „Mieszczanin”, „Puhaczowie”), ale w nazwiskach „Tuszeski” i „Kowalczyków” ogonka brak. Wielkie „W” (Wolski) składa się z trzech wysokich kresek, a wielkie „K” (Ka-tarzyny, Kowalczyków) wygląda jak „V” z zawiniętym ramieniem.
+@note Nazwisko ojca zapisano „Tuszeski” (bez „w”): po „T” widać kolejno u, s, z (bez ogonka), e, długie s, k, i. Tak samo zapisano nazwisko w akcie Jana z 1866 r. Nazwa pliku używa formy Tuszewski.
+@note Nazwisko panieńskie matki odczytano jako „Kowalczyków”; odczyt niepewny. Wielka litera ma ten sam kształt co „K” w słowie „Ka-tarzyny” (koniec wiersza 6). Wyraźnie widać zakończenie „-lczyków” (z „ó”). Początek „Kowa-” jest zatarty przez zawijas z wiersza wyżej, który wygląda jak pętla litery „d”.
+@note W wierszu 6 słowo „pierwszey” napisano dwa razy z rzędu („o godzinie pierwszey pierwszey popołudniu”). To powtórzenie pisarza; transkrypcja je zachowuje.
+@note Słowo „chrzestny-mi” jest przeniesione do następnego wiersza. Pierwszą kreskę litery „m” w wierszu 9 zasłania linia marginesu, więc widać tylko „ni”.
+@note Słowo „gdyż” (wiersz 10) zapisano skrótowo lub bardzo ściśle: widać „g”, pętlę „d” i „ż” z kreską. Tak samo wygląda ono w końcówce poprzedniego aktu u góry strony.
+@note Pisarz pisze łącznie m.in. „wMieście”, „ogodzinie”, „wPuhaczowie”, „wobecności”, „ziego”, „wdniu”, „nieumieią”. W transkrypcji pokazano je jako jeden wyraz ze spacją (jedna ramka).
+@note Pisownia oryginału: „Puhaczów”/„Puhaczowie” (dawna forma nazwy Puchaczów), „-ey” zamiast „-ej” („piątey”, „męzkiey”, „maiącey”, „dzisieyszym”, „wyżey”), „i” zamiast „j” („maiący”, „iego”, „umieią”, „ieden”), „Andrzey”, „Jakób”, „Xiądz”, „obydwoch”. Imię dziecka wpisano większymi, prostymi literami i podkreślono.
+@note Kreski i kropki (ą, ę, ś, ż…) są w skanie miejscami słabo widoczne. Transkrypcja podaje je tam, gdzie je widać lub gdzie wymaga ich wyraz; zachowuje natomiast widoczne różnice pisowni.
+@note Na skanie widać też koniec aktu nr 26 u góry, początek aktu nr 28 (wieś Nadrybie) u dołu oraz fragment innej strony księgi z lewej. Nie są transkrybowane.
+
+@region margin | Margines | x=310-480
+@line y=135
+Akt 27
+@line y=190
+Miasto Puha-
+@line y=222
+czów
+
+@region body | Treść aktu | x=455-1715
+@line y=155
+Działo się w~Mieście Puhaczowie dnia dwudziestego piątego Miesiąca Marca Tysiąc Ośmset
+@line y=200
+czterdziestego drugiego roku o~godzinie piątey popołudnia Stawił się Józef Tuszeski{?W rękopisie bez „w”: Tuszeski (tak samo w akcie syna z 1866 r.); rodzina znana jako Tuszewski} Mieszczanin
+@line y=248
+lat dwadzieścia cztery maiący w~Puhaczowie zamieszkały w~obecności Antoniego Wolskiego
+@line y=295
+lat dwadzieścia trzy i Karola Madeckiego lat dwadzieścia cztery maiących obydwoch{?Samogłoska po „w” niewyraźna: obydwoch albo obydwuch} Mieszczan{?Koniec wiersza ściśnięty; ostatnie litery niewyraźne}
+@line y=345
+w~Puhaczowie zamieszkałych i okazał Nam dziecię płci męzkiey urodzone w~Puhaczowie dnia te-
+@line y=400
+goż bieżącego miesiąca i roku o~godzinie pierwszey pierwszey{?Słowo powtórzone przez pisarza} popołudniu z~iego małżonki Ka-
+@line y=448
+tarzyny z Kowalczyków{?Odczyt niepewny: „K” jak w „Ka-tarzyny”, wyraźne zakończenie „-lczyków”, początek zatarty} lat dwadzieścia ieden maiącey. Dziecięciu temu na Chrzcie świętym
+@line y=500
+Odbytym w~dniu dzisieyszym nadane zostało Imię Andrzey a rodzicami iego chrzestny-
+@line y=550
+mi{?Pierwszą kreskę „m” zasłania linia marginesu; widać „ni”} byli wyżey wspomniany Antoni Wolski i Franciszka Mazurkiewiczowa. Akt ten
+@line y=600
+Stawaiącemu i świadkom przeczytany, przez Nas podpisany, gdyż{?Zapis skrócony lub bardzo ścisły: widać g, d i ż} stawaiący i świadkowie
+@line y=650
+pisać nie~umieią. Xiądz Jakób Dutkowski Administrator.

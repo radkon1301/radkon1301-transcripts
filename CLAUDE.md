@@ -183,6 +183,19 @@ find to its table.
   The father is `Jędrzey`, written with a large looped `J` and a looped `d`.
 - **Polish cursive (Józef 1818):** the numeral is spelled `osim` (`osimset`,
   `osimnastego`); the dot of the `i` sits over the `m`.
+- **Polish cursive (Andrzej 1842):** a narrow, steeply slanted hand with tiny
+  lower-case letters and big flourishes that reach into the lines above and
+  below. The lines slope down to the right by about 25 px. `z` usually has a long
+  tail below the line, but not always (`Tuszeski`, `-lczyków`). Capital `W` is three tall
+  strokes (`Wolski`), and capital `K` looks like a `V` with a curled arm
+  (`Ka-tarzyny`). `M` starts with a small loop, so `Marca` reads like "ellarca".
+  `d` is a round body with a loop going up and to the left. Words are often written
+  together (`wMieście`, `ogodzinie`). The scribe draws arches that come down onto a
+  round letter and look like the loop of a `d` where there is no `d` (over
+  "-tego" in `dwudziestego`, and over "-wa-" in `Kowalczyków`). Check capitals and
+  doubtful words against the neighbouring acts on the same scan (Akt 26 above,
+  Akt 28 below): they are in the same hand (`Kwietnia` in Akt 28 for `K`, and
+  `gdyż` in Akt 26).
 - **Puchaczów / Puhaczów:** the town was also spelled "Puhaczów" (the 1829
   record writes "Puhaczowie", "z Puhaczowa"). This is a period variant, not a
   scribal error: transcribe whichever form is written.
@@ -202,4 +215,5 @@ find to its table.
 | Antoni_Giej_1913 | ru | checked word by word; boxes checked; Polish translation done |
 | Jozef_Tuszewski_1818 | pl | checked word by word; boxes checked; mother's maiden name "Osękiewiczow" and priest's surname uncertain |
 | Franciszek_Skorniewski_1829 | pl | checked word by word; boxes set by hand along each sloping line; record spells "Skorniowski"; father "Jędrzey" and witness "Kozłowski" corrected; godmother "Kydicewska" and "Grześkie-wicz" uncertain |
+| Andrzej_Tuszewski_1842 | pl | checked word by word; boxes set by hand along each sloping line; record spells "Tuszeski"; mother's maiden name "Kowalczyków" probable (K checked against "Kwietnia" in Akt 28); "pierwszey" written twice by the scribe |
 | Jan_Tuszewski_1866 | pl | checked word by word; boxes checked; record spells "Tuszeski"; mother's maiden name "Krzychowów" and priest's signature uncertain |
