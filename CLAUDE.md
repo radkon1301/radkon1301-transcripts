@@ -219,6 +219,13 @@ find to its table.
   priest), with lines sloping up to the right by about 25 px. Open `e` looks like
   `u`/`n`, so the same surname reads "Gnewiek" in one line and "Gnewiuka" in
   another. The father signed in his own hand at the end. Boxes: `tools/rebox.py` (above).
+- **Polish cursive (Marianna 1852):** a hand like 1842/1844 (Akt 8, priest Piotr
+  Dutkowski), with lines rising to the right by about 50 px across the page; the
+  automatic slope fit of `tools/rebox.py` was off by ~20 px, so pass `--ends yL,yR`.
+  The acute accent is a small hook (`ᵓ`) above the letter (`Mieście`, `Ośmset`).
+  `ſ` followed by a letter with a loop on top looks like `ſk` but is read as `sz`
+  (`Tuszeskich`, `Broszewska`). `C` of `Chrzcie`/`Chrzestnymi` looks like a long `ſ`.
+  The scribe draws an arch over a final `o` that looks like a `d` (`ziego`).
 - **Puchaczów / Puhaczów:** the town was also spelled "Puhaczów" (the 1829
   record writes "Puhaczowie", "z Puhaczowa"). This is a period variant, not a
   scribal error: transcribe whichever form is written.
@@ -240,4 +247,5 @@ find to its table.
 | Franciszek_Skorniewski_1829 | pl | checked word by word; boxes set by hand along each sloping line; record spells "Skorniowski"; father "Jędrzey" and witness "Kozłowski" corrected; godmother "Kydicewska" and "Grześkie-wicz" uncertain |
 | Andrzej_Tuszewski_1842 | pl | checked word by word; boxes re-set with tools/rebox.py and checked in the word gallery; record spells "Tuszeski"; mother's maiden name "Kowalczyków" probable (K checked against "Kwietnia" in Akt 28); "pierwszey" written twice by the scribe |
 | Jan_Tuszewski_1866 | pl | checked word by word; boxes checked; record spells "Tuszeski"; mother's maiden name "Krzychowów" and priest's signature uncertain |
+| Marianna_Zakaszewska_1852 | pl | checked word by word; boxes set along each sloping line with tools/rebox.py and checked in the word gallery; father spelled "Zakaszeski"; mother "z Tuszeskich", witnesses "Dworak" and "Mieśtal", godparents "Grut" and "Broszewska" uncertain; priest Piotr (not Jakub) Dutkowski |
 | Franciszka_Krzychowiec_1844 | pl | checked word by word; boxes set along each sloping line and checked in the word gallery; same hand and priest as 1842; witness/godfather "Gnewiek", witness "Cyranczyk", godmother "Jędrzyczka" and mother's maiden name "Niewęgło-skich" uncertain |

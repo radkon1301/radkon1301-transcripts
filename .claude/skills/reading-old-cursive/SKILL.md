@@ -90,7 +90,9 @@ Salomea, Konstancja, Wiktoria, Apolonia.
 Surnames from this area seen so far: Skorniewski/Skorniowski, Tuszewski/Tuszeski,
 Giej, Abramowicz, Cichocki, Kozłowski, Bartnicki, Kwaśniowski, Brzozowski,
 Wolski, Madecki, Mazurkiewicz(owa), Kowalczyk, Dutkowski (priest, 1842 and 1844),
-Krzychowiec, Niewęgłowski (uncertain), Gnewiek (uncertain), Cyranczyk (uncertain).
+Krzychowiec, Niewęgłowski (uncertain), Gnewiek (uncertain), Cyranczyk (uncertain),
+Zakaszewski ("Zakaszeski", 1852), Dworak, Mieśtal/Mistal (uncertain), Grut (uncertain),
+Broszewska (uncertain). Priests: Jakub Dutkowski (1842, 1844), Piotr Dutkowski (1852).
 
 ## Older records (1700s and earlier): Latin parish books
 

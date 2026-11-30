@@ -1,0 +1,42 @@
+# Source transcription file (see CLAUDE.md, "Source format").
+# Used ONCE to create documents/data/<id>.js with tools/build_document.py.
+# After that, the .js data file is the source of truth (the website edits it).
+# Facts, notes and the detailed word notes are in the data file only.
+
+@id Marianna_Zakaszewska_1852
+@title Marianna Zakaszewska — akt urodzenia nr 8 (1852)
+@image documents/images/Marianna_Zakaszewska_1852.jpeg
+@original Marianna Zakaszewska 1852.jpg
+@language pl
+@script Polish cursive (Latin script), 1850s orthography
+@script_pl polskie pismo odręczne (alfabet łaciński), pisownia z lat 50. XIX w.
+
+@region margin | Margines | x=40-290
+@line y=108
+Akt 8.
+@line y=172
+Miasto Puhaczów
+
+@region body | Treść aktu | x=290-1535
+@line y=150
+Działo się w Mieście Puhaczowie dnia trzydziestego Stycznia Tysiąc Ośmset pięćdziesią-
+@line y=212
+tego drugiego roku o godzinie szóstey w wieczór. Stawił się Stanisław Zakaszeski{?nazwisko niepewne} mie-
+@line y=275
+szczanin lat trzydzieści dwa liczący z Puhaczowa w obecności Jędrzeja Dworaka{?nazwisko niepewne}
+@line y=338
+lat trzydzieści ośm i Franciszka Mieśtala{?nazwisko niepewne} lat pięćdziesiąt liczących obydwóch
+@line y=405
+mieszczan Puhaczowa i okazał Nam dziecię płci żeńskiey urodzone w Puhaczowie dnia
+@line y=472
+dwudziestego dziewiątego bieżącego miesiąca i roku o godzinie iedynastey przedpołudniem
+@line y=540
+z~iego małżonki Antoniny z Tuszeskich{?nazwisko niepewne} lat dwadzieścia dziewięć liczącey. Dziecięciu temu
+@line y=605
+na Chrzcie świętym odbytym w dniu dzisieyszym nadane zostało Imię Maryanna
+@line y=668
+a Rodzicami iego Chrzestnymi byli Antoni Grut{?nazwisko niepewne} i Małgorzata Broszewska.{?nazwisko niepewne} Akt ten stawa-
+@line y=740
+iącemu i świadkom przeczytany przez Nas podpisany Stawaiący i świadkowie
+@line y=815
+pisać nieumieią — Xiądz Piotr Dutkowski Administrator —

@@ -49,5 +49,12 @@ window.MANIFEST = [
   "language": "pl",
   "image": "documents/images/Jozef_Tuszewski_1818.jpeg",
   "data": "documents/data/Jozef_Tuszewski_1818.js"
+ },
+ {
+  "id": "Marianna_Zakaszewska_1852",
+  "title": "Marianna Zakaszewska — akt urodzenia nr 8 (1852)",
+  "language": "pl",
+  "image": "documents/images/Marianna_Zakaszewska_1852.jpeg",
+  "data": "documents/data/Marianna_Zakaszewska_1852.js"
  }
 ];
