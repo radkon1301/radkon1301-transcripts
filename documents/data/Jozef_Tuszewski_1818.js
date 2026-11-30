@@ -44,6 +44,7 @@ window.TRANSCRIPTS["Jozef_Tuszewski_1818"] = {
  "notes": [
   "Pisarz używa dawnej pisowni: długiego „ſ” (tu oddanego jako zwykłe „s”), „i” zamiast „j” („iego”, „iest”, „maiącey”, „Woiewodztwie”), „-ey” zamiast „-ej” („dziewiątey”, „Męzkiey”, „Starey”) oraz „wieczur” zamiast „wieczór”.",
   "Pisarz często pomija kreski i kropki („Jozef”, „ktore”, „małzonki”, „zyczeniem”, „Imie”, „Dziecie”). Transkrypcja zachowuje zapis z rękopisu.",
+  "Liczebnik „osiem” pisarz zapisuje jako „osim” („osimset”, „osimnastego”, „osim”, „osimdziesiątym”); kropka nad „i” stoi zwykle nad „m”.",
   "Słowo „oświaczaiąc” (wiersz 8) i „oświaczenia” (wiersz 11) zapisano bez „d”, tak jak w rękopisie. „pędziesiąt” (wiersz 14) to zapis liczebnika pięćdziesiąt (50).",
   "Nazwisko panieńskie matki odczytano jako „Osękiewiczow”; trzecia litera może być „ę” albo „z”, więc odczyt jest niepewny.",
   "„o godzinie”, „po uczynieniu”, „po przeczytaniu” i „w przytomności” pisarz pisze łącznie („ogodzinie”, „wprzytomności”…). W transkrypcji pokazano je jako jedno słowo.",
@@ -113,7 +114,7 @@ window.TRANSCRIPTS["Jozef_Tuszewski_1818"] = {
        "s": null
       },
       {
-       "t": "ośmset",
+       "t": "osimset",
        "b": [
         450,
         31,
@@ -125,7 +126,7 @@ window.TRANSCRIPTS["Jozef_Tuszewski_1818"] = {
        "s": null
       },
       {
-       "t": "ośmnastego",
+       "t": "osimnastego",
        "b": [
         566,
         31,
@@ -581,7 +582,7 @@ window.TRANSCRIPTS["Jozef_Tuszewski_1818"] = {
        "s": null
       },
       {
-       "t": "ośm,",
+       "t": "osim,",
        "b": [
         838,
         214,
@@ -819,7 +820,7 @@ window.TRANSCRIPTS["Jozef_Tuszewski_1818"] = {
        "s": null
       },
       {
-       "t": "ośmdziesiątym",
+       "t": "osimdziesiątym",
        "b": [
         517,
         295,

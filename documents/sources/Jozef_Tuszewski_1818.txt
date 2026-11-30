@@ -33,7 +33,7 @@
 
 @region body | Treść aktu | x=180-1345
 @line y=56
-Roku Tysiącznego ośmset ośmnastego dnia czternastego Miesiąca Lipca
+Roku Tysiącznego osimset osimnastego dnia czternastego Miesiąca Lipca
 @line y=95
 o~godzinie dziewiątey wieczur. Przed Nami Plebanem Puchaczowskim Sprawu-
 @line y=144
@@ -41,11 +41,11 @@ iącym obowiązki Urzędnika stanu Cywilnego Gminy Puchaczowskiey Powia-
 @line y=188
 tu Chełmskiego w Woiewodztwie Lubelskim.— Stawił się Jan Tuszewski.
 @line y=231
-mieszczan i rolnik, liczący lat trzydzieści ośm, w miasteczku Puchaczowie
+mieszczan i rolnik, liczący lat trzydzieści osim, w miasteczku Puchaczowie
 @line y=270
 zamieszkały, i okazał nam Dziecie płci Męzkiey, ktore się urodziło w domu
 @line y=311
-iego pod Numerem ośmdziesiątym pierwszym, na dniu czternastym Miesiąca
+iego pod Numerem osimdziesiątym pierwszym, na dniu czternastym Miesiąca
 @line y=353
 Lipca roku bieżącego, o~godzinie dziewiątey wieczur, oświaczaiąc iż iest
 @line y=397
