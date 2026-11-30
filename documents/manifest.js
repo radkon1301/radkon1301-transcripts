@@ -23,6 +23,13 @@ window.MANIFEST = [
   "data": "documents/data/Franciszek_Skorniewski_1829.js"
  },
  {
+  "id": "Franciszka_Krzychowiec_1844",
+  "title": "Franciszka Krzychowiec — akt urodzenia nr 59 (1844)",
+  "language": "pl",
+  "image": "documents/images/Franciszka_Krzychowiec_1844.jpeg",
+  "data": "documents/data/Franciszka_Krzychowiec_1844.js"
+ },
+ {
   "id": "Jan_Tuszewski_1866",
   "title": "Jan Tuszewski — akt urodzenia nr 63 (1866)",
   "language": "pl",

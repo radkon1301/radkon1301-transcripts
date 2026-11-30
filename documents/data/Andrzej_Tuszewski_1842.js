@@ -92,9 +92,9 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "27",
        "b": [
-        390,
+        388,
         112,
-        42,
+        58,
         42
        ],
        "u": false,
@@ -167,10 +167,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "Działo",
        "b": [
-        485,
-        113,
-        87,
-        41
+        462,
+        106,
+        112,
+        46
        ],
        "u": false,
        "n": "",
@@ -179,10 +179,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "się",
        "b": [
-        575,
-        115,
-        32,
-        40
+        574,
+        108,
+        37,
+        46
        ],
        "u": false,
        "n": "",
@@ -191,10 +191,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "w Mieście",
        "b": [
-        610,
-        116,
-        135,
-        43
+        611,
+        110,
+        131,
+        46
        ],
        "u": false,
        "n": "",
@@ -203,10 +203,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "Puhaczowie",
        "b": [
-        750,
-        120,
-        147,
-        43
+        742,
+        114,
+        166,
+        46
        ],
        "u": false,
        "n": "",
@@ -215,10 +215,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "dnia",
        "b": [
-        900,
-        124,
-        52,
-        40
+        908,
+        117,
+        73,
+        46
        ],
        "u": false,
        "n": "",
@@ -227,10 +227,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "dwudziestego",
        "b": [
-        955,
-        125,
-        172,
-        44
+        981,
+        120,
+        170,
+        46
        ],
        "u": false,
        "n": "",
@@ -239,10 +239,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "piątego",
        "b": [
-        1148,
-        131,
-        99,
-        41
+        1151,
+        124,
+        113,
+        46
        ],
        "u": false,
        "n": "",
@@ -251,10 +251,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "Miesiąca",
        "b": [
-        1262,
-        134,
-        118,
-        42
+        1264,
+        127,
+        135,
+        46
        ],
        "u": false,
        "n": "",
@@ -263,10 +263,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "Marca",
        "b": [
-        1380,
-        137,
-        77,
-        41
+        1399,
+        130,
+        61,
+        46
        ],
        "u": false,
        "n": "",
@@ -276,9 +276,9 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
        "t": "Tysiąc",
        "b": [
         1460,
-        139,
-        75,
-        41
+        132,
+        132,
+        46
        ],
        "u": false,
        "n": "",
@@ -287,10 +287,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "Ośmset",
        "b": [
-        1540,
-        141,
-        162,
-        44
+        1592,
+        136,
+        107,
+        46
        ],
        "u": false,
        "n": "",
@@ -304,10 +304,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "czterdziestego",
        "b": [
-        460,
-        162,
-        190,
-        44
+        491,
+        157,
+        166,
+        46
        ],
        "u": false,
        "n": "",
@@ -316,10 +316,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "drugiego",
        "b": [
-        652,
-        167,
-        94,
-        42
+        657,
+        161,
+        113,
+        46
        ],
        "u": false,
        "n": "",
@@ -328,10 +328,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "roku",
        "b": [
-        750,
-        170,
-        52,
-        40
+        770,
+        163,
+        57,
+        46
        ],
        "u": false,
        "n": "",
@@ -340,10 +340,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "o godzinie",
        "b": [
-        805,
-        172,
-        143,
-        43
+        827,
+        166,
+        122,
+        46
        ],
        "u": false,
        "n": "",
@@ -352,10 +352,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "piątey",
        "b": [
-        950,
-        176,
-        72,
-        41
+        949,
+        169,
+        89,
+        46
        ],
        "u": false,
        "n": "",
@@ -364,10 +364,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "popołudnia",
        "b": [
-        1025,
-        178,
-        160,
-        43
+        1038,
+        173,
+        147,
+        46
        ],
        "u": false,
        "n": "",
@@ -376,10 +376,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "Stawił",
        "b": [
-        1195,
-        183,
-        97,
-        41
+        1185,
+        176,
+        111,
+        46
        ],
        "u": false,
        "n": "",
@@ -388,10 +388,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "się",
        "b": [
-        1295,
-        185,
-        37,
-        40
+        1296,
+        179,
+        45,
+        46
        ],
        "u": false,
        "n": "",
@@ -400,10 +400,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "Józef",
        "b": [
-        1335,
-        186,
-        90,
-        42
+        1341,
+        180,
+        80,
+        46
        ],
        "u": false,
        "n": "",
@@ -412,10 +412,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "Tuszeski",
        "b": [
-        1430,
-        189,
-        117,
-        42
+        1421,
+        183,
+        119,
+        46
        ],
        "u": true,
        "n": "W rękopisie bez „w”: Tuszeski (tak samo w akcie syna z 1866 r.); rodzina znana jako Tuszewski",
@@ -424,10 +424,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "Mieszczanin",
        "b": [
-        1550,
-        193,
-        155,
-        43
+        1540,
+        187,
+        161,
+        46
        ],
        "u": false,
        "n": "",
@@ -441,10 +441,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "lat",
        "b": [
-        478,
-        213,
-        24,
-        40
+        480,
+        206,
+        35,
+        46
        ],
        "u": false,
        "n": "",
@@ -453,10 +453,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "dwadzieścia",
        "b": [
-        503,
-        214,
-        142,
-        43
+        515,
+        208,
+        173,
+        46
        ],
        "u": false,
        "n": "",
@@ -465,10 +465,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "cztery",
        "b": [
-        645,
-        218,
-        107,
-        42
+        688,
+        212,
+        72,
+        46
        ],
        "u": false,
        "n": "",
@@ -477,10 +477,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "maiący",
        "b": [
-        756,
-        221,
-        94,
-        41
+        760,
+        214,
+        110,
+        46
        ],
        "u": false,
        "n": "",
@@ -489,10 +489,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "w Puhaczowie",
        "b": [
-        855,
-        223,
-        205,
-        45
+        870,
+        218,
+        188,
+        46
        ],
        "u": false,
        "n": "",
@@ -501,10 +501,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "zamieszkały",
        "b": [
-        1060,
-        229,
-        130,
-        42
+        1058,
+        223,
+        167,
+        46
        ],
        "u": false,
        "n": "",
@@ -513,10 +513,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "w obecności",
        "b": [
-        1192,
-        232,
-        174,
-        44
+        1225,
+        227,
+        156,
+        46
        ],
        "u": false,
        "n": "",
@@ -525,10 +525,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "Antoniego",
        "b": [
-        1368,
-        237,
-        129,
-        42
+        1381,
+        232,
+        150,
+        46
        ],
        "u": false,
        "n": "",
@@ -537,10 +537,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "Wolskiego",
        "b": [
-        1500,
-        240,
-        202,
-        45
+        1531,
+        236,
+        168,
+        46
        ],
        "u": false,
        "n": "",
@@ -554,10 +554,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "lat",
        "b": [
-        475,
-        264,
-        47,
-        41
+        476,
+        256,
+        49,
+        46
        ],
        "u": false,
        "n": "",
@@ -566,10 +566,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "dwadzieścia",
        "b": [
-        524,
-        266,
-        176,
-        43
+        525,
+        259,
+        181,
+        46
        ],
        "u": false,
        "n": "",
@@ -578,10 +578,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "trzy",
        "b": [
-        704,
-        270,
-        58,
-        40
+        706,
+        262,
+        51,
+        46
        ],
        "u": false,
        "n": "",
@@ -590,10 +590,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "i",
        "b": [
-        764,
-        271,
-        12,
-        39
+        757,
+        263,
+        17,
+        46
        ],
        "u": false,
        "n": "",
@@ -602,10 +602,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "Karola",
        "b": [
-        778,
-        271,
-        104,
-        42
+        774,
+        265,
+        102,
+        46
        ],
        "u": false,
        "n": "",
@@ -614,10 +614,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "Madeckiego",
        "b": [
-        885,
-        274,
-        167,
-        43
+        876,
+        268,
+        149,
+        46
        ],
        "u": false,
        "n": "",
@@ -626,10 +626,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "lat",
        "b": [
-        1052,
-        278,
-        30,
-        39
+        1025,
+        271,
+        53,
+        46
        ],
        "u": false,
        "n": "",
@@ -638,10 +638,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "dwadzieścia",
        "b": [
-        1084,
-        278,
-        161,
-        43
+        1078,
+        274,
+        167,
+        46
        ],
        "u": false,
        "n": "",
@@ -651,9 +651,9 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
        "t": "cztery",
        "b": [
         1245,
-        282,
-        77,
-        41
+        277,
+        73,
+        46
        ],
        "u": false,
        "n": "",
@@ -662,10 +662,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "maiących",
        "b": [
-        1322,
-        284,
-        140,
-        42
+        1318,
+        280,
+        128,
+        46
        ],
        "u": false,
        "n": "",
@@ -674,10 +674,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "obydwoch",
        "b": [
-        1465,
-        287,
-        115,
-        42
+        1446,
+        283,
+        138,
+        46
        ],
        "u": true,
        "n": "Samogłoska po „w” niewyraźna: obydwoch albo obydwuch",
@@ -686,10 +686,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "Mieszczan",
        "b": [
-        1580,
-        290,
-        125,
-        41
+        1584,
+        287,
+        113,
+        46
        ],
        "u": true,
        "n": "Koniec wiersza ściśnięty; ostatnie litery niewyraźne",
@@ -703,10 +703,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "w Puhaczowie",
        "b": [
-        468,
-        312,
-        174,
-        43
+        459,
+        308,
+        187,
+        46
        ],
        "u": false,
        "n": "",
@@ -715,10 +715,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "zamieszkałych",
        "b": [
-        642,
-        316,
-        190,
-        44
+        646,
+        312,
+        203,
+        46
        ],
        "u": false,
        "n": "",
@@ -727,10 +727,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "i",
        "b": [
-        836,
-        321,
+        849,
+        315,
         16,
-        40
+        46
        ],
        "u": false,
        "n": "",
@@ -739,10 +739,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "okazał",
        "b": [
-        855,
-        322,
-        93,
-        41
+        865,
+        317,
+        91,
+        46
        ],
        "u": false,
        "n": "",
@@ -751,10 +751,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "Nam",
        "b": [
-        958,
-        324,
-        59,
-        41
+        956,
+        318,
+        56,
+        46
        ],
        "u": false,
        "n": "",
@@ -763,10 +763,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "dziecię",
        "b": [
-        1018,
-        326,
-        84,
-        41
+        1012,
+        320,
+        90,
+        46
        ],
        "u": false,
        "n": "",
@@ -775,10 +775,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "płci",
        "b": [
-        1103,
-        328,
-        49,
-        40
+        1102,
+        322,
+        70,
+        46
        ],
        "u": false,
        "n": "",
@@ -787,10 +787,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "męzkiey",
        "b": [
-        1158,
-        329,
-        94,
-        41
+        1172,
+        324,
+        113,
+        46
        ],
        "u": false,
        "n": "",
@@ -799,10 +799,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "urodzone",
        "b": [
-        1255,
-        332,
-        102,
-        41
+        1285,
+        327,
+        115,
+        46
        ],
        "u": false,
        "n": "",
@@ -811,10 +811,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "w Puhaczowie",
        "b": [
-        1360,
-        334,
-        197,
-        44
+        1400,
+        331,
+        180,
+        46
        ],
        "u": false,
        "n": "",
@@ -823,10 +823,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "dnia",
        "b": [
-        1557,
-        339,
-        85,
-        41
+        1580,
+        334,
+        77,
+        46
        ],
        "u": false,
        "n": "",
@@ -835,10 +835,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "te-",
        "b": [
-        1645,
-        341,
-        60,
-        41
+        1657,
+        336,
+        46,
+        46
        ],
        "u": false,
        "n": "",
@@ -853,10 +853,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "goż",
        "b": [
-        472,
-        364,
-        45,
-        40
+        455,
+        357,
+        62,
+        46
        ],
        "u": false,
        "n": "",
@@ -866,10 +866,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "bieżącego",
        "b": [
-        520,
-        366,
-        132,
-        41
+        517,
+        359,
+        145,
+        46
        ],
        "u": false,
        "n": "",
@@ -878,10 +878,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "miesiąca",
        "b": [
-        655,
-        368,
-        107,
-        42
+        662,
+        362,
+        131,
+        46
        ],
        "u": false,
        "n": "",
@@ -890,10 +890,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "i",
        "b": [
-        762,
-        371,
-        10,
-        39
+        793,
+        363,
+        13,
+        46
        ],
        "u": false,
        "n": "",
@@ -902,10 +902,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "roku",
        "b": [
-        773,
-        371,
-        44,
-        40
+        806,
+        364,
+        66,
+        46
        ],
        "u": false,
        "n": "",
@@ -914,10 +914,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "o godzinie",
        "b": [
-        820,
-        372,
-        127,
-        42
+        872,
+        367,
+        137,
+        46
        ],
        "u": false,
        "n": "",
@@ -926,10 +926,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "pierwszey",
        "b": [
-        950,
-        375,
-        187,
-        43
+        1009,
+        370,
+        145,
+        46
        ],
        "u": false,
        "n": "",
@@ -938,10 +938,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "pierwszey",
        "b": [
-        1140,
-        379,
-        127,
-        42
+        1154,
+        373,
+        138,
+        46
        ],
        "u": true,
        "n": "Słowo powtórzone przez pisarza",
@@ -950,10 +950,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "popołudniu",
        "b": [
-        1270,
-        382,
-        132,
-        42
+        1292,
+        376,
+        155,
+        46
        ],
        "u": false,
        "n": "",
@@ -962,10 +962,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "z iego",
        "b": [
-        1405,
-        385,
-        97,
-        41
+        1447,
+        378,
+        74,
+        46
        ],
        "u": false,
        "n": "",
@@ -974,10 +974,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "małżonki",
        "b": [
-        1518,
-        387,
-        144,
-        42
+        1521,
+        380,
+        140,
+        46
        ],
        "u": false,
        "n": "",
@@ -986,10 +986,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "Ka-",
        "b": [
-        1665,
-        390,
-        40,
-        40
+        1661,
+        382,
+        44,
+        46
        ],
        "u": false,
        "n": "",
@@ -1004,10 +1004,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "tarzyny",
        "b": [
-        475,
-        413,
-        102,
-        42
+        455,
+        407,
+        141,
+        46
        ],
        "u": false,
        "n": "",
@@ -1017,10 +1017,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "z",
        "b": [
-        588,
-        416,
-        34,
-        40
+        596,
+        409,
+        19,
+        46
        ],
        "u": false,
        "n": "",
@@ -1029,10 +1029,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "Kowalczyków",
        "b": [
-        622,
-        417,
-        225,
-        44
+        615,
+        411,
+        207,
+        46
        ],
        "u": true,
        "n": "Odczyt prawdopodobny: „K” jak w „Ka-tarzyny” i „Kwietnia” (akt 28), wyraźne zakończenie „-lczyków”; łuk nad „-wa-” to ozdobnik pisarza, nie litera „d”",
@@ -1041,10 +1041,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "lat",
        "b": [
-        850,
-        422,
-        42,
-        40
+        822,
+        414,
+        43,
+        46
        ],
        "u": false,
        "n": "",
@@ -1053,10 +1053,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "dwadzieścia",
        "b": [
-        895,
-        423,
-        161,
-        43
+        865,
+        417,
+        179,
+        46
        ],
        "u": false,
        "n": "",
@@ -1065,10 +1065,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "ieden",
        "b": [
-        1056,
-        427,
-        69,
-        41
+        1044,
+        419,
+        68,
+        46
        ],
        "u": false,
        "n": "",
@@ -1077,10 +1077,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "maiącey.",
        "b": [
-        1125,
-        429,
-        103,
-        41
+        1112,
+        422,
+        124,
+        46
        ],
        "u": false,
        "n": "",
@@ -1089,10 +1089,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "Dziecięciu",
        "b": [
-        1252,
-        432,
-        145,
-        42
+        1265,
+        425,
+        114,
+        46
        ],
        "u": false,
        "n": "",
@@ -1101,10 +1101,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "temu",
        "b": [
-        1400,
-        435,
-        62,
-        41
+        1379,
+        427,
+        54,
+        46
        ],
        "u": false,
        "n": "",
@@ -1113,10 +1113,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "na",
        "b": [
-        1464,
-        437,
-        33,
-        40
+        1433,
+        428,
+        41,
+        46
        ],
        "u": false,
        "n": "",
@@ -1125,10 +1125,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "Chrzcie",
        "b": [
-        1497,
-        438,
-        105,
-        41
+        1474,
+        429,
+        113,
+        46
        ],
        "u": false,
        "n": "",
@@ -1137,10 +1137,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "świętym",
        "b": [
-        1605,
-        440,
-        97,
-        41
+        1587,
+        432,
+        113,
+        46
        ],
        "u": false,
        "n": "",
@@ -1154,10 +1154,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "Odbytym",
        "b": [
-        458,
-        467,
-        144,
-        42
+        455,
+        459,
+        142,
+        46
        ],
        "u": false,
        "n": "",
@@ -1166,10 +1166,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "w dniu",
        "b": [
-        605,
-        470,
-        92,
-        41
+        597,
+        462,
+        114,
+        46
        ],
        "u": false,
        "n": "",
@@ -1178,10 +1178,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "dzisieyszym",
        "b": [
-        700,
-        472,
-        162,
-        42
+        711,
+        465,
+        159,
+        46
        ],
        "u": false,
        "n": "",
@@ -1190,10 +1190,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "nadane",
        "b": [
-        862,
-        475,
-        100,
-        41
+        870,
+        467,
+        114,
+        46
        ],
        "u": false,
        "n": "",
@@ -1202,10 +1202,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "zostało",
        "b": [
-        985,
-        478,
-        100,
-        41
+        984,
+        470,
+        109,
+        46
        ],
        "u": false,
        "n": "",
@@ -1214,10 +1214,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "Imię",
        "b": [
-        1090,
-        480,
-        60,
-        40
+        1093,
+        472,
+        103,
+        46
        ],
        "u": false,
        "n": "",
@@ -1226,10 +1226,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "Andrzey",
        "b": [
-        1172,
-        482,
-        158,
-        42
+        1196,
+        475,
+        194,
+        46
        ],
        "u": false,
        "n": "",
@@ -1238,10 +1238,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "a",
        "b": [
-        1400,
-        486,
-        14,
-        39
+        1390,
+        477,
+        15,
+        46
        ],
        "u": false,
        "n": "",
@@ -1250,10 +1250,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "rodzicami",
        "b": [
-        1414,
-        486,
-        131,
-        42
+        1405,
+        478,
+        139,
+        46
        ],
        "u": false,
        "n": "",
@@ -1262,10 +1262,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "iego",
        "b": [
-        1545,
-        489,
-        52,
-        40
+        1544,
+        480,
+        56,
+        46
        ],
        "u": false,
        "n": "",
@@ -1275,9 +1275,9 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
        "t": "chrzestny-",
        "b": [
         1600,
-        490,
-        105,
-        41
+        482,
+        108,
+        46
        ],
        "u": false,
        "n": "",
@@ -1292,10 +1292,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "mi",
        "b": [
-        476,
-        517,
-        26,
-        40
+        480,
+        510,
+        40,
+        46
        ],
        "u": true,
        "n": "Pierwszą kreskę „m” zasłania linia marginesu; widać „ni”",
@@ -1305,10 +1305,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "byli",
        "b": [
-        505,
-        518,
-        42,
-        40
+        520,
+        511,
+        72,
+        46
        ],
        "u": false,
        "n": "",
@@ -1317,10 +1317,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "wyżey",
        "b": [
-        548,
-        519,
-        64,
-        41
+        592,
+        513,
+        89,
+        46
        ],
        "u": false,
        "n": "",
@@ -1329,10 +1329,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "wspomniany",
        "b": [
-        615,
-        521,
-        157,
-        42
+        681,
+        516,
+        190,
+        46
        ],
        "u": false,
        "n": "",
@@ -1341,10 +1341,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "Antoni",
        "b": [
-        795,
-        525,
-        90,
-        41
+        871,
+        519,
+        114,
+        46
        ],
        "u": false,
        "n": "",
@@ -1353,10 +1353,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "Wolski",
        "b": [
-        893,
-        527,
-        189,
-        44
+        985,
+        521,
+        114,
+        46
        ],
        "u": false,
        "n": "",
@@ -1365,10 +1365,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "i",
        "b": [
-        1084,
-        532,
-        16,
-        39
+        1099,
+        523,
+        21,
+        46
        ],
        "u": false,
        "n": "",
@@ -1377,10 +1377,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "Franciszka",
        "b": [
-        1105,
-        532,
-        137,
-        43
+        1120,
+        525,
+        165,
+        46
        ],
        "u": false,
        "n": "",
@@ -1389,10 +1389,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "Mazurkiewiczowa.",
        "b": [
-        1245,
-        536,
-        270,
-        45
+        1285,
+        530,
+        277,
+        46
        ],
        "u": false,
        "n": "",
@@ -1401,10 +1401,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "Akt",
        "b": [
-        1540,
-        543,
-        70,
-        40
+        1562,
+        533,
+        75,
+        46
        ],
        "u": false,
        "n": "",
@@ -1413,10 +1413,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "ten",
        "b": [
-        1612,
-        544,
-        88,
-        41
+        1637,
+        535,
+        61,
+        46
        ],
        "u": false,
        "n": "",
@@ -1430,10 +1430,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "Stawaiącemu",
        "b": [
-        472,
-        567,
-        170,
-        43
+        480,
+        561,
+        199,
+        46
        ],
        "u": false,
        "n": "",
@@ -1442,10 +1442,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "i",
        "b": [
-        644,
-        571,
-        14,
-        40
+        679,
+        564,
+        25,
+        46
        ],
        "u": false,
        "n": "",
@@ -1454,10 +1454,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "świadkom",
        "b": [
-        708,
-        573,
-        137,
-        42
+        704,
+        566,
+        144,
+        46
        ],
        "u": false,
        "n": "",
@@ -1466,10 +1466,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "przeczytany,",
        "b": [
-        845,
-        576,
-        182,
-        43
+        848,
+        569,
+        153,
+        46
        ],
        "u": false,
        "n": "",
@@ -1478,10 +1478,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "przez",
        "b": [
-        1035,
-        580,
-        55,
-        40
+        1001,
+        572,
+        82,
+        46
        ],
        "u": false,
        "n": "",
@@ -1490,10 +1490,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "Nas",
        "b": [
-        1090,
-        581,
-        55,
-        41
+        1083,
+        574,
+        73,
+        46
        ],
        "u": false,
        "n": "",
@@ -1502,10 +1502,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "podpisany,",
        "b": [
-        1148,
-        583,
-        154,
-        42
+        1156,
+        577,
+        166,
+        46
        ],
        "u": false,
        "n": "",
@@ -1514,10 +1514,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "gdyż",
        "b": [
-        1310,
-        586,
-        77,
-        41
+        1322,
+        580,
+        63,
+        46
        ],
        "u": true,
        "n": "Zapis bardzo ścisły (g, d z pętlą, yż), taki sam jak w akcie nr 26 u góry strony",
@@ -1526,10 +1526,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "stawaiący",
        "b": [
-        1395,
-        588,
-        107,
-        42
+        1385,
+        582,
+        144,
+        46
        ],
        "u": false,
        "n": "",
@@ -1538,10 +1538,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "i",
        "b": [
-        1505,
-        591,
-        12,
-        39
+        1529,
+        584,
+        18,
+        46
        ],
        "u": false,
        "n": "",
@@ -1550,10 +1550,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "świadkowie",
        "b": [
-        1520,
-        591,
-        185,
-        43
+        1547,
+        586,
+        156,
+        46
        ],
        "u": false,
        "n": "",
@@ -1567,10 +1567,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "pisać",
        "b": [
-        478,
-        619,
-        79,
-        40
+        482,
+        611,
+        76,
+        46
        ],
        "u": false,
        "n": "",
@@ -1579,10 +1579,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "nie umieią.",
        "b": [
-        560,
-        620,
-        157,
-        43
+        558,
+        614,
+        163,
+        46
        ],
        "u": false,
        "n": "",
@@ -1591,10 +1591,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "Xiądz",
        "b": [
-        752,
-        625,
-        95,
-        41
+        749,
+        618,
+        101,
+        46
        ],
        "u": false,
        "n": "",
@@ -1603,10 +1603,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "Jakób",
        "b": [
-        852,
-        627,
-        85,
-        41
+        850,
+        620,
+        95,
+        46
        ],
        "u": false,
        "n": "",
@@ -1615,10 +1615,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "Dutkowski",
        "b": [
-        958,
-        629,
-        174,
-        43
+        945,
+        623,
+        194,
+        46
        ],
        "u": false,
        "n": "",
@@ -1627,10 +1627,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
       {
        "t": "Administrator.",
        "b": [
-        1140,
-        634,
-        162,
-        42
+        1139,
+        629,
+        241,
+        46
        ],
        "u": false,
        "n": "",
@@ -1654,7 +1654,7 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
   918
  ],
  "status": {
-  "boxes": "checked against overlays; boxes set by hand along each sloping line",
+  "boxes": "re-set with tools/rebox.py along each sloping line; every word checked in the word gallery",
   "reviewed": true
  }
 };

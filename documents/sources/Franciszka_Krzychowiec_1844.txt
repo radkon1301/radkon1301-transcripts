@@ -1,0 +1,70 @@
+# Source transcription file (see CLAUDE.md, "Source format").
+# Used ONCE to create documents/data/<id>.js with tools/build_document.py.
+# After that, the .js data file is the source of truth (the website edits it).
+
+@id Franciszka_Krzychowiec_1844
+@title Franciszka Krzychowiec — akt urodzenia nr 59 (1844)
+@image documents/images/Franciszka_Krzychowiec_1844.jpeg
+@original Franciszka Krzychowiec1844.png
+@language pl
+@script Polish cursive (Latin script), 1840s orthography
+@script_pl polskie pismo odręczne (alfabet łaciński), pisownia z lat 40. XIX w.
+
+@fact Typ aktu = Akt urodzenia i chrztu nr 59 (akta stanu cywilnego parafii Puchaczów)
+@fact Miejsce = Puchaczów (miasto), w akcie „Puhaczów”, „w Puhaczowie”
+@fact Data spisania aktu = 19 maja 1844, godz. 16:00 („o godzinie czwartey popołudniu”)
+@fact Dziecko = Franciszka Krzychowiec, płeć żeńska
+@fact Data urodzenia = 19 maja 1844 („dnia dzisieyszego”), godz. 11:00 („o godzinie iedynastey przedpołudniem”), Puchaczów
+@fact Ojciec = Antoni Krzychowiec, mieszczanin, 29 lat, zam. w Puchaczowie; podpisał akt własnoręcznie
+@fact Matka = Rozalia (w akcie „Rozalij”) z Niewęgłowskich (w akcie „z Niewęgło-skich”, odczyt niepewny), 26 lat
+@fact Świadkowie = Maciej Gnewiek (31 l.; nazwisko niepewne) i Józef Cyranczyk (42 l.; nazwisko niepewne), obaj mieszczanie zam. w Puchaczowie
+@fact Chrzest = w dniu spisania aktu; imię Franciszka
+@fact Rodzice chrzestni = Maciej Gnewiek (ten sam co pierwszy świadek) i Maryanna Jędrzyczka (nazwisko niepewne)
+@fact Podpisali = ks. Jakub (w akcie „Jakób”) Dutkowski, administrator parafii, oraz ojciec Antoni Krzychowiec; świadkowie pisać nie umieli
+@fact Rodzina = Matka „z Krzychowów” występuje w akcie Jana Tuszewskiego z 1866 r. To może być ta sama rodzina co tutaj (Krzychowiec), ale ten akt tego nie potwierdza.
+@note Pismo jest bardzo podobne do aktu Andrzeja Tuszewskiego z 1842 r. (ten sam administrator, ks. Jakub Dutkowski, i prawdopodobnie ten sam pisarz): wąskie, pochylone, z dużymi zawijasami wchodzącymi w sąsiednie wiersze. Pisarz pisze łącznie m.in. „wMieście”, „ogodzinie”, „wobe-cności”, „ziego”, „wdniu”, „nieumieią”; w transkrypcji są to jeden wyraz ze spacją (jedna ramka).
+@note Podpis „Antoni Krzychowiec” na końcu aktu jest inną ręką (ojciec umiał pisać). W treści aktu nazwisko zapisano tak samo: „Krzychowiec”.
+@note Nazwisko pierwszego świadka (wiersz 4) i ojca chrzestnego (wiersz 10) to ta sama osoba („wyżey wspomniany Maciey”). W wierszu 10 widać „Gnewiek”; w wierszu 4 dopełniacz, w którym przedostatnia sylaba wygląda jak „-iu-” albo „-in-” („Gnewiuka”, „Gnewinka”). W tym piśmie otwarte „e” przypomina „u”, więc przyjęto „Gnewieka”. Druga litera może być też „r” („Grewiek”); możliwe także „Gniewek”. Odczyt niepewny.
+@note Nazwisko drugiego świadka odczytano „Cyranczyka” (mianownik Cyranczyk lub Cyrańczyk); litery po „Cy-” ściśnięte, odczyt niepewny.
+@note Nazwisko matki chrzestnej odczytano „Jędrzyczka”; po „J” widać kształt podobny do „as” (zapewne „ę”), potem „d” z pętlą, „rzy”, „cz” z długim ogonkiem i „ka”. Odczyt niepewny.
+@note Nazwisko panieńskie matki jest podzielone między wiersze 7 i 8: „z Niewęgło-” / „skich”. Pierwsza litera w wierszu 8 to „s” albo „c”. Brak „w” (Niewęgło-skich zamiast Niewęgłowskich) przypomina zapis „Tuszeski” w akcie z 1842 r. Imię matki zapisano „Rozalij” (dawna forma dopełniacza).
+@note W wierszach 5–6 słowo „dziecię” podzielono „dzi-” / „cię”; „e” na końcu wiersza 5 albo zlało się z „z”, albo zostało pominięte.
+@note Pisownia oryginału: „Puhaczów”/„Puhaczowie” (dawna forma nazwy Puchaczów), „-ey” zamiast „-ej” („czwartey”, „żeńskiey”, „iedynastey”, „liczącey”, „dzisieyszym”, „wyżey”), „i” zamiast „j” („iego”, „ieden”, „umieią”, „Stawaiącemu”), „Maciey”, „Oyca”, „Jakób”, „Xiądz”, „obydwoch”, „Maryanna”. Imię dziecka wpisano większymi literami i podkreślono.
+@note Kreski i kropki (ą, ę, ś, ż…) są w skanie miejscami słabo widoczne. Transkrypcja podaje je tam, gdzie je widać lub gdzie wymaga ich wyraz.
+@note Na skanie widać też koniec poprzedniego aktu u góry (chrzest Jana, chrzestni Andrzej Skorniewski i Maryanna Brzozowska), początek aktu nr 60 u dołu oraz fragment innej strony księgi z lewej. Nie są transkrybowane.
+
+@region margin | Margines | x=225-425
+@line y=219
+Akt 59.
+@line y=268
+Miasto Puha-
+@line y=300
+czów
+
+@region body | Treść aktu | x=425-1690
+@line y=248
+Działo się w~Mieście Puhaczowie dnia dziewiętnastego Miesiąca Maja Tysiąc Ośmset czterdzie-
+@line y=299
+stego czwartego roku o~godzinie czwartey popołudniu Stawił się Antoni Krzychowiec
+@line y=349
+Mieszczanin lat dwadzieścia dziewięć liczący w~Mieście Puhaczowie zamieszkały w~obe-
+@line y=399
+cności Macieja Gnewieka{?Odczyt niepewny: przedostatnia sylaba wygląda jak „-iu-” lub „-in-” (Gnewiuka/Gnewinka); ojciec chrzestny w wierszu 10 to „Gnewiek”} lat trzydzieści ieden i Józefa Cyranczyka{?Odczyt niepewny: litery po „Cy-” ściśnięte} lat czterdzieści dwa
+@line y=452
+liczących obydwoch Mieszczan w~Mieście Puhaczowie zamieszkałych i okazał Nam dzi-{?„e” niewidoczne lub zlane z „z”}
+@line y=507
+cię płci żeńskiey urodzone w~Mieście Puhaczowie dnia dzisieyszego bieżącego miesią-
+@line y=559
+ca i roku o~godzinie iedynastey przedpołudniem z~iego małżonki Rozalij z Niewęgło-
+@line y=615
+skich{?Pierwsza litera „s” albo „c”; całość: z Niewęgło-skich (Niewęgłowskich)} lat dwadzieścia sześć liczącey. Dziecięciu temu na Chrzcie świętym odbytym
+@line y=670
+w~dniu dzisieyszym nadane zostało Imię Franciszka a rodzicami iego chrze-
+@line y=714
+stnymi byli wyżey wspomniany Maciey Gnewiek{?Odczyt niepewny: druga litera „n” albo „r”; możliwe też „Gniewek”} i Maryanna Jędrzyczka{?Odczyt niepewny: po „J” kształt jak „as” (zapewne „ę”), potem d, rzy, cz, ka}
+@line y=770
+Akt ten Stawaiącemu i świadkom przeczytany przez Nas i Oyca dziecięcia podpisa-
+@line y=824
+ny, gdyż świadkowie pisać nie~umieią. Xiądz Jakób Dutkowski Admini-
+@line y=865
+strator. Antoni~Krzychowiec

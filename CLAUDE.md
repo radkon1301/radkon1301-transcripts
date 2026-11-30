@@ -25,7 +25,8 @@ documents/
   manifest.js              generated list of documents, used by the viewer
 inbox/                     put NEW scans here (unprocessed)
 tools/                     Python (Pillow only, no numpy) helpers
-                           (zoom.py: enlarged word crops for reading letter by letter)
+                           (zoom.py: enlarged word crops for reading letter by letter;
+                            rebox.py: word boxes along sloping lines, word gallery check)
 .claude/skills/reading-old-cursive/   reading method, letter traps, past misreadings
 work/                      scratch output (overlays); safe to delete, may not exist
 .claude/launch.json        static server, only for previewing in the Claude app
@@ -58,6 +59,24 @@ given, e.g. `Antoni_Giej_1913`. If two people have the same id, add `_2`.
    `{b=x,y,w,h}` on the word in the source and rebuild with `--force`. Only use
    `--force` if nobody has edited the data file in the viewer; otherwise fix the
    boxes in the viewer (Edit mode → Redraw box) or with `tools/doclib.py`.
+   **Then check every word with the gallery**:
+   `python3 tools/rebox.py <id> --gallery` writes `work/rebox/<id>_gallery_*.png`,
+   one crop per word under its transcription, with the box edges in red. A wrong
+   box is obvious there (the crop shows a different word), while a whole-page
+   overlay hides errors of 50–100 px.
+   **Sloping or tightly joined lines** (1829, 1842, 1844 hands): the automatic
+   boxes fail there. Use `tools/rebox.py` line by line. It fits the line's slope
+   from the ink and cuts the line into numbered tiles at the ink gaps (and at the
+   faintest column of any wide tile):
+   `python3 tools/rebox.py <id> body 3` prints a proposal such as
+   `0-1 2-5 6-7 …` (one item per word) and writes `_tiles.png` and `_words.png`.
+   Correct the proposal by looking at the numbered tiles, then save it with
+   `--set "0-1 2-5 6-7 …"`. An item is a tile range `A-B`, one tile `A`, or uses
+   `xN` for a pixel edge inside a tile (`7-x774 x774-9`). Leave out page edges,
+   dashes and margin text that fall in the band. Don't read x positions off a wide
+   picture: that put boxes 50–100 px out in 1842. Group the numbered tiles.
+   `--set` changes only the boxes of that line, never the words, so it is safe on
+   a data file edited in the viewer.
 7. For Russian (or Latin/German…) records add an `@translation pl` section with
    numbered sentences, and mark each sentence start in the text with `|n|`.
    Hovering a word then highlights its sentence in the translation.
@@ -196,6 +215,10 @@ find to its table.
   doubtful words against the neighbouring acts on the same scan (Akt 26 above,
   Akt 28 below): they are in the same hand (`Kwietnia` in Akt 28 for `K`, and
   `gdyż` in Akt 26).
+- **Polish cursive (Franciszka 1844):** probably the same scribe as 1842 (Akt 59, same
+  priest), with lines sloping up to the right by about 25 px. Open `e` looks like
+  `u`/`n`, so the same surname reads "Gnewiek" in one line and "Gnewiuka" in
+  another. The father signed in his own hand at the end. Boxes: `tools/rebox.py` (above).
 - **Puchaczów / Puhaczów:** the town was also spelled "Puhaczów" (the 1829
   record writes "Puhaczowie", "z Puhaczowa"). This is a period variant, not a
   scribal error: transcribe whichever form is written.
@@ -215,5 +238,6 @@ find to its table.
 | Antoni_Giej_1913 | ru | checked word by word; boxes checked; Polish translation done |
 | Jozef_Tuszewski_1818 | pl | checked word by word; boxes checked; mother's maiden name "Osękiewiczow" and priest's surname uncertain |
 | Franciszek_Skorniewski_1829 | pl | checked word by word; boxes set by hand along each sloping line; record spells "Skorniowski"; father "Jędrzey" and witness "Kozłowski" corrected; godmother "Kydicewska" and "Grześkie-wicz" uncertain |
-| Andrzej_Tuszewski_1842 | pl | checked word by word; boxes set by hand along each sloping line; record spells "Tuszeski"; mother's maiden name "Kowalczyków" probable (K checked against "Kwietnia" in Akt 28); "pierwszey" written twice by the scribe |
+| Andrzej_Tuszewski_1842 | pl | checked word by word; boxes re-set with tools/rebox.py and checked in the word gallery; record spells "Tuszeski"; mother's maiden name "Kowalczyków" probable (K checked against "Kwietnia" in Akt 28); "pierwszey" written twice by the scribe |
 | Jan_Tuszewski_1866 | pl | checked word by word; boxes checked; record spells "Tuszeski"; mother's maiden name "Krzychowów" and priest's signature uncertain |
+| Franciszka_Krzychowiec_1844 | pl | checked word by word; boxes set along each sloping line and checked in the word gallery; same hand and priest as 1842; witness/godfather "Gnewiek", witness "Cyranczyk", godmother "Jędrzyczka" and mother's maiden name "Niewęgło-skich" uncertain |
