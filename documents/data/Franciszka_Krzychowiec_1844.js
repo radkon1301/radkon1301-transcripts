@@ -30,11 +30,11 @@ window.TRANSCRIPTS["Franciszka_Krzychowiec_1844"] = {
   },
   {
    "k": "Matka",
-   "v": "Rozalia (w akcie „Rozalij”) z Niewęgłowskich (w akcie „z Niewęgło-skich”, odczyt niepewny), 26 lat"
+   "v": "Rozalia (w akcie „Rozalij”) z Niewęgłowskich (w akcie „z Niewęgło-skich”), 26 lat"
   },
   {
    "k": "Świadkowie",
-   "v": "Maciej Gnewiek (31 l.; nazwisko niepewne) i Józef Cyranczyk (42 l.; nazwisko niepewne), obaj mieszczanie zam. w Puchaczowie"
+   "v": "Maciej Grzesiuk (31 l.) i Józef Cyranczyk (42 l.; nazwisko niepewne), obaj mieszczanie zam. w Puchaczowie"
   },
   {
    "k": "Chrzest",
@@ -42,7 +42,7 @@ window.TRANSCRIPTS["Franciszka_Krzychowiec_1844"] = {
   },
   {
    "k": "Rodzice chrzestni",
-   "v": "Maciej Gnewiek (ten sam co pierwszy świadek) i Maryanna Jędrzyczka (nazwisko niepewne)"
+   "v": "Maciej Grzesiuk (ten sam co pierwszy świadek) i Maryanna Jędrzyczka (nazwisko niepewne)"
   },
   {
    "k": "Podpisali",
@@ -50,16 +50,16 @@ window.TRANSCRIPTS["Franciszka_Krzychowiec_1844"] = {
   },
   {
    "k": "Rodzina",
-   "v": "Matka „z Krzychowów” występuje w akcie Jana Tuszewskiego z 1866 r. To może być ta sama rodzina co tutaj (Krzychowiec), ale ten akt tego nie potwierdza."
+   "v": "Matka „z Krzychowców” (dopełniacz l. mn. od nazwiska Krzychowiec) występuje w akcie Jana Tuszewskiego z 1866 r. To może być ta sama rodzina co tutaj, ale ten akt tego nie potwierdza."
   }
  ],
  "notes": [
   "Pismo jest bardzo podobne do aktu Andrzeja Tuszewskiego z 1842 r. (ten sam administrator, ks. Jakub Dutkowski, i prawdopodobnie ten sam pisarz): wąskie, pochylone, z dużymi zawijasami wchodzącymi w sąsiednie wiersze. Pisarz pisze łącznie m.in. „wMieście”, „ogodzinie”, „wobe-cności”, „ziego”, „wdniu”, „nieumieią”; w transkrypcji są to jeden wyraz ze spacją (jedna ramka).",
   "Podpis „Antoni Krzychowiec” na końcu aktu jest inną ręką (ojciec umiał pisać). W treści aktu nazwisko zapisano tak samo: „Krzychowiec”.",
-  "Nazwisko pierwszego świadka (wiersz 4) i ojca chrzestnego (wiersz 10) to ta sama osoba („wyżey wspomniany Maciey”). W wierszu 10 widać „Gnewiek”; w wierszu 4 dopełniacz, w którym przedostatnia sylaba wygląda jak „-iu-” albo „-in-” („Gnewiuka”, „Gnewinka”). W tym piśmie otwarte „e” przypomina „u”, więc przyjęto „Gnewieka”. Druga litera może być też „r” („Grewiek”); możliwe także „Gniewek”. Odczyt niepewny.",
+  "Nazwisko pierwszego świadka (wiersz 4, „Grzesiuka”) i ojca chrzestnego (wiersz 10, „Grzesiuk”) to ta sama osoba („wyżey wspomniany Maciey”). Wcześniej błędnie odczytywano je jako „Gnewieka”/„Gnewiek”.",
   "Nazwisko drugiego świadka odczytano „Cyranczyka” (mianownik Cyranczyk lub Cyrańczyk); litery po „Cy-” ściśnięte, odczyt niepewny.",
   "Nazwisko matki chrzestnej odczytano „Jędrzyczka”; po „J” widać kształt podobny do „as” (zapewne „ę”), potem „d” z pętlą, „rzy”, „cz” z długim ogonkiem i „ka”. Odczyt niepewny.",
-  "Nazwisko panieńskie matki jest podzielone między wiersze 7 i 8: „z Niewęgło-” / „skich”. Pierwsza litera w wierszu 8 to „s” albo „c”. Brak „w” (Niewęgło-skich zamiast Niewęgłowskich) przypomina zapis „Tuszeski” w akcie z 1842 r. Imię matki zapisano „Rozalij” (dawna forma dopełniacza).",
+  "Nazwisko panieńskie matki jest podzielone między wiersze 7 i 8: „z Niewęgło-” / „skich”. Brak „w” (Niewęgło-skich zamiast Niewęgłowskich) przypomina zapis „Tuszeski” w akcie z 1842 r. Imię matki zapisano „Rozalij” (dawna forma dopełniacza).",
   "W wierszach 5–6 słowo „dziecię” podzielono „dzi-” / „cię”; „e” na końcu wiersza 5 albo zlało się z „z”, albo zostało pominięte.",
   "Pisownia oryginału: „Puhaczów”/„Puhaczowie” (dawna forma nazwy Puchaczów), „-ey” zamiast „-ej” („czwartey”, „żeńskiey”, „iedynastey”, „liczącey”, „dzisieyszym”, „wyżey”), „i” zamiast „j” („iego”, „ieden”, „umieią”, „Stawaiącemu”), „Maciey”, „Oyca”, „Jakób”, „Xiądz”, „obydwoch”, „Maryanna”. Imię dziecka wpisano większymi literami i podkreślono.",
   "Kreski i kropki (ą, ę, ś, ż…) są w skanie miejscami słabo widoczne. Transkrypcja podaje je tam, gdzie je widać lub gdzie wymaga ich wyraz.",
@@ -576,7 +576,6 @@ window.TRANSCRIPTS["Franciszka_Krzychowiec_1844"] = {
         46
        ],
        "u": false,
-       "n": "Odczyt niepewny: przedostatnia sylaba wygląda jak „-iu-” lub „-in-” (Gnewiuka/Gnewinka); ojciec chrzestny w wierszu 10 to „Gnewiek”",
        "s": null
       },
       {
@@ -1093,7 +1092,7 @@ window.TRANSCRIPTS["Franciszka_Krzychowiec_1844"] = {
         46
        ],
        "u": false,
-       "n": "Pierwsza litera „s” albo „c”; całość: z Niewęgło-skich (Niewęgłowskich)",
+       "n": "Całość: z Niewęgło-skich (Niewęgłowskich)",
        "s": null,
        "g": 6
       },
@@ -1418,7 +1417,6 @@ window.TRANSCRIPTS["Franciszka_Krzychowiec_1844"] = {
         46
        ],
        "u": false,
-       "n": "Odczyt niepewny: druga litera „n” albo „r”; możliwe też „Gniewek”",
        "s": null
       },
       {

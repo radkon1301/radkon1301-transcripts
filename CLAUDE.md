@@ -205,9 +205,8 @@ find to its table.
 - **Polish cursive (Andrzej 1842):** a narrow, steeply slanted hand with tiny
   lower-case letters and big flourishes that reach into the lines above and
   below. The lines slope down to the right by about 25 px. `z` usually has a long
-  tail below the line, but not always (`Tuszeski`, `-lczyków`). Capital `W` is three tall
-  strokes (`Wolski`), and capital `K` looks like a `V` with a curled arm
-  (`Ka-tarzyny`). `M` starts with a small loop, so `Marca` reads like "ellarca".
+  tail below the line, but not always (`Tuszeski`, `-lczyków`). Capital `K` looks like a `V` with a curled arm
+  (`Ka-tarzyny`). The witness/godfather is `Ukalski`, first misread as "Wolski". `M` starts with a small loop, so `Marca` reads like "ellarca".
   `d` is a round body with a loop going up and to the left. Words are often written
   together (`wMieście`, `ogodzinie`). The scribe draws arches that come down onto a
   round letter and look like the loop of a `d` where there is no `d` (over
@@ -216,15 +215,14 @@ find to its table.
   Akt 28 below): they are in the same hand (`Kwietnia` in Akt 28 for `K`, and
   `gdyż` in Akt 26).
 - **Polish cursive (Franciszka 1844):** probably the same scribe as 1842 (Akt 59, same
-  priest), with lines sloping up to the right by about 25 px. Open `e` looks like
-  `u`/`n`, so the same surname reads "Gnewiek" in one line and "Gnewiuka" in
-  another. The father signed in his own hand at the end. Boxes: `tools/rebox.py` (above).
+  priest), with lines sloping up to the right by about 25 px. The witness/godfather
+  `Grzesiuk`/`Grzesiuka` was first misread as "Gnewiek"/"Gnewieka". The father signed in his own hand at the end. Boxes: `tools/rebox.py` (above).
 - **Polish cursive (Marianna 1852):** a hand like 1842/1844 (Akt 8, priest Piotr
   Dutkowski), with lines rising to the right by about 50 px across the page; the
   automatic slope fit of `tools/rebox.py` was off by ~20 px, so pass `--ends yL,yR`.
   The acute accent is a small hook (`ᵓ`) above the letter (`Mieście`, `Ośmset`).
-  `ſ` followed by a letter with a loop on top looks like `ſk` but is read as `sz`
-  (`Tuszeskich`, `Broszewska`). `C` of `Chrzcie`/`Chrzestnymi` looks like a long `ſ`.
+  `ſ` followed by a letter with a loop on top looks like `ſk`; in `Tuszeskich` it is
+  `sz`. The godparents are `Grot` and `Brzoskoska` (first misread as "Grut", "Broszewska"). `C` of `Chrzcie`/`Chrzestnymi` looks like a long `ſ`.
   The scribe draws an arch over a final `o` that looks like a `d` (`ziego`).
 - **Puchaczów / Puhaczów:** the town was also spelled "Puhaczów" (the 1829
   record writes "Puhaczowie", "z Puhaczowa"). This is a period variant, not a
@@ -241,11 +239,11 @@ find to its table.
 
 | id | language | status |
 |----|----------|--------|
-| Janina_Abramowicz_1916 | pl | checked word by word; boxes checked; mother's age "szesnaście" uncertain |
+| Janina_Abramowicz_1916 | pl | checked word by word; boxes checked; mother's age "szesnaście" (looks like "szesnoście") |
 | Antoni_Giej_1913 | ru | checked word by word; boxes checked; Polish translation done |
-| Jozef_Tuszewski_1818 | pl | checked word by word; boxes checked; mother's maiden name "Osękiewiczow" and priest's surname uncertain |
+| Jozef_Tuszewski_1818 | pl | checked word by word; boxes checked; mother's maiden name "Osękiewiczow", priest Tomasz Urbankiewicz; numeral spelled "piędziesiąt" |
 | Franciszek_Skorniewski_1829 | pl | checked word by word; boxes set by hand along each sloping line; record spells "Skorniowski"; father "Jędrzey" and witness "Kozłowski" corrected; godmother "Kydicewska" and "Grześkie-wicz" uncertain |
-| Andrzej_Tuszewski_1842 | pl | checked word by word; boxes re-set with tools/rebox.py and checked in the word gallery; record spells "Tuszeski"; mother's maiden name "Kowalczyków" probable (K checked against "Kwietnia" in Akt 28); "pierwszey" written twice by the scribe |
-| Jan_Tuszewski_1866 | pl | checked word by word; boxes checked; record spells "Tuszeski"; mother's maiden name "Krzychowów" and priest's signature uncertain |
-| Marianna_Zakaszewska_1852 | pl | checked word by word; boxes set along each sloping line with tools/rebox.py and checked in the word gallery; father spelled "Zakaszeski"; mother "z Tuszeskich", witnesses "Dworak" and "Mieśtal", godparents "Grut" and "Broszewska" uncertain; priest Piotr (not Jakub) Dutkowski |
-| Franciszka_Krzychowiec_1844 | pl | checked word by word; boxes set along each sloping line and checked in the word gallery; same hand and priest as 1842; witness/godfather "Gnewiek", witness "Cyranczyk", godmother "Jędrzyczka" and mother's maiden name "Niewęgło-skich" uncertain |
+| Andrzej_Tuszewski_1842 | pl | checked word by word; boxes re-set with tools/rebox.py and checked in the word gallery; record spells "Tuszeski"; mother's maiden name "Kowalczyków" (K checked against "Kwietnia" in Akt 28); witness/godfather "Ukalski" (not "Wolski"); "pierwszey" written twice by the scribe |
+| Jan_Tuszewski_1866 | pl | checked word by word; boxes checked; record spells "Tuszeski"; mother's maiden name "z Krzychowców" (= née Krzychowiec); priest's signature unread |
+| Marianna_Zakaszewska_1852 | pl | checked word by word; boxes set along each sloping line with tools/rebox.py and checked in the word gallery; father spelled "Zakaszeski"; mother "z Tuszeskich"; witness "Dworak"; godparents "Grot" and "Brzoskoska" (first misread "Grut", "Broszewska"); witness "Mieśtal" uncertain; priest Piotr (not Jakub) Dutkowski |
+| Franciszka_Krzychowiec_1844 | pl | checked word by word; boxes set along each sloping line and checked in the word gallery; same hand and priest as 1842; witness/godfather "Grzesiuk" (first misread "Gnewiek"); mother's maiden name "Niewęgło-skich"; witness "Cyranczyk" and godmother "Jędrzyczka" uncertain |

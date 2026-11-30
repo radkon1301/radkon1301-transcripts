@@ -12,8 +12,13 @@ Each one came from reading what the record *should* say, not what is written:
 |---|---|---|---|
 | 1818 | `ośmset`, `ośm`, `ośmdziesiątym` | `osimset`, `osim`, `osimdziesiątym` | modern spelling was assumed; the dot of the `i` sits over the `m`, so the `i` was not counted |
 | 1829 | `Józef` (father) | `Jędrzey` | a common name was guessed from the capital `J` and the word length |
-| 1842 | `Wandal…` (mother's maiden name) | `Kowalczyków` (uncertain) | a flourish from the line above ran into the word and looked like the loop of a `d`; the capital `K` was taken for `W`. Compare capitals with ones in known words (`Ka-tarzyny`) |
+| 1842 | `Wandal…` (mother's maiden name) | `Kowalczyków` | a flourish from the line above ran into the word and looked like the loop of a `d`; the capital `K` was taken for `W`. Compare capitals with ones in known words (`Ka-tarzyny`) |
 | 1829 | `Kortowskiego`, `Kortowski` | `Kozłowskiego`, `Kozłowski` | `z` read as `r` (this hand writes them alike); the `ł` bar was taken for a `t` cross |
+| 1842 | `Wolski`, `Wolskiego` (witness, godfather) | `Ukalski`, `Ukalskiego` | corrected by the user on review; a familiar surname may have been read into the strokes |
+| 1844 | `Gnewiek`, `Gnewieka` (witness, godfather) | `Grzesiuk`, `Grzesiuka` | corrected by the user on review; a `u` was explained away as an open `e` |
+| 1852 | `Grut`, `Broszewska` (godparents) | `Grot`, `Brzoskoska` | corrected by the user on review; the `sz` rule from `Tuszeskich` was applied to a word where the pair is `sk` |
+| 1866 | `Krzychowów` (mother's maiden name) | `Krzychowców` (= née Krzychowiec) | corrected by the user on review; the unclear middle was guessed |
+| 1818 | `pędziesiąt` | `piędziesiąt` | corrected by the user on review; the `i` was missed |
 
 Names, numbers and archaic spellings are where errors cluster. The formula
 helps with the rest of the text, but it can't tell you a name.
@@ -75,9 +80,9 @@ helps with the rest of the text, but it can't tell you a name.
 
 `-ey`/`-iey` for `-ej` (`Drugiey`, `maiącey`), `i` for `j` (`iego`, `Woiewodztwie`),
 `y` for `i` and "and" written `y`, `osim`/`ośm` for `osiem`, `Jędrzey` = Jędrzej
-(= Andrzej), `Ociec` = Ojciec, `Pazdziernika`, `wieczur`, `Męzkiey`, `pędziesiąt`,
+(= Andrzej), `Ociec` = Ojciec, `Pazdziernika`, `wieczur`, `Męzkiey`, `piędziesiąt`,
 place names with period variants (`Puhaczów` for Puchaczów). Maiden names are often in the
-plural genitive: `z Kwaśniowskich`, `z Krzychowów`.
+plural genitive: `z Kwaśniowskich`, `z Krzychowców` (= née Krzychowiec).
 
 ## Common names of the period (to *check* a reading, not to guess one)
 
@@ -89,10 +94,10 @@ Petronela, Rozalia, Franciszka, Józefa, Małgorzata, Magdalena, Barbara, Anna, 
 Salomea, Konstancja, Wiktoria, Apolonia.
 Surnames from this area seen so far: Skorniewski/Skorniowski, Tuszewski/Tuszeski,
 Giej, Abramowicz, Cichocki, Kozłowski, Bartnicki, Kwaśniowski, Brzozowski,
-Wolski, Madecki, Mazurkiewicz(owa), Kowalczyk, Dutkowski (priest, 1842 and 1844),
-Krzychowiec, Niewęgłowski (uncertain), Gnewiek (uncertain), Cyranczyk (uncertain),
-Zakaszewski ("Zakaszeski", 1852), Dworak, Mieśtal/Mistal (uncertain), Grut (uncertain),
-Broszewska (uncertain). Priests: Jakub Dutkowski (1842, 1844), Piotr Dutkowski (1852).
+Ukalski, Madecki, Mazurkiewicz(owa), Kowalczyk, Dutkowski (priest, 1842 and 1844),
+Krzychowiec, Niewęgłowski, Grzesiuk, Cyranczyk (uncertain),
+Zakaszewski ("Zakaszeski", 1852), Dworak, Mieśtal/Mistal (uncertain), Grot,
+Brzoskoska. Priests: Jakub Dutkowski (1842, 1844), Piotr Dutkowski (1852).
 
 ## Older records (1700s and earlier): Latin parish books
 

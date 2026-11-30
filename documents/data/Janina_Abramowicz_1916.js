@@ -48,7 +48,7 @@ window.TRANSCRIPTS["Janina_Abramowicz_1916"] = {
  "notes": [
   "Miesiąc w wierszach 2 i 8 to „Stycznia” (styczeń). Kursywne „St-y-cz” łatwo pomylić z „Sierpnia”; litery „cz” są tu pisane jak „er”.",
   "Pisarz pomija słowo „imię”: tekst brzmi „nadane zostało Janina”, a nie „nadane zostało imię Janina”. Transkrypcja oddaje tekst tak, jak jest zapisany.",
-  "Wiek matki odczytany jako „szesnaście” (16). W rękopisie samogłoska po „n” wygląda jak „o” („szesnoście”); słowo oznaczono jako niepewne.",
+  "Wiek matki to „szesnaście” (16). W rękopisie samogłoska po „n” wygląda jak „o” („szesnoście”).",
   "Nazwę Woroniec w miejscowniku zapisano „Worońcu” (znak akcentu nad n). Pisarz pisze „z” podobnie do „r”, a „c” podobnie do „e”.",
   "Podpis w prawym górnym rogu zamyka poprzedni akt (nr 11) na tej stronie."
  ],

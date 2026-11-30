@@ -26,15 +26,15 @@ window.TRANSCRIPTS["Marianna_Zakaszewska_1852"] = {
   },
   {
    "k": "Ojciec",
-   "v": "Stanisław Zakaszewski, w akcie „Zakaszeski” (odczyt niepewny), mieszczanin, 32 lata, z Puchaczowa"
+   "v": "Stanisław Zakaszewski, w akcie „Zakaszeski”, mieszczanin, 32 lata, z Puchaczowa"
   },
   {
    "k": "Matka",
-   "v": "Antonina z Tuszewskich, w akcie „z Tuszeskich” (odczyt niepewny), 29 lat"
+   "v": "Antonina z Tuszewskich, w akcie „z Tuszeskich”, 29 lat"
   },
   {
    "k": "Świadkowie",
-   "v": "Jędrzej (Andrzej) Dworak (38 l.; nazwisko niepewne) i Franciszek Mieśtal (50 l.; nazwisko niepewne, może Mistal), obaj mieszczanie z Puchaczowa"
+   "v": "Jędrzej (Andrzej) Dworak (38 l.) i Franciszek Mieśtal (50 l.; nazwisko niepewne, może Mistal), obaj mieszczanie z Puchaczowa"
   },
   {
    "k": "Chrzest",
@@ -42,7 +42,7 @@ window.TRANSCRIPTS["Marianna_Zakaszewska_1852"] = {
   },
   {
    "k": "Rodzice chrzestni",
-   "v": "Antoni Grut (nazwisko niepewne) i Małgorzata Broszewska (nazwisko niepewne)"
+   "v": "Antoni Grot i Małgorzata Brzoskoska"
   },
   {
    "k": "Podpisał",
@@ -57,8 +57,8 @@ window.TRANSCRIPTS["Marianna_Zakaszewska_1852"] = {
   "Pismo jest podobne do aktów z 1842 i 1844 r.: wąskie, pochylone, z dużymi zawijasami wchodzącymi w sąsiednie wiersze; wiersze wznoszą się w prawo o ok. 50 px na szerokości strony. Ramki słów ustawiono wzdłuż każdego wiersza narzędziem tools/rebox.py i sprawdzono w galerii słów.",
   "Akt podpisał ks. Piotr Dutkowski, administrator. W aktach z 1842 i 1844 r. administratorem był ks. Jakub („Jakób”) Dutkowski. Imię „Piotr” jest tu wyraźne (to samo „P” co w „Puhaczowa”) i powtarza się w podpisie poprzedniego aktu u góry skanu.",
   "Akcent nad „ś” pisarz stawia jako mały haczyk („Mieście”, „Ośmset”, „ośm”); stąd odczyt „Ośmset” i „ośm” (nie „osim”).",
-  "Nazwisko ojca: w akcie „Zakaszeski” (bez „w”, jak „Tuszeski” w innych aktach z Puchaczowa). Litery po „Zaka-” są ściśnięte; odczyt opiera się też na nazwisku znanym rodzinie (Zakaszewska). Odczyt niepewny.",
-  "W nazwiskach „Tuszeskich” i „Broszewska” po długim „ſ” stoi litera z pętlą u góry, podobna do „k”. Odczytano ją jako „z” (dwuznak „sz”), bo „Tuskeskich”/„Broskewska” nie są znanymi nazwiskami. Odczyt niepewny.",
+  "Nazwisko ojca: w akcie „Zakaszeski” (bez „w”, jak „Tuszeski” w innych aktach z Puchaczowa). Litery po „Zaka-” są ściśnięte.",
+  "W nazwisku „Tuszeskich” po długim „ſ” stoi litera z pętlą u góry, podobna do „k”; to „z” (dwuznak „sz”). Nazwiska rodziców chrzestnych to „Grot” i „Brzoskoska”; wcześniej błędnie odczytywano je jako „Grut” i „Broszewska”.",
   "Pisarz pisze łącznie m.in. „ziego”, „ogodzinie”, „wPuhaczowie”, „nieumieią”; w transkrypcji „z iego” jest jednym wyrazem ze spacją (jedna ramka).",
   "Pisownia oryginału: „Puhaczów”/„Puhaczowie” (dawna forma nazwy Puchaczów), „-ey” zamiast „-ej” („szóstey”, „żeńskiey”, „iedynastey”, „liczącey”, „dzisieyszym”), „i” zamiast „j” („iego”, „iedynastey”, „Stawaiący”, „nieumieią”), „Xiądz”, „Maryanna”, „obydwóch”. Imię dziecka wpisano większymi literami i podkreślono.",
   "Kreski i kropki (ą, ę, ó, ż…) są w skanie miejscami słabo widoczne. Transkrypcja podaje je tam, gdzie je widać lub gdzie wymaga ich wyraz.",
@@ -424,7 +424,7 @@ window.TRANSCRIPTS["Marianna_Zakaszewska_1852"] = {
         46
        ],
        "u": false,
-       "n": "Odczyt niepewny: po „Zaka-” litery ściśnięte (dwie laski jak „n”, potem „e”), zapewne „sz” jak w „szóstey”; na końcu „ski”. Brak „w” jak w „Tuszeski”",
+       "n": "Po „Zaka-” litery ściśnięte (dwie laski jak „n”, potem „e”): „sz” jak w „szóstey”; na końcu „ski”. Brak „w” jak w „Tuszeski”",
        "s": null
       },
       {
@@ -575,7 +575,6 @@ window.TRANSCRIPTS["Marianna_Zakaszewska_1852"] = {
         46
        ],
        "u": false,
-       "n": "Odczyt niepewny: „Dwo-” wyraźne, środek ściśnięty, na końcu „ka”",
        "s": null
       }
      ]
@@ -1039,7 +1038,7 @@ window.TRANSCRIPTS["Marianna_Zakaszewska_1852"] = {
         46
        ],
        "u": false,
-       "n": "Odczyt niepewny: T, u, długie „ſ” z literą z pętlą („z” albo „k”), „e”, „ski”, „ch”. To samo zapisanie „Tuszeski” co w aktach z 1842 i 1866 r.",
+       "n": "T, u, długie „ſ” z literą z pętlą (tu „z”), „e”, „ski”, „ch”. To samo zapisanie „Tuszeski” co w aktach z 1842 i 1866 r.",
        "s": null
       },
       {
@@ -1337,7 +1336,6 @@ window.TRANSCRIPTS["Marianna_Zakaszewska_1852"] = {
         46
        ],
        "u": false,
-       "n": "Odczyt niepewny: duże „G”, potem „r”, „u” (albo „o”), na końcu wysoka litera z poprzeczką („t” albo „ł”); możliwe też „Gruł”, „Grot”",
        "s": null
       },
       {
@@ -1373,7 +1371,6 @@ window.TRANSCRIPTS["Marianna_Zakaszewska_1852"] = {
         46
        ],
        "u": false,
-       "n": "Odczyt niepewny: „Bro”, długie „ſ” z literą z pętlą (zapewne „z”, jak w „Tuszeskich”), „e”, „w”, „ska”",
        "s": null
       },
       {

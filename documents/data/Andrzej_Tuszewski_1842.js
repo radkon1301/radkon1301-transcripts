@@ -30,11 +30,11 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
   },
   {
    "k": "Matka",
-   "v": "Katarzyna z Kowalczyków (nazwisko odczytane niepewnie), 21 lat"
+   "v": "Katarzyna z Kowalczyków, 21 lat"
   },
   {
    "k": "Świadkowie",
-   "v": "Antoni Wolski (23 l.) i Karol Madecki (24 l.), obaj mieszczanie zam. w Puchaczowie"
+   "v": "Antoni Ukalski (23 l.) i Karol Madecki (24 l.), obaj mieszczanie zam. w Puchaczowie"
   },
   {
    "k": "Chrzest",
@@ -42,7 +42,7 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
   },
   {
    "k": "Rodzice chrzestni",
-   "v": "Antoni Wolski (ten sam co pierwszy świadek) i Franciszka Mazurkiewiczowa"
+   "v": "Antoni Ukalski (ten sam co pierwszy świadek) i Franciszka Mazurkiewiczowa"
   },
   {
    "k": "Podpisał",
@@ -54,9 +54,10 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
   }
  ],
  "notes": [
-  "Pismo tego aktu jest inne niż w pozostałych aktach: wąskie, mocno pochylone, z bardzo małymi literami. „z” pisze się zwykle z długim ogonkiem pod linią (np. „Mieszczanin”, „Puhaczowie”), ale w nazwiskach „Tuszeski” i „Kowalczyków” ogonka brak. Wielkie „W” (Wolski) składa się z trzech wysokich kresek, a wielkie „K” (Ka-tarzyny, Kowalczyków) wygląda jak „V” z zawiniętym ramieniem.",
+  "Pismo tego aktu jest inne niż w pozostałych aktach: wąskie, mocno pochylone, z bardzo małymi literami. „z” pisze się zwykle z długim ogonkiem pod linią (np. „Mieszczanin”, „Puhaczowie”), ale w nazwiskach „Tuszeski” i „Kowalczyków” ogonka brak. Wielkie „K” (Ka-tarzyny, Kowalczyków) wygląda jak „V” z zawiniętym ramieniem.",
   "Nazwisko ojca zapisano „Tuszeski” (bez „w”): po „T” widać kolejno u, s, z (bez ogonka), e, długie s, k, i. Tak samo zapisano nazwisko w akcie Jana z 1866 r. Nazwa pliku używa formy Tuszewski.",
-  "Nazwisko panieńskie matki odczytano jako „Kowalczyków”; odczyt prawdopodobny, ale niepewny. Wielka litera ma ten sam kształt co „K” w słowie „Ka-tarzyny” (koniec wiersza 6) i w słowie „Kwietnia” w następnym akcie (nr 28): tam „Kw” wygląda jak „Vrw”, a tu początek nazwiska jak „Vrew” (K-o-w). Wyraźnie widać zakończenie „-lczyków” (z „ó”). Nad „-wa-” przechodzi łuk, który wygląda jak pętla litery „d”. Ten sam pisarz stawia takie łuki także tam, gdzie „d” nie ma, np. nad końcówką „-tego” w „dwudziestego”, „czterdziestego” i „dziesiątego” (akt nr 28).",
+  "Nazwisko panieńskie matki to „Kowalczyków”. Wielka litera ma ten sam kształt co „K” w słowie „Ka-tarzyny” (koniec wiersza 6) i w słowie „Kwietnia” w następnym akcie (nr 28): tam „Kw” wygląda jak „Vrw”, a tu początek nazwiska jak „Vrew” (K-o-w). Wyraźnie widać zakończenie „-lczyków” (z „ó”). Nad „-wa-” przechodzi łuk, który wygląda jak pętla litery „d”. Ten sam pisarz stawia takie łuki także tam, gdzie „d” nie ma, np. nad końcówką „-tego” w „dwudziestego”, „czterdziestego” i „dziesiątego” (akt nr 28).",
+  "Nazwisko świadka i ojca chrzestnego Antoniego to „Ukalski” (wiersze 3 i 9); wcześniej błędnie odczytywano je jako „Wolski”.",
   "W wierszu 6 słowo „pierwszey” napisano dwa razy z rzędu („o godzinie pierwszey pierwszey popołudniu”). To powtórzenie pisarza; transkrypcja je zachowuje.",
   "Słowo „chrzestny-mi” jest przeniesione do następnego wiersza. Pierwszą kreskę litery „m” w wierszu 9 zasłania linia marginesu, więc widać tylko „ni”.",
   "Słowo „gdyż” (wiersz 10) pisarz zapisuje zawsze tak samo, bardzo ściśle: „g”, „d” z dużą pętlą i ściśnięte „yż”. Identycznie wygląda w zakończeniu poprzedniego aktu (nr 26) u góry strony. To słowo z formuły aktu („…przez Nas podpisany, gdyż stawający i świadkowie pisać nie umieją”).",
@@ -680,7 +681,6 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
         46
        ],
        "u": false,
-       "n": "Samogłoska po „w” niewyraźna: obydwoch albo obydwuch",
        "s": null
       },
       {
@@ -692,7 +692,6 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
         46
        ],
        "u": false,
-       "n": "Koniec wiersza ściśnięty; ostatnie litery niewyraźne",
        "s": null
       }
      ]
@@ -1035,7 +1034,7 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
         46
        ],
        "u": false,
-       "n": "Odczyt prawdopodobny: „K” jak w „Ka-tarzyny” i „Kwietnia” (akt 28), wyraźne zakończenie „-lczyków”; łuk nad „-wa-” to ozdobnik pisarza, nie litera „d”",
+       "n": "„K” jak w „Ka-tarzyny” i „Kwietnia” (akt 28), wyraźne zakończenie „-lczyków”; łuk nad „-wa-” to ozdobnik pisarza, nie litera „d”",
        "s": null
       },
       {

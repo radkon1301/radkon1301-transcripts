@@ -30,7 +30,7 @@ window.TRANSCRIPTS["Jan_Tuszewski_1866"] = {
   },
   {
    "k": "Matka",
-   "v": "Franciszka z Krzychowów (odczyt niepewny), 21 lat"
+   "v": "Franciszka z Krzychowców (z domu Krzychowiec), 21 lat"
   },
   {
    "k": "Świadkowie",
@@ -52,7 +52,7 @@ window.TRANSCRIPTS["Jan_Tuszewski_1866"] = {
  "notes": [
   "Nazwisko ojca zapisano w treści aktu „Tuszeski” (bez „w”). Tak samo wygląda własnoręczny podpis ojca na końcu aktu („Andrzej Tuszeski”). W innych aktach rodzina występuje jako Tuszewski, dlatego nazwa pliku używa tej formy.",
   "Ojciec w treści nazwany „Jędrzej”, a podpisał się „Andrzej”. To dwie formy tego samego imienia.",
-  "Nazwisko panieńskie matki odczytano jako „Krzychowów”; odczyt niepewny. Pierwsza litera to K (taka sama jak w słowie „Księdza”). Środek wyrazu jest niewyraźny; możliwe są też odczyty „Krzychowców” lub podobne.",
+  "Nazwisko panieńskie matki to „z Krzychowców” (dopełniacz l. mn. od nazwiska Krzychowiec); wcześniej błędnie odczytywane jako „Krzychowów”. Pierwsza litera to K (taka sama jak w słowie „Księdza”).",
   "Nazwisko ojca chrzestnego odczytano „Niewęgłoski”. Podobnie jak przy „Tuszeski” brak w nim „w”; zapewne chodzi o nazwisko Niewęgłowski.",
   "Pisownia oryginału: „dwódziestego”, „dwódziestym” (z „ó”), „męzkiej” (przez „z”), „Chrzestnemi”. Słowa „Działo się” i „Stawił się” są w rękopisie napisane łącznie.",
   "Podpis urzędnika stanu cywilnego (prawdopodobnie proboszcza) jest zamaszysty i przy tej rozdzielczości skanu nieczytelny. Czytelne są tylko słowa „Proboszcz utrzymujący Akta Stanu Cywilnego”. Ten sam podpis zamyka poprzedni akt u góry strony.",
@@ -1166,7 +1166,7 @@ window.TRANSCRIPTS["Jan_Tuszewski_1866"] = {
         38
        ],
        "u": false,
-       "n": "Odczyt niepewny: pierwsza litera K, środek wyrazu niewyraźny (Krzychowców?)",
+       "n": "Pierwsza litera K, jak w „Księdza”; z Krzychowców = z domu Krzychowiec",
        "s": null
       },
       {
