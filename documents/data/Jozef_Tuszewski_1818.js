@@ -1089,7 +1089,7 @@ window.TRANSCRIPTS["Jozef_Tuszewski_1818"] = {
         203,
         41
        ],
-       "u": true,
+       "u": false,
        "n": "Odczyt niepewny: trzecia litera ę albo z",
        "s": null
       },
@@ -1613,14 +1613,14 @@ window.TRANSCRIPTS["Jozef_Tuszewski_1818"] = {
        "s": null
       },
       {
-       "t": "pędziesiąt",
+       "t": "piędziesiąt",
        "b": [
         268,
         575,
         177,
         41
        ],
-       "u": true,
+       "u": false,
        "n": "Tak w rękopisie; = pięćdziesiąt (50)",
        "s": null
       },
@@ -1973,7 +1973,7 @@ window.TRANSCRIPTS["Jozef_Tuszewski_1818"] = {
         197,
         41
        ],
-       "u": true,
+       "u": false,
        "n": "Podpis; nazwisko odczytane niepewnie",
        "s": null
       },

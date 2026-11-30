@@ -568,14 +568,14 @@ window.TRANSCRIPTS["Franciszka_Krzychowiec_1844"] = {
        "s": null
       },
       {
-       "t": "Gnewieka",
+       "t": "Grzesiuka",
        "b": [
         655,
         368,
         150,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "Odczyt niepewny: przedostatnia sylaba wygląda jak „-iu-” lub „-in-” (Gnewiuka/Gnewinka); ojciec chrzestny w wierszu 10 to „Gnewiek”",
        "s": null
       },
@@ -808,7 +808,7 @@ window.TRANSCRIPTS["Franciszka_Krzychowiec_1844"] = {
         65,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "„e” niewidoczne lub zlane z „z”",
        "s": null,
        "g": 4
@@ -1092,7 +1092,7 @@ window.TRANSCRIPTS["Franciszka_Krzychowiec_1844"] = {
         78,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "Pierwsza litera „s” albo „c”; całość: z Niewęgło-skich (Niewęgłowskich)",
        "s": null,
        "g": 6
@@ -1410,14 +1410,14 @@ window.TRANSCRIPTS["Franciszka_Krzychowiec_1844"] = {
        "s": null
       },
       {
-       "t": "Gnewiek",
+       "t": "Grzesiuk",
        "b": [
         1105,
         675,
         164,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "Odczyt niepewny: druga litera „n” albo „r”; możliwe też „Gniewek”",
        "s": null
       },

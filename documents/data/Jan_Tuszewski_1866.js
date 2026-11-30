@@ -413,7 +413,7 @@ window.TRANSCRIPTS["Jan_Tuszewski_1866"] = {
         134,
         38
        ],
-       "u": true,
+       "u": false,
        "n": "W rękopisie bez „w”: Tuszeski (tak samo w podpisie ojca); rodzina znana jako Tuszewski",
        "s": null
       },
@@ -1158,14 +1158,14 @@ window.TRANSCRIPTS["Jan_Tuszewski_1866"] = {
        "s": null
       },
       {
-       "t": "Krzychowów",
+       "t": "Krzychowców",
        "b": [
         880,
         403,
         185,
         38
        ],
-       "u": true,
+       "u": false,
        "n": "Odczyt niepewny: pierwsza litera K, środek wyrazu niewyraźny (Krzychowców?)",
        "s": null
       },
@@ -1522,7 +1522,7 @@ window.TRANSCRIPTS["Jan_Tuszewski_1866"] = {
         196,
         38
        ],
-       "u": true,
+       "u": false,
        "n": "W rękopisie bez „w”; zapewne Niewęgłowski",
        "s": null
       },
@@ -1925,7 +1925,7 @@ window.TRANSCRIPTS["Jan_Tuszewski_1866"] = {
         120,
         48
        ],
-       "u": true,
+       "u": false,
        "n": "Własnoręczny podpis ojca",
        "s": null
       },
@@ -1937,7 +1937,7 @@ window.TRANSCRIPTS["Jan_Tuszewski_1866"] = {
         165,
         48
        ],
-       "u": true,
+       "u": false,
        "n": "Własnoręczny podpis ojca; bez „w”",
        "s": null
       }

@@ -417,7 +417,7 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
         119,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "W rękopisie bez „w”: Tuszeski (tak samo w akcie syna z 1866 r.); rodzina znana jako Tuszewski",
        "s": null
       },
@@ -535,7 +535,7 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
        "s": null
       },
       {
-       "t": "Wolskiego",
+       "t": "Ukalskiego",
        "b": [
         1531,
         236,
@@ -679,7 +679,7 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
         138,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "Samogłoska po „w” niewyraźna: obydwoch albo obydwuch",
        "s": null
       },
@@ -691,7 +691,7 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
         113,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "Koniec wiersza ściśnięty; ostatnie litery niewyraźne",
        "s": null
       }
@@ -943,7 +943,7 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
         138,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "Słowo powtórzone przez pisarza",
        "s": null
       },
@@ -1034,7 +1034,7 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
         207,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "Odczyt prawdopodobny: „K” jak w „Ka-tarzyny” i „Kwietnia” (akt 28), wyraźne zakończenie „-lczyków”; łuk nad „-wa-” to ozdobnik pisarza, nie litera „d”",
        "s": null
       },
@@ -1297,7 +1297,7 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
         40,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "Pierwszą kreskę „m” zasłania linia marginesu; widać „ni”",
        "s": null,
        "g": 4
@@ -1351,7 +1351,7 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
        "s": null
       },
       {
-       "t": "Wolski",
+       "t": "Ukalski",
        "b": [
         985,
         521,
@@ -1519,7 +1519,7 @@ window.TRANSCRIPTS["Andrzej_Tuszewski_1842"] = {
         63,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "Zapis bardzo ścisły (g, d z pętlą, yż), taki sam jak w akcie nr 26 u góry strony",
        "s": null
       },

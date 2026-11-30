@@ -355,7 +355,7 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
         200,
         36
        ],
-       "u": true,
+       "u": false,
        "n": "Tak w rękopisie (zamknięte „o”); rodzina znana jako Skorniewski",
        "s": null
       },
@@ -1058,7 +1058,7 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
         260,
         36
        ],
-       "u": true,
+       "u": false,
        "n": "Tak w rękopisie (zamknięte „o”), por. Skorniowski",
        "s": null
       },

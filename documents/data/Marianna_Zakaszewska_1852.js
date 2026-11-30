@@ -423,7 +423,7 @@ window.TRANSCRIPTS["Marianna_Zakaszewska_1852"] = {
         172,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "Odczyt niepewny: po „Zaka-” litery ściśnięte (dwie laski jak „n”, potem „e”), zapewne „sz” jak w „szóstey”; na końcu „ski”. Brak „w” jak w „Tuszeski”",
        "s": null
       },
@@ -574,7 +574,7 @@ window.TRANSCRIPTS["Marianna_Zakaszewska_1852"] = {
         168,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "Odczyt niepewny: „Dwo-” wyraźne, środek ściśnięty, na końcu „ka”",
        "s": null
       }
@@ -1038,7 +1038,7 @@ window.TRANSCRIPTS["Marianna_Zakaszewska_1852"] = {
         148,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "Odczyt niepewny: T, u, długie „ſ” z literą z pętlą („z” albo „k”), „e”, „ski”, „ch”. To samo zapisanie „Tuszeski” co w aktach z 1842 i 1866 r.",
        "s": null
       },
@@ -1329,14 +1329,14 @@ window.TRANSCRIPTS["Marianna_Zakaszewska_1852"] = {
        "s": null
       },
       {
-       "t": "Grut",
+       "t": "Grot",
        "b": [
         889,
         630,
         72,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "Odczyt niepewny: duże „G”, potem „r”, „u” (albo „o”), na końcu wysoka litera z poprzeczką („t” albo „ł”); możliwe też „Gruł”, „Grot”",
        "s": null
       },
@@ -1365,14 +1365,14 @@ window.TRANSCRIPTS["Marianna_Zakaszewska_1852"] = {
        "s": null
       },
       {
-       "t": "Broszewska.",
+       "t": "Brzoskoska.",
        "b": [
         1132,
         615,
         203,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "Odczyt niepewny: „Bro”, długie „ſ” z literą z pętlą (zapewne „z”, jak w „Tuszeskich”), „e”, „w”, „ska”",
        "s": null
       },

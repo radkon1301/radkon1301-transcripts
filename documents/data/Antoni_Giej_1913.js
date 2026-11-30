@@ -1771,7 +1771,7 @@ window.TRANSCRIPTS["Antoni_Giej_1913"] = {
         284,
         68
        ],
-       "u": true,
+       "u": false,
        "n": "Końcówka „къ” nadpisana przez pisarza",
        "s": "3"
       },
@@ -1807,7 +1807,7 @@ window.TRANSCRIPTS["Antoni_Giej_1913"] = {
         303,
         68
        ],
-       "u": true,
+       "u": false,
        "n": "Końcówka nadpisana przez pisarza",
        "s": "3"
       },

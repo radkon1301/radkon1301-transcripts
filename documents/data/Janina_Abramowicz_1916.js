@@ -1176,7 +1176,7 @@ window.TRANSCRIPTS["Janina_Abramowicz_1916"] = {
         208,
         73
        ],
-       "u": true,
+       "u": false,
        "n": "W rękopisie wygląda na „szesnoście”; odczyt: szesnaście (16)",
        "s": null
       },
