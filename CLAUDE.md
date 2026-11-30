@@ -168,6 +168,9 @@ Read and write it with `tools/doclib.py` (`load_doc`, `save_doc`), then run
   one that looks like `ф` (Рудницкимъ, Теодоры, предъявилъ). `т` is written like `m`.
   `и` looks like `u`. `н.с.` = новаго стиля (Gregorian date). Names are often
   repeated in Latin script in brackets: use these to check spellings.
+- **Puchaczów / Puhaczów:** the town was also spelled "Puhaczów" (the 1829
+  record writes "Puhaczowie", "z Puhaczowa"). This is a period variant, not a
+  scribal error: transcribe whichever form is written.
 - These records follow a fixed formula: where the act was drawn up, the date and
   hour, who appeared (age, occupation, residence), the witnesses, the child's sex,
   place and date of birth, the mother (née…, age), the baptism and the priest,
@@ -183,5 +186,5 @@ Read and write it with `tools/doclib.py` (`load_doc`, `save_doc`), then run
 | Janina_Abramowicz_1916 | pl | checked word by word; boxes checked; mother's age "szesnaście" uncertain |
 | Antoni_Giej_1913 | ru | checked word by word; boxes checked; Polish translation done |
 | Jozef_Tuszewski_1818 | pl | checked word by word; boxes checked; mother's maiden name "Osękiewiczow" and priest's surname uncertain |
-| Franciszek_Skorniewski_1829 | pl | checked word by word; boxes checked (page slopes ~3°, see note in source); record spells "Skorniowski"; godmother "Kydicewska" and "Grześkie-wicz" uncertain |
+| Franciszek_Skorniewski_1829 | pl | checked word by word; boxes set by hand along each sloping line; record spells "Skorniowski"; godmother "Kydicewska" and "Grześkie-wicz" uncertain |
 | Jan_Tuszewski_1866 | pl | checked word by word; boxes checked; record spells "Tuszeski"; mother's maiden name "Krzychowów" and priest's signature uncertain |

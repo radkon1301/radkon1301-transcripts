@@ -6,7 +6,8 @@
 # The @line y values and {b=...} boxes below are in the coordinates of a
 # LEVELLED copy of the image (rotated 3.2 degrees clockwise about x=1270, y=470).
 # The data file was built from that copy and its boxes were then mapped back
-# to the real scan. Do not rebuild from this file with build_document.py alone;
+# to the real scan (later all boxes were re-set by hand directly on the scan).
+# Do not rebuild from this file with build_document.py alone;
 # edit the data file (or the boxes in the viewer) instead.
 
 @id Franciszek_Skorniewski_1829
@@ -28,10 +29,10 @@
 @fact Podpisał = ks. Franciszek Brzozowski, administrator parafii; ojciec i świadkowie pisać nie umieli
 
 @note Nazwisko ojca zapisano „Skorniowski”, a matki „z Kwaśniowskich”. Ten pisarz pisze „e” otwarte, podobne do „u”, a „o” zamknięte; w obu nazwiskach stoi wyraźnie zamknięte „o”. Nazwa pliku używa formy Skorniewski, pod którą rodzina jest znana.
-@note Świadkowie byli żołnierzami: „Ułanów z Pułku Drugiego, w Puchaczowie Konsystujących”, czyli ułanami 2. pułku zakwaterowanego w Puchaczowie.
+@note Świadkowie byli żołnierzami: „Ułanów z Pułku Drugiego, w Puhaczowie Konsystujących”, czyli ułanami 2. pułku zakwaterowanego w Puchaczowie.
 @note Nazwisko matki chrzestnej Petronelli jest słabo czytelne. Odczytano je litera po literze jako „Kydicewska”; pierwsza litera może być też „R”, a środek wyrazu jest niepewny.
 @note Nazwisko ojca chrzestnego Mateusza przechodzi do następnego wiersza: „Grześkie-” / „wicz”, czyli Grześkiewicz. Odczyt pierwszej części jest niepewny.
-@note Nazwę Puchaczów pisarz pisze niedbale: „ch” jest ledwie zaznaczone i wyraz wygląda jak „Puhaczowie”.
+@note Nazwę miejscowości pisarz zapisuje konsekwentnie przez „h”: „w Puhaczowie”, „z Puhaczowa”. Forma „Puhaczów” była dawniej używana obok „Puchaczów”, więc nie jest to błąd pisarza; transkrypcja zachowuje ten zapis.
 @note Pisarz nie zawsze stawia znak przeniesienia wyrazu; łącznik na końcu wiersza dodano tam, gdzie wyraz przechodzi do następnego wiersza. „o godzinie”, „z rana” i „w dniu” są w rękopisie napisane łącznie.
 @note Pisownia oryginału: „Jedynastego”, „Pazdziernika”, „Drugiey”, „Męzkiey”, „maiącey”, „dzisieyszym”, „wyżey”, „Ociec” (= Ojciec), „nieumieią”.
 @note Pod podpisem administratora, z lewej, jest mały znak (parafa?), którego nie odczytano. Podpis obok numeru „Nro 62.” zamyka poprzedni akt (nr 61); na lewej stronie skanu są akty nr 59–60. Nie są transkrybowane.
@@ -42,23 +43,23 @@ Nro~62.
 
 @region body | Treść aktu | x=800-1720
 @line y=126
-Działo się w Mieście Puchaczowie Dnia Jedynastego
+Działo się w Mieście Puhaczowie Dnia Jedynastego
 @line y=161
 Pazdziernika Tysiąc Ośmset Dwudziestego Dziewiątego
 @line y=196
 roku, o~godzinie Drugiey popołudniu — Stawił się
 @line y=231
-Józef Skorniowski{?Tak w rękopisie (zamknięte „o”); rodzina znana jako Skorniewski} Rolnik z Puchaczowa, lat Trzydzie-
+Józef Skorniowski{?Tak w rękopisie (zamknięte „o”); rodzina znana jako Skorniewski} Rolnik z Puhaczowa, lat Trzydzie-
 @line y=272
 ści Sześć liczący, w Obecności Tadeusza Cichockiego lat
 @line y=312
 Czterdzieści Dwa, y Antoniego Kortowskiego, lat Dwadzie-
 @line y=350
-ścia pięć liczących, Ułanów z Pułku Drugiego, w Pucha-
+ścia pięć liczących, Ułanów z Pułku Drugiego, w Puha-
 @line y=388
 czowie Konsystujących, y Okazał Nam Dziecię płci
 @line y=429
-Męzkiey, urodzone w Puchaczowie dnia Dziesiątego Paździer-
+Męzkiey, urodzone w Puhaczowie dnia Dziesiątego Paździer-
 @line y=467
 nika, roku bieżącego, o~godzinie Ósmey z~rana, z Jego
 @line y=511

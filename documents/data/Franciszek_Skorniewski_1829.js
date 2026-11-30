@@ -43,10 +43,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
  ],
  "notes": [
   "Nazwisko ojca zapisano „Skorniowski”, a matki „z Kwaśniowskich”. Ten pisarz pisze „e” otwarte, podobne do „u”, a „o” zamknięte; w obu nazwiskach stoi wyraźnie zamknięte „o”. Nazwa pliku używa formy Skorniewski, pod którą rodzina jest znana.",
-  "Świadkowie byli żołnierzami: „Ułanów z Pułku Drugiego, w Puchaczowie Konsystujących”, czyli ułanami 2. pułku zakwaterowanego w Puchaczowie.",
+  "Świadkowie byli żołnierzami: „Ułanów z Pułku Drugiego, w Puhaczowie Konsystujących”, czyli ułanami 2. pułku zakwaterowanego w Puchaczowie.",
   "Nazwisko matki chrzestnej Petronelli jest słabo czytelne. Odczytano je litera po literze jako „Kydicewska”; pierwsza litera może być też „R”, a środek wyrazu jest niepewny.",
   "Nazwisko ojca chrzestnego Mateusza przechodzi do następnego wiersza: „Grześkie-” / „wicz”, czyli Grześkiewicz. Odczyt pierwszej części jest niepewny.",
-  "Nazwę Puchaczów pisarz pisze niedbale: „ch” jest ledwie zaznaczone i wyraz wygląda jak „Puhaczowie”.",
+  "Nazwę miejscowości pisarz zapisuje konsekwentnie przez „h”: „w Puhaczowie”, „z Puhaczowa”. Forma „Puhaczów” była dawniej używana obok „Puchaczów”, więc nie jest to błąd pisarza; transkrypcja zachowuje ten zapis.",
   "Pisarz nie zawsze stawia znak przeniesienia wyrazu; łącznik na końcu wiersza dodano tam, gdzie wyraz przechodzi do następnego wiersza. „o godzinie”, „z rana” i „w dniu” są w rękopisie napisane łącznie.",
   "Pisownia oryginału: „Jedynastego”, „Pazdziernika”, „Drugiey”, „Męzkiey”, „maiącey”, „dzisieyszym”, „wyżey”, „Ociec” (= Ojciec), „nieumieią”.",
   "Pod podpisem administratora, z lewej, jest mały znak (parafa?), którego nie odczytano. Podpis obok numeru „Nro 62.” zamyka poprzedni akt (nr 61); na lewej stronie skanu są akty nr 59–60. Nie są transkrybowane."
@@ -66,10 +66,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Nro 62.",
        "b": [
-        994,
-        46,
-        158,
-        56
+        990,
+        55,
+        140,
+        48
        ],
        "u": false,
        "n": "",
@@ -88,15 +88,15 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
    ],
    "lines": [
     {
-     "y": 129,
+     "y": 120,
      "words": [
       {
        "t": "Działo",
        "b": [
-        780,
-        126,
-        164,
-        42
+        795,
+        111,
+        167,
+        36
        ],
        "u": false,
        "n": "",
@@ -105,10 +105,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "się",
        "b": [
-        942,
-        121,
-        64,
-        40
+        962,
+        107,
+        58,
+        36
        ],
        "u": false,
        "n": "",
@@ -117,10 +117,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "w",
        "b": [
-        1004,
-        119,
-        40,
-        39
+        1020,
+        106,
+        36,
+        36
        ],
        "u": false,
        "n": "",
@@ -129,22 +129,22 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Mieście",
        "b": [
-        1042,
-        113,
-        125,
-        41
+        1056,
+        103,
+        129,
+        36
        ],
        "u": false,
        "n": "",
        "s": null
       },
       {
-       "t": "Puchaczowie",
+       "t": "Puhaczowie",
        "b": [
-        1165,
-        103,
-        192,
-        43
+        1185,
+        98,
+        173,
+        36
        ],
        "u": false,
        "n": "",
@@ -153,10 +153,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Dnia",
        "b": [
-        1355,
+        1358,
+        94,
         97,
-        97,
-        41
+        36
        ],
        "u": false,
        "n": "",
@@ -165,10 +165,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Jedynastego",
        "b": [
-        1449,
-        86,
-        237,
-        45
+        1455,
+        89,
+        225,
+        36
        ],
        "u": false,
        "n": "",
@@ -177,15 +177,15 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
      ]
     },
     {
-     "y": 161,
+     "y": 156,
      "words": [
       {
        "t": "Pazdziernika",
        "b": [
-        812,
-        154,
-        219,
-        44
+        820,
+        150,
+        202,
+        36
        ],
        "u": false,
        "n": "",
@@ -194,10 +194,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Tysiąc",
        "b": [
-        1029,
-        146,
-        125,
-        41
+        1022,
+        142,
+        138,
+        36
        ],
        "u": false,
        "n": "",
@@ -206,10 +206,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Ośmset",
        "b": [
-        1152,
-        139,
-        127,
-        41
+        1160,
+        136,
+        135,
+        36
        ],
        "u": false,
        "n": "",
@@ -218,10 +218,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Dwudziestego",
        "b": [
-        1276,
-        127,
-        242,
-        45
+        1295,
+        128,
+        227,
+        36
        ],
        "u": false,
        "n": "",
@@ -230,10 +230,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Dziewiątego",
        "b": [
-        1516,
-        116,
-        192,
-        43
+        1522,
+        118,
+        188,
+        36
        ],
        "u": false,
        "n": "",
@@ -242,15 +242,15 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
      ]
     },
     {
-     "y": 195,
+     "y": 192,
      "words": [
       {
        "t": "roku,",
        "b": [
-        822,
-        193,
-        94,
-        41
+        815,
+        185,
+        85,
+        36
        ],
        "u": false,
        "n": "",
@@ -259,10 +259,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "o godzinie",
        "b": [
-        914,
-        184,
-        170,
-        43
+        900,
+        180,
+        180,
+        36
        ],
        "u": false,
        "n": "",
@@ -271,10 +271,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Drugiey",
        "b": [
-        1082,
+        1080,
+        174,
         175,
-        169,
-        43
+        36
        ],
        "u": false,
        "n": "",
@@ -283,10 +283,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "popołudniu",
        "b": [
-        1248,
-        164,
-        199,
-        43
+        1255,
+        167,
+        207,
+        36
        ],
        "u": false,
        "n": "",
@@ -295,10 +295,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "—",
        "b": [
-        1445,
-        159,
-        70,
-        40
+        1462,
+        163,
+        48,
+        36
        ],
        "u": false,
        "n": "",
@@ -307,10 +307,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Stawił",
        "b": [
-        1513,
-        153,
-        127,
-        41
+        1510,
+        160,
+        112,
+        36
        ],
        "u": false,
        "n": "",
@@ -319,10 +319,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "się",
        "b": [
-        1638,
-        148,
-        67,
-        40
+        1622,
+        157,
+        83,
+        36
        ],
        "u": false,
        "n": "",
@@ -331,15 +331,15 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
      ]
     },
     {
-     "y": 234,
+     "y": 227,
      "words": [
       {
        "t": "Józef",
        "b": [
-        791,
-        231,
-        147,
-        42
+        805,
+        220,
+        140,
+        36
        ],
        "u": false,
        "n": "",
@@ -348,10 +348,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Skorniowski",
        "b": [
-        936,
-        221,
-        202,
-        44
+        945,
+        214,
+        200,
+        36
        ],
        "u": true,
        "n": "Tak w rękopisie (zamknięte „o”); rodzina znana jako Skorniewski",
@@ -360,10 +360,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Rolnik",
        "b": [
-        1136,
-        213,
-        114,
-        41
+        1145,
+        207,
+        145,
+        36
        ],
        "u": false,
        "n": "",
@@ -372,22 +372,22 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "z",
        "b": [
-        1248,
-        211,
-        27,
-        39
+        1290,
+        204,
+        30,
+        36
        ],
        "u": false,
        "n": "",
        "s": null
       },
       {
-       "t": "Puchaczowa,",
+       "t": "Puhaczowa,",
        "b": [
-        1273,
-        201,
-        220,
-        44
+        1320,
+        200,
+        195,
+        36
        ],
        "u": false,
        "n": "",
@@ -396,10 +396,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "lat",
        "b": [
-        1490,
+        1515,
         195,
-        87,
-        40
+        75,
+        36
        ],
        "u": false,
        "n": "",
@@ -408,10 +408,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Trzydzie-",
        "b": [
-        1575,
-        188,
-        137,
-        42
+        1590,
+        191,
+        135,
+        36
        ],
        "u": false,
        "n": "",
@@ -421,15 +421,15 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
      ]
     },
     {
-     "y": 274,
+     "y": 268,
      "words": [
       {
        "t": "ści",
        "b": [
-        789,
-        274,
-        87,
-        40
+        815,
+        264,
+        63,
+        36
        ],
        "u": false,
        "n": "",
@@ -439,10 +439,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Sześć",
        "b": [
-        873,
-        269,
-        102,
-        41
+        878,
+        261,
+        82,
+        36
        ],
        "u": false,
        "n": "",
@@ -451,10 +451,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "liczący,",
        "b": [
-        973,
-        262,
-        139,
-        42
+        960,
+        257,
+        122,
+        36
        ],
        "u": false,
        "n": "",
@@ -463,10 +463,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "w",
        "b": [
-        1110,
-        258,
-        32,
-        39
+        1082,
+        254,
+        30,
+        36
        ],
        "u": false,
        "n": "",
@@ -475,10 +475,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Obecności",
        "b": [
-        1140,
-        251,
-        160,
-        42
+        1112,
+        249,
+        178,
+        36
        ],
        "u": false,
        "n": "",
@@ -487,10 +487,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Tadeusza",
        "b": [
-        1298,
+        1290,
         242,
-        162,
-        42
+        172,
+        36
        ],
        "u": false,
        "n": "",
@@ -499,10 +499,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Cichockiego",
        "b": [
-        1457,
-        232,
-        192,
-        43
+        1462,
+        234,
+        193,
+        36
        ],
        "u": false,
        "n": "",
@@ -511,10 +511,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "lat",
        "b": [
-        1647,
-        227,
-        62,
-        40
+        1655,
+        229,
+        73,
+        36
        ],
        "u": false,
        "n": "",
@@ -523,15 +523,15 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
      ]
     },
     {
-     "y": 312,
+     "y": 308,
      "words": [
       {
        "t": "Czterdzieści",
        "b": [
-        803,
-        307,
-        185,
-        43
+        815,
+        300,
+        157,
+        36
        ],
        "u": false,
        "n": "",
@@ -540,10 +540,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Dwa,",
        "b": [
-        985,
-        300,
-        102,
-        41
+        972,
+        296,
+        96,
+        36
        ],
        "u": false,
        "n": "",
@@ -552,10 +552,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "y",
        "b": [
-        1085,
-        297,
-        44,
-        39
+        1068,
+        293,
+        42,
+        36
        ],
        "u": false,
        "n": "",
@@ -564,10 +564,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Antoniego",
        "b": [
-        1127,
+        1110,
         289,
-        175,
-        43
+        188,
+        36
        ],
        "u": false,
        "n": "",
@@ -576,10 +576,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Kortowskiego,",
        "b": [
-        1300,
-        278,
-        227,
-        44
+        1298,
+        281,
+        202,
+        36
        ],
        "u": false,
        "n": "",
@@ -588,10 +588,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "lat",
        "b": [
-        1524,
-        271,
-        77,
-        40
+        1500,
+        276,
+        90,
+        36
        ],
        "u": false,
        "n": "",
@@ -600,10 +600,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Dwadzie-",
        "b": [
-        1599,
-        266,
-        112,
-        41
+        1590,
+        272,
+        135,
+        36
        ],
        "u": false,
        "n": "",
@@ -613,15 +613,15 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
      ]
     },
     {
-     "y": 350,
+     "y": 345,
      "words": [
       {
        "t": "ścia",
        "b": [
-        808,
-        350,
-        75,
-        40
+        815,
+        341,
+        67,
+        36
        ],
        "u": false,
        "n": "",
@@ -631,10 +631,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "pięć",
        "b": [
-        881,
-        345,
-        89,
-        40
+        882,
+        338,
+        93,
+        36
        ],
        "u": false,
        "n": "",
@@ -643,10 +643,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "liczących,",
        "b": [
-        967,
-        337,
-        162,
-        42
+        975,
+        332,
+        165,
+        36
        ],
        "u": false,
        "n": "",
@@ -655,10 +655,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Ułanów",
        "b": [
-        1127,
-        328,
-        152,
-        42
+        1140,
+        326,
+        150,
+        36
        ],
        "u": false,
        "n": "",
@@ -667,10 +667,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "z",
        "b": [
-        1277,
-        326,
-        22,
-        38
+        1290,
+        322,
+        28,
+        36
        ],
        "u": false,
        "n": "",
@@ -679,10 +679,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Pułku",
        "b": [
-        1297,
-        322,
-        82,
-        40
+        1318,
+        320,
+        102,
+        36
        ],
        "u": false,
        "n": "",
@@ -691,10 +691,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Drugiego,",
        "b": [
-        1377,
-        313,
-        197,
-        43
+        1420,
+        314,
+        177,
+        36
        ],
        "u": false,
        "n": "",
@@ -703,22 +703,22 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "w",
        "b": [
-        1572,
-        308,
-        54,
-        39
+        1597,
+        310,
+        31,
+        36
        ],
        "u": false,
        "n": "",
        "s": null
       },
       {
-       "t": "Pucha-",
+       "t": "Puha-",
        "b": [
-        1623,
-        303,
-        90,
-        40
+        1628,
+        307,
+        97,
+        36
        ],
        "u": false,
        "n": "",
@@ -728,15 +728,15 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
      ]
     },
     {
-     "y": 390,
+     "y": 386,
      "words": [
       {
        "t": "czowie",
        "b": [
-        795,
-        388,
-        127,
-        41
+        810,
+        384,
+        110,
+        36
        ],
        "u": false,
        "n": "",
@@ -748,8 +748,8 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
        "b": [
         920,
         375,
-        277,
-        46
+        275,
+        36
        ],
        "u": false,
        "n": "",
@@ -758,10 +758,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "y",
        "b": [
-        1194,
-        369,
-        40,
-        39
+        1195,
+        367,
+        30,
+        36
        ],
        "u": false,
        "n": "",
@@ -770,10 +770,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Okazał",
        "b": [
-        1232,
-        364,
-        129,
-        41
+        1225,
+        365,
+        75,
+        36
        ],
        "u": false,
        "n": "",
@@ -782,10 +782,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Nam",
        "b": [
-        1359,
-        358,
-        92,
-        40
+        1300,
+        359,
+        160,
+        36
        ],
        "u": false,
        "n": "",
@@ -794,10 +794,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Dziecię",
        "b": [
-        1449,
-        351,
-        142,
-        42
+        1460,
+        352,
+        130,
+        36
        ],
        "u": false,
        "n": "",
@@ -806,10 +806,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "płci",
        "b": [
-        1589,
-        345,
-        107,
-        41
+        1590,
+        347,
+        100,
+        36
        ],
        "u": false,
        "n": "",
@@ -818,15 +818,15 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
      ]
     },
     {
-     "y": 429,
+     "y": 427,
      "words": [
       {
        "t": "Męzkiey,",
        "b": [
-        802,
-        426,
-        157,
-        42
+        805,
+        428,
+        150,
+        36
        ],
        "u": false,
        "n": "",
@@ -835,10 +835,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "urodzone",
        "b": [
-        957,
-        416,
-        167,
-        43
+        955,
+        419,
+        157,
+        36
        ],
        "u": false,
        "n": "",
@@ -847,22 +847,22 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "w",
        "b": [
-        1122,
-        413,
-        37,
-        39
+        1112,
+        414,
+        30,
+        36
        ],
        "u": false,
        "n": "",
        "s": null
       },
       {
-       "t": "Puchaczowie",
+       "t": "Puhaczowie",
        "b": [
-        1157,
-        404,
-        192,
-        43
+        1142,
+        407,
+        223,
+        36
        ],
        "u": false,
        "n": "",
@@ -871,10 +871,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "dnia",
        "b": [
-        1346,
+        1365,
         398,
-        97,
-        41
+        75,
+        36
        ],
        "u": false,
        "n": "",
@@ -883,10 +883,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Dziesiątego",
        "b": [
-        1441,
-        389,
-        187,
-        43
+        1440,
+        390,
+        190,
+        36
        ],
        "u": false,
        "n": "",
@@ -895,10 +895,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Paździer-",
        "b": [
-        1626,
-        382,
-        102,
-        41
+        1630,
+        381,
+        125,
+        36
        ],
        "u": false,
        "n": "",
@@ -908,15 +908,15 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
      ]
     },
     {
-     "y": 469,
+     "y": 466,
      "words": [
       {
        "t": "nika,",
        "b": [
-        819,
-        468,
-        87,
-        40
+        830,
+        465,
+        68,
+        36
        ],
        "u": false,
        "n": "",
@@ -926,10 +926,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "roku",
        "b": [
-        904,
-        462,
-        97,
-        41
+        898,
+        461,
+        87,
+        36
        ],
        "u": false,
        "n": "",
@@ -938,10 +938,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "bieżącego,",
        "b": [
-        999,
+        985,
         454,
-        160,
-        42
+        175,
+        36
        ],
        "u": false,
        "n": "",
@@ -950,10 +950,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "o godzinie",
        "b": [
-        1157,
-        445,
-        174,
-        43
+        1160,
+        446,
+        160,
+        36
        ],
        "u": false,
        "n": "",
@@ -962,10 +962,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Ósmey",
        "b": [
-        1329,
-        438,
-        112,
-        41
+        1320,
+        439,
+        132,
+        36
        ],
        "u": false,
        "n": "",
@@ -974,10 +974,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "z rana,",
        "b": [
-        1438,
-        430,
-        152,
-        42
+        1452,
+        432,
+        143,
+        36
        ],
        "u": false,
        "n": "",
@@ -986,10 +986,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "z",
        "b": [
-        1588,
-        426,
-        47,
-        39
+        1595,
+        428,
+        30,
+        36
        ],
        "u": false,
        "n": "",
@@ -998,10 +998,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Jego",
        "b": [
-        1633,
-        422,
-        82,
-        40
+        1625,
+        425,
+        85,
+        36
        ],
        "u": false,
        "n": "",
@@ -1010,15 +1010,15 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
      ]
     },
     {
-     "y": 512,
+     "y": 506,
      "words": [
       {
        "t": "Małżonki",
        "b": [
-        807,
-        508,
-        189,
-        43
+        805,
+        506,
+        185,
+        36
        ],
        "u": false,
        "n": "",
@@ -1027,10 +1027,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Franciszki",
        "b": [
-        994,
-        498,
-        188,
-        43
+        990,
+        495,
+        190,
+        36
        ],
        "u": false,
        "n": "",
@@ -1039,10 +1039,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "z",
        "b": [
-        1179,
-        494,
-        31,
-        39
+        1180,
+        489,
+        35,
+        36
        ],
        "u": false,
        "n": "",
@@ -1051,10 +1051,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Kwaśniowskich,",
        "b": [
-        1208,
-        482,
-        275,
-        46
+        1215,
+        481,
+        260,
+        36
        ],
        "u": true,
        "n": "Tak w rękopisie (zamknięte „o”), por. Skorniowski",
@@ -1063,10 +1063,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "lat",
        "b": [
-        1481,
-        475,
-        72,
-        40
+        1475,
+        471,
+        75,
+        36
        ],
        "u": false,
        "n": "",
@@ -1075,10 +1075,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Trzydzieści",
        "b": [
-        1551,
-        467,
-        172,
-        43
+        1550,
+        464,
+        175,
+        36
        ],
        "u": false,
        "n": "",
@@ -1092,10 +1092,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "maiącey,",
        "b": [
-        814,
+        815,
         551,
-        144,
-        42
+        140,
+        36
        ],
        "u": false,
        "n": "",
@@ -1104,10 +1104,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Dziecięciu",
        "b": [
-        956,
-        541,
+        955,
+        543,
         180,
-        43
+        36
        ],
        "u": false,
        "n": "",
@@ -1116,10 +1116,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "temu",
        "b": [
-        1134,
-        534,
-        112,
-        41
+        1135,
+        536,
+        97,
+        36
        ],
        "u": false,
        "n": "",
@@ -1128,10 +1128,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "na",
        "b": [
-        1243,
-        529,
-        77,
-        40
+        1232,
+        531,
+        78,
+        36
        ],
        "u": false,
        "n": "",
@@ -1140,10 +1140,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Chrzcie",
        "b": [
-        1318,
-        523,
-        127,
-        41
+        1310,
+        526,
+        140,
+        36
        ],
        "u": false,
        "n": "",
@@ -1152,10 +1152,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Swiętym",
        "b": [
-        1443,
-        514,
-        174,
-        43
+        1450,
+        518,
+        165,
+        36
        ],
        "u": false,
        "n": "",
@@ -1165,9 +1165,9 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
        "t": "odby-",
        "b": [
         1615,
-        508,
-        105,
-        41
+        511,
+        110,
+        36
        ],
        "u": false,
        "n": "",
@@ -1177,15 +1177,15 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
      ]
     },
     {
-     "y": 593,
+     "y": 592,
      "words": [
       {
        "t": "tym",
        "b": [
-        816,
-        593,
-        85,
-        40
+        825,
+        587,
+        70,
+        36
        ],
        "u": false,
        "n": "",
@@ -1195,10 +1195,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "w dniu",
        "b": [
-        899,
-        587,
-        109,
-        41
+        895,
+        584,
+        105,
+        36
        ],
        "u": false,
        "n": "",
@@ -1207,10 +1207,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "dzisieyszym",
        "b": [
-        1006,
-        578,
-        202,
-        44
+        1000,
+        577,
+        225,
+        36
        ],
        "u": false,
        "n": "",
@@ -1219,10 +1219,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "nadane",
        "b": [
-        1206,
-        568,
-        172,
-        43
+        1225,
+        570,
+        135,
+        36
        ],
        "u": false,
        "n": "",
@@ -1231,10 +1231,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "zostało",
        "b": [
-        1375,
-        560,
-        127,
-        41
+        1360,
+        564,
+        155,
+        36
        ],
        "u": false,
        "n": "",
@@ -1243,10 +1243,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Imię",
        "b": [
-        1500,
-        554,
-        99,
-        41
+        1515,
+        559,
+        115,
+        36
        ],
        "u": false,
        "n": "",
@@ -1255,10 +1255,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Fran-",
        "b": [
-        1597,
-        547,
-        135,
-        42
+        1630,
+        554,
+        110,
+        36
        ],
        "u": false,
        "n": "",
@@ -1268,15 +1268,15 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
      ]
     },
     {
-     "y": 634,
+     "y": 635,
      "words": [
       {
        "t": "ciszek,",
        "b": [
-        819,
-        633,
-        104,
-        41
+        825,
+        629,
+        107,
+        36
        ],
        "u": false,
        "n": "",
@@ -1286,10 +1286,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "a",
        "b": [
-        920,
-        630,
-        35,
-        39
+        932,
+        626,
+        28,
+        36
        ],
        "u": false,
        "n": "",
@@ -1298,10 +1298,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Rodzicami",
        "b": [
-        953,
+        960,
         622,
-        189,
-        43
+        180,
+        36
        ],
        "u": false,
        "n": "",
@@ -1311,9 +1311,9 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
        "t": "Jego",
        "b": [
         1140,
-        615,
+        617,
         105,
-        41
+        36
        ],
        "u": false,
        "n": "",
@@ -1322,10 +1322,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Chrzestnemi",
        "b": [
-        1243,
-        606,
-        192,
-        43
+        1245,
+        611,
+        207,
+        36
        ],
        "u": false,
        "n": "",
@@ -1334,10 +1334,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "byli",
        "b": [
-        1433,
-        599,
-        107,
-        41
+        1452,
+        605,
+        93,
+        36
        ],
        "u": false,
        "n": "",
@@ -1346,10 +1346,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "wyżey",
        "b": [
-        1538,
-        592,
-        117,
-        41
+        1545,
+        601,
+        107,
+        36
        ],
        "u": false,
        "n": "",
@@ -1359,9 +1359,9 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
        "t": "wspo-",
        "b": [
         1652,
-        587,
-        87,
-        40
+        597,
+        98,
+        36
        ],
        "u": false,
        "n": "",
@@ -1371,15 +1371,15 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
      ]
     },
     {
-     "y": 671,
+     "y": 675,
      "words": [
       {
        "t": "mnieni",
        "b": [
-        826,
+        825,
         669,
-        115,
-        41
+        110,
+        36
        ],
        "u": false,
        "n": "",
@@ -1389,10 +1389,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Tadeusz",
        "b": [
-        939,
-        662,
-        142,
-        42
+        935,
+        664,
+        140,
+        36
        ],
        "u": false,
        "n": "",
@@ -1401,10 +1401,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Cichocki,",
        "b": [
-        1078,
-        654,
-        141,
-        42
+        1075,
+        658,
+        150,
+        36
        ],
        "u": false,
        "n": "",
@@ -1413,10 +1413,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "y",
        "b": [
-        1217,
-        651,
-        40,
-        39
+        1225,
+        655,
+        33,
+        36
        ],
        "u": false,
        "n": "",
@@ -1425,10 +1425,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Petronella",
        "b": [
-        1255,
-        643,
-        169,
-        43
+        1258,
+        651,
+        177,
+        36
        ],
        "u": false,
        "n": "",
@@ -1437,10 +1437,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Kydicewska",
        "b": [
-        1422,
-        632,
-        210,
-        44
+        1435,
+        643,
+        205,
+        36
        ],
        "u": true,
        "n": "Nazwisko słabo czytelne; pierwsza litera K lub R, środek wyrazu niepewny",
@@ -1449,10 +1449,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Anto-",
        "b": [
-        1629,
-        625,
-        107,
-        41
+        1640,
+        637,
+        105,
+        36
        ],
        "u": false,
        "n": "",
@@ -1462,15 +1462,15 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
      ]
     },
     {
-     "y": 711,
+     "y": 715,
      "words": [
       {
        "t": "ni",
        "b": [
-        828,
-        712,
-        49,
-        39
+        830,
+        707,
+        50,
+        36
        ],
        "u": false,
        "n": "",
@@ -1480,10 +1480,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Kortowski,",
        "b": [
-        875,
+        880,
         704,
-        185,
-        43
+        155,
+        36
        ],
        "u": false,
        "n": "",
@@ -1492,10 +1492,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "y",
        "b": [
-        1058,
+        1035,
         700,
-        42,
-        39
+        55,
+        36
        ],
        "u": false,
        "n": "",
@@ -1504,10 +1504,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Karolina",
        "b": [
-        1098,
-        692,
-        169,
-        43
+        1090,
+        697,
+        175,
+        36
        ],
        "u": false,
        "n": "",
@@ -1516,10 +1516,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Cichocka,",
        "b": [
-        1264,
-        683,
-        160,
-        42
+        1265,
+        692,
+        155,
+        36
        ],
        "u": false,
        "n": "",
@@ -1528,10 +1528,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Mateusz",
        "b": [
-        1422,
-        674,
-        164,
-        42
+        1420,
+        687,
+        160,
+        36
        ],
        "u": false,
        "n": "",
@@ -1540,10 +1540,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Grześkie-",
        "b": [
-        1584,
-        665,
-        160,
-        42
+        1580,
+        682,
+        150,
+        36
        ],
        "u": true,
        "n": "Odczyt niepewny; razem z „wicz” w następnym wierszu: Grześkiewicz",
@@ -1553,15 +1553,15 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
      ]
     },
     {
-     "y": 751,
+     "y": 755,
      "words": [
       {
        "t": "wicz,",
        "b": [
-        827,
-        751,
-        83,
-        40
+        830,
+        744,
+        63,
+        36
        ],
        "u": false,
        "n": "",
@@ -1571,10 +1571,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "y",
        "b": [
-        908,
-        748,
-        34,
-        39
+        893,
+        743,
+        32,
+        36
        ],
        "u": false,
        "n": "",
@@ -1583,10 +1583,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Maryanna",
        "b": [
-        940,
-        741,
-        157,
-        42
+        925,
+        740,
+        190,
+        36
        ],
        "u": false,
        "n": "",
@@ -1595,10 +1595,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Bartnicka",
        "b": [
-        1095,
-        730,
-        217,
-        44
+        1115,
+        736,
+        178,
+        36
        ],
        "u": false,
        "n": "",
@@ -1607,10 +1607,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "—",
        "b": [
-        1309,
-        726,
-        39,
-        39
+        1293,
+        733,
+        47,
+        36
        ],
        "u": false,
        "n": "",
@@ -1619,10 +1619,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Akt",
        "b": [
-        1346,
-        722,
-        70,
-        40
+        1340,
+        731,
+        95,
+        36
        ],
        "u": false,
        "n": "",
@@ -1631,10 +1631,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "ten",
        "b": [
-        1414,
-        718,
-        72,
-        40
+        1435,
+        729,
+        75,
+        36
        ],
        "u": false,
        "n": "",
@@ -1643,10 +1643,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Stawaiącemu",
        "b": [
-        1484,
-        707,
-        242,
-        45
+        1510,
+        725,
+        230,
+        36
        ],
        "u": false,
        "n": "",
@@ -1655,15 +1655,15 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
      ]
     },
     {
-     "y": 790,
+     "y": 800,
      "words": [
       {
        "t": "y",
        "b": [
-        829,
-        792,
-        40,
-        39
+        815,
+        790,
+        47,
+        36
        ],
        "u": false,
        "n": "",
@@ -1672,10 +1672,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Swiadkom",
        "b": [
-        867,
-        784,
-        164,
-        42
+        862,
+        787,
+        173,
+        36
        ],
        "u": false,
        "n": "",
@@ -1684,10 +1684,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "przeczytany",
        "b": [
-        1029,
-        774,
-        197,
-        43
+        1035,
+        782,
+        180,
+        36
        ],
        "u": false,
        "n": "",
@@ -1696,10 +1696,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "przez",
        "b": [
-        1224,
-        768,
-        85,
-        40
+        1215,
+        779,
+        115,
+        36
        ],
        "u": false,
        "n": "",
@@ -1708,10 +1708,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Nas",
        "b": [
-        1307,
-        761,
-        127,
-        41
+        1330,
+        776,
+        82,
+        36
        ],
        "u": false,
        "n": "",
@@ -1720,10 +1720,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "podpisany,",
        "b": [
-        1435,
-        760,
-        147,
-        49
+        1412,
+        772,
+        200,
+        36
        ],
        "u": false,
        "n": "",
@@ -1732,10 +1732,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Ociec",
        "b": [
-        1608,
-        772,
-        120,
-        45
+        1612,
+        769,
+        93,
+        36
        ],
        "u": false,
        "n": "",
@@ -1744,15 +1744,15 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
      ]
     },
     {
-     "y": 831,
+     "y": 840,
      "words": [
       {
        "t": "y",
        "b": [
-        835,
-        832,
-        37,
-        39
+        830,
+        824,
+        40,
+        36
        ],
        "u": false,
        "n": "",
@@ -1762,9 +1762,9 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
        "t": "Swiadkowie",
        "b": [
         870,
-        825,
-        164,
-        42
+        823,
+        180,
+        36
        ],
        "u": false,
        "n": "",
@@ -1773,10 +1773,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "pisać",
        "b": [
-        1031,
-        820,
-        75,
-        40
+        1050,
+        821,
+        115,
+        36
        ],
        "u": false,
        "n": "",
@@ -1785,10 +1785,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "nieumieią.—",
        "b": [
-        1104,
-        810,
-        217,
-        44
+        1165,
+        819,
+        213,
+        36
        ],
        "u": false,
        "n": "",
@@ -1797,15 +1797,15 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
      ]
     },
     {
-     "y": 884,
+     "y": 870,
      "words": [
       {
        "t": "X.",
        "b": [
-        1182,
-        866,
-        47,
-        39
+        1190,
+        849,
+        45,
+        36
        ],
        "u": false,
        "n": "",
@@ -1814,10 +1814,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Franciszek",
        "b": [
-        1227,
-        857,
-        197,
-        43
+        1235,
+        848,
+        200,
+        36
        ],
        "u": false,
        "n": "",
@@ -1826,10 +1826,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Brzozowski",
        "b": [
-        1422,
-        844,
-        242,
-        45
+        1435,
+        846,
+        225,
+        36
        ],
        "u": false,
        "n": "",
@@ -1838,10 +1838,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "Ad-",
        "b": [
-        1661,
-        838,
-        67,
-        40
+        1660,
+        845,
+        55,
+        36
        ],
        "u": false,
        "n": "",
@@ -1856,10 +1856,10 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
       {
        "t": "ministrator",
        "b": [
-        1435,
-        880,
-        240,
-        38
+        1430,
+        886,
+        235,
+        32
        ],
        "u": false,
        "n": "",
@@ -1884,7 +1884,7 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
   918
  ],
  "status": {
-  "boxes": "checked against overlays; word cuts set by hand (detected on a levelled copy, mapped back)",
+  "boxes": "set by hand on the scan, following each line's slope",
   "reviewed": true
  }
 };
