@@ -22,7 +22,7 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
   },
   {
    "k": "Ojciec",
-   "v": "Józef Skorniewski (w akcie: „Skorniowski”), rolnik z Puchaczowa, 36 lat"
+   "v": "Jędrzej Skorniewski (w akcie: „Jędrzey Skorniowski”), rolnik z Puchaczowa, 36 lat"
   },
   {
    "k": "Matka",
@@ -30,11 +30,11 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
   },
   {
    "k": "Świadkowie",
-   "v": "Tadeusz Cichocki (42 l.) i Antoni Kortowski (25 l.), ułani 2. pułku stacjonującego („konsystującego”) w Puchaczowie"
+   "v": "Tadeusz Cichocki (42 l.) i Antoni Kozłowski (25 l.), ułani 2. pułku stacjonującego („konsystującego”) w Puchaczowie"
   },
   {
    "k": "Rodzice chrzestni",
-   "v": "Tadeusz Cichocki i Petronella Kydicewska (nazwisko niepewne); Antoni Kortowski i Karolina Cichocka; Mateusz Grześkiewicz (odczyt niepewny) i Maryanna Bartnicka"
+   "v": "Tadeusz Cichocki i Petronella Kydicewska (nazwisko niepewne); Antoni Kozłowski i Karolina Cichocka; Mateusz Grześkiewicz (odczyt niepewny) i Maryanna Bartnicka"
   },
   {
    "k": "Podpisał",
@@ -43,6 +43,8 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
  ],
  "notes": [
   "Nazwisko ojca zapisano „Skorniowski”, a matki „z Kwaśniowskich”. Ten pisarz pisze „e” otwarte, podobne do „u”, a „o” zamknięte; w obu nazwiskach stoi wyraźnie zamknięte „o”. Nazwa pliku używa formy Skorniewski, pod którą rodzina jest znana.",
+  "Imię ojca to „Jędrzey” (Jędrzej, czyli Andrzej). Pierwsza litera to duże „J” z pętlą, potem pętlowe „d”, „rz” i „ey”; „ę” jest ledwie zaznaczone w łączeniu za „J”. Wcześniej błędnie odczytywano je jako „Józef”.",
+  "Nazwisko świadka i ojca chrzestnego Antoniego to „Kozłowski” (wiersze 6 i 16). Ten pisarz pisze „z” podobnie do „r”, a długa pozioma kreska nad wyrazem to przekreślenie „ł”, nie „t”: „t” w tej ręce jest krótkie (por. „lat”, „tym”). Wcześniej błędnie odczytywano je jako „Kortowski”.",
   "Świadkowie byli żołnierzami: „Ułanów z Pułku Drugiego, w Puhaczowie Konsystujących”, czyli ułanami 2. pułku zakwaterowanego w Puchaczowie.",
   "Nazwisko matki chrzestnej Petronelli jest słabo czytelne. Odczytano je litera po literze jako „Kydicewska”; pierwsza litera może być też „R”, a środek wyrazu jest niepewny.",
   "Nazwisko ojca chrzestnego Mateusza przechodzi do następnego wiersza: „Grześkie-” / „wicz”, czyli Grześkiewicz. Odczyt pierwszej części jest niepewny.",
@@ -334,7 +336,7 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
      "y": 227,
      "words": [
       {
-       "t": "Józef",
+       "t": "Jędrzey",
        "b": [
         805,
         220,
@@ -574,7 +576,7 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
        "s": null
       },
       {
-       "t": "Kortowskiego,",
+       "t": "Kozłowskiego,",
        "b": [
         1298,
         281,
@@ -1478,7 +1480,7 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1829"] = {
        "g": 8
       },
       {
-       "t": "Kortowski,",
+       "t": "Kozłowski,",
        "b": [
         880,
         704,

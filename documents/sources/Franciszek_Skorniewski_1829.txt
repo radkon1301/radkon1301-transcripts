@@ -22,10 +22,10 @@
 @fact Data spisania aktu = 11 października 1829, godz. 14:00, Puchaczów
 @fact Dziecko = Franciszek Skorniewski (w akcie: „Skorniowski”), płeć męska
 @fact Data urodzenia = 10 października 1829, godz. 8:00 rano, Puchaczów
-@fact Ojciec = Józef Skorniewski (w akcie: „Skorniowski”), rolnik z Puchaczowa, 36 lat
+@fact Ojciec = Jędrzej Skorniewski (w akcie: „Jędrzey Skorniowski”), rolnik z Puchaczowa, 36 lat
 @fact Matka = Franciszka z Kwaśniowskich (w akcie: „z Kwaśniowskich”), 30 lat
-@fact Świadkowie = Tadeusz Cichocki (42 l.) i Antoni Kortowski (25 l.), ułani 2. pułku stacjonującego („konsystującego”) w Puchaczowie
-@fact Rodzice chrzestni = Tadeusz Cichocki i Petronella Kydicewska (nazwisko niepewne); Antoni Kortowski i Karolina Cichocka; Mateusz Grześkiewicz (odczyt niepewny) i Maryanna Bartnicka
+@fact Świadkowie = Tadeusz Cichocki (42 l.) i Antoni Kozłowski (25 l.), ułani 2. pułku stacjonującego („konsystującego”) w Puchaczowie
+@fact Rodzice chrzestni = Tadeusz Cichocki i Petronella Kydicewska (nazwisko niepewne); Antoni Kozłowski i Karolina Cichocka; Mateusz Grześkiewicz (odczyt niepewny) i Maryanna Bartnicka
 @fact Podpisał = ks. Franciszek Brzozowski, administrator parafii; ojciec i świadkowie pisać nie umieli
 
 @note Nazwisko ojca zapisano „Skorniowski”, a matki „z Kwaśniowskich”. Ten pisarz pisze „e” otwarte, podobne do „u”, a „o” zamknięte; w obu nazwiskach stoi wyraźnie zamknięte „o”. Nazwa pliku używa formy Skorniewski, pod którą rodzina jest znana.
@@ -49,11 +49,11 @@ Pazdziernika Tysiąc Ośmset Dwudziestego Dziewiątego
 @line y=196
 roku, o~godzinie Drugiey popołudniu — Stawił się
 @line y=231
-Józef Skorniowski{?Tak w rękopisie (zamknięte „o”); rodzina znana jako Skorniewski} Rolnik z Puhaczowa, lat Trzydzie-
+Jędrzey Skorniowski{?Tak w rękopisie (zamknięte „o”); rodzina znana jako Skorniewski} Rolnik z Puhaczowa, lat Trzydzie-
 @line y=272
 ści Sześć liczący, w Obecności Tadeusza Cichockiego lat
 @line y=312
-Czterdzieści Dwa, y Antoniego Kortowskiego, lat Dwadzie-
+Czterdzieści Dwa, y Antoniego Kozłowskiego, lat Dwadzie-
 @line y=350
 ścia pięć liczących, Ułanów z Pułku Drugiego, w Puha-
 @line y=388
@@ -73,7 +73,7 @@ ciszek, a Rodzicami Jego Chrzestnemi byli wyżey wspo-
 @line y=674
 mnieni Tadeusz Cichocki, y Petronella Kydicewska{?Nazwisko słabo czytelne; pierwsza litera K lub R, środek wyrazu niepewny} Anto-
 @line y=712
-ni Kortowski, y Karolina Cichocka, Mateusz Grześkie-{?Odczyt niepewny; razem z „wicz” w następnym wierszu: Grześkiewicz}
+ni Kozłowski, y Karolina Cichocka, Mateusz Grześkie-{?Odczyt niepewny; razem z „wicz” w następnym wierszu: Grześkiewicz}
 @line y=754
 wicz, y Maryanna Bartnicka — Akt ten Stawaiącemu
 @line y=792

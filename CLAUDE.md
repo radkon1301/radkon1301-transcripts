@@ -25,6 +25,8 @@ documents/
   manifest.js              generated list of documents, used by the viewer
 inbox/                     put NEW scans here (unprocessed)
 tools/                     Python (Pillow only, no numpy) helpers
+                           (zoom.py: enlarged word crops for reading letter by letter)
+.claude/skills/reading-old-cursive/   reading method, letter traps, past misreadings
 work/                      scratch output (overlays); safe to delete, may not exist
 .claude/launch.json        static server, only for previewing in the Claude app
 ```
@@ -35,10 +37,14 @@ given, e.g. `Antoni_Giej_1913`. If two people have the same id, add `_2`.
 
 ## Processing new files from inbox/
 
-1. **Read the scan carefully, word by word.** An earlier agent made mistakes
-   here. Make 2×–3× zoomed crops of horizontal bands, and zoom further on any
+1. **Read the scan carefully, word by word.** Load the `reading-old-cursive`
+   skill first (`.claude/skills/reading-old-cursive/SKILL.md`). Earlier agents
+   misread names and numbers here (`Józef` for `Jędrzey`, `Kortowski` for
+   `Kozłowski`, `ośm` for `osim`). Make 2×–3× zoomed crops of horizontal bands, and zoom further on any
    doubtful word (see "Reading tips"). Don't fill in what the formula
    "should" say: transcribe what is written. Mark doubtful words `{?note}`.
+   `python3 tools/zoom.py <id> <word> ...` stacks enlarged crops of words so you
+   can compare letter shapes within one hand.
 2. Move/rename the image to `documents/images/<id>.jpeg` (keep the original name
    in `@original`).
 3. Find line centres for each column:
@@ -160,6 +166,10 @@ Read and write it with `tools/doclib.py` (`load_doc`, `save_doc`), then run
 
 ## Reading tips (these hands)
 
+The general method, letter traps, Latin abbreviations and name lists for older
+records are in the `reading-old-cursive` skill. Add each new misreading you
+find to its table.
+
 - **Polish cursive (Janina 1916):** `z` looks like `r`, so `sz`/`rz` look like `rr`
   (`szesnastego` reads like "rresnastego"). `c` looks like `e`. `ń`/`ś` take a
   separate acute stroke. Month names: **Stycznia** (January) looks a lot like
@@ -168,6 +178,11 @@ Read and write it with `tools/doclib.py` (`load_doc`, `save_doc`), then run
   one that looks like `ф` (Рудницкимъ, Теодоры, предъявилъ). `т` is written like `m`.
   `и` looks like `u`. `н.с.` = новаго стиля (Gregorian date). Names are often
   repeated in Latin script in brackets: use these to check spellings.
+- **Polish cursive (Franciszek 1829):** `z` looks like `r`; a long bar through a
+  tall looped letter is the `ł` stroke, not a `t` (this scribe's `t` is short).
+  The father is `Jędrzey`, written with a large looped `J` and a looped `d`.
+- **Polish cursive (Józef 1818):** the numeral is spelled `osim` (`osimset`,
+  `osimnastego`); the dot of the `i` sits over the `m`.
 - **Puchaczów / Puhaczów:** the town was also spelled "Puhaczów" (the 1829
   record writes "Puhaczowie", "z Puhaczowa"). This is a period variant, not a
   scribal error: transcribe whichever form is written.
@@ -186,5 +201,5 @@ Read and write it with `tools/doclib.py` (`load_doc`, `save_doc`), then run
 | Janina_Abramowicz_1916 | pl | checked word by word; boxes checked; mother's age "szesnaście" uncertain |
 | Antoni_Giej_1913 | ru | checked word by word; boxes checked; Polish translation done |
 | Jozef_Tuszewski_1818 | pl | checked word by word; boxes checked; mother's maiden name "Osękiewiczow" and priest's surname uncertain |
-| Franciszek_Skorniewski_1829 | pl | checked word by word; boxes set by hand along each sloping line; record spells "Skorniowski"; godmother "Kydicewska" and "Grześkie-wicz" uncertain |
+| Franciszek_Skorniewski_1829 | pl | checked word by word; boxes set by hand along each sloping line; record spells "Skorniowski"; father "Jędrzey" and witness "Kozłowski" corrected; godmother "Kydicewska" and "Grześkie-wicz" uncertain |
 | Jan_Tuszewski_1866 | pl | checked word by word; boxes checked; record spells "Tuszeski"; mother's maiden name "Krzychowów" and priest's signature uncertain |
