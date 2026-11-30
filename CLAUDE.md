@@ -182,3 +182,6 @@ Read and write it with `tools/doclib.py` (`load_doc`, `save_doc`), then run
 |----|----------|--------|
 | Janina_Abramowicz_1916 | pl | checked word by word; boxes checked; mother's age "szesnaście" uncertain |
 | Antoni_Giej_1913 | ru | checked word by word; boxes checked; Polish translation done |
+| Jozef_Tuszewski_1818 | pl | checked word by word; boxes checked; mother's maiden name "Osękiewiczow" and priest's surname uncertain |
+| Franciszek_Skorniewski_1829 | pl | checked word by word; boxes checked (page slopes ~3°, see note in source); record spells "Skorniowski"; godmother "Kydicewska" and "Grześkie-wicz" uncertain |
+| Jan_Tuszewski_1866 | pl | checked word by word; boxes checked; record spells "Tuszeski"; mother's maiden name "Krzychowów" and priest's signature uncertain |

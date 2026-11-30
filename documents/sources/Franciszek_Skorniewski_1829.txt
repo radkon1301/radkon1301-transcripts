@@ -1,0 +1,83 @@
+# Source transcription file (see CLAUDE.md, "Source format").
+# Used ONCE to create documents/data/<id>.js with tools/build_document.py.
+# After that, the .js data file is the source of truth (the website edits it).
+#
+# NOTE: the lines on this page slope upwards to the right (about 3.2 degrees).
+# The @line y values and {b=...} boxes below are in the coordinates of a
+# LEVELLED copy of the image (rotated 3.2 degrees clockwise about x=1270, y=470).
+# The data file was built from that copy and its boxes were then mapped back
+# to the real scan. Do not rebuild from this file with build_document.py alone;
+# edit the data file (or the boxes in the viewer) instead.
+
+@id Franciszek_Skorniewski_1829
+@title Franciszek Skorniewski — akt urodzenia nr 62 (1829)
+@image documents/images/Franciszek_Skorniewski_1829.jpeg
+@original aktFranciszekSkorniewski1829.png
+@language pl
+@script Polish cursive (Latin script), early 19th-century orthography (y for j, -ey)
+@script_pl polskie pismo odręczne (alfabet łaciński), pisownia z początku XIX w. („y” zamiast „j”, „-ey”)
+
+@fact Typ aktu = Akt urodzenia i chrztu nr 62 (akta stanu cywilnego parafii Puchaczów)
+@fact Data spisania aktu = 11 października 1829, godz. 14:00, Puchaczów
+@fact Dziecko = Franciszek Skorniewski (w akcie: „Skorniowski”), płeć męska
+@fact Data urodzenia = 10 października 1829, godz. 8:00 rano, Puchaczów
+@fact Ojciec = Józef Skorniewski (w akcie: „Skorniowski”), rolnik z Puchaczowa, 36 lat
+@fact Matka = Franciszka z Kwaśniowskich (w akcie: „z Kwaśniowskich”), 30 lat
+@fact Świadkowie = Tadeusz Cichocki (42 l.) i Antoni Kortowski (25 l.), ułani 2. pułku stacjonującego („konsystującego”) w Puchaczowie
+@fact Rodzice chrzestni = Tadeusz Cichocki i Petronella Kydicewska (nazwisko niepewne); Antoni Kortowski i Karolina Cichocka; Mateusz Grześkiewicz (odczyt niepewny) i Maryanna Bartnicka
+@fact Podpisał = ks. Franciszek Brzozowski, administrator parafii; ojciec i świadkowie pisać nie umieli
+
+@note Nazwisko ojca zapisano „Skorniowski”, a matki „z Kwaśniowskich”. Ten pisarz pisze „e” otwarte, podobne do „u”, a „o” zamknięte; w obu nazwiskach stoi wyraźnie zamknięte „o”. Nazwa pliku używa formy Skorniewski, pod którą rodzina jest znana.
+@note Świadkowie byli żołnierzami: „Ułanów z Pułku Drugiego, w Puchaczowie Konsystujących”, czyli ułanami 2. pułku zakwaterowanego w Puchaczowie.
+@note Nazwisko matki chrzestnej Petronelli jest słabo czytelne. Odczytano je litera po literze jako „Kydicewska”; pierwsza litera może być też „R”, a środek wyrazu jest niepewny.
+@note Nazwisko ojca chrzestnego Mateusza przechodzi do następnego wiersza: „Grześkie-” / „wicz”, czyli Grześkiewicz. Odczyt pierwszej części jest niepewny.
+@note Nazwę Puchaczów pisarz pisze niedbale: „ch” jest ledwie zaznaczone i wyraz wygląda jak „Puhaczowie”.
+@note Pisarz nie zawsze stawia znak przeniesienia wyrazu; łącznik na końcu wiersza dodano tam, gdzie wyraz przechodzi do następnego wiersza. „o godzinie”, „z rana” i „w dniu” są w rękopisie napisane łącznie.
+@note Pisownia oryginału: „Jedynastego”, „Pazdziernika”, „Drugiey”, „Męzkiey”, „maiącey”, „dzisieyszym”, „wyżey”, „Ociec” (= Ojciec), „nieumieią”.
+@note Pod podpisem administratora, z lewej, jest mały znak (parafa?), którego nie odczytano. Podpis obok numeru „Nro 62.” zamyka poprzedni akt (nr 61); na lewej stronie skanu są akty nr 59–60. Nie są transkrybowane.
+
+@region margin | Numer aktu | x=850-965
+@line y=72
+Nro~62.
+
+@region body | Treść aktu | x=800-1720
+@line y=126
+Działo się w Mieście Puchaczowie Dnia Jedynastego
+@line y=161
+Pazdziernika Tysiąc Ośmset Dwudziestego Dziewiątego
+@line y=196
+roku, o~godzinie Drugiey popołudniu — Stawił się
+@line y=231
+Józef Skorniowski{?Tak w rękopisie (zamknięte „o”); rodzina znana jako Skorniewski} Rolnik z Puchaczowa, lat Trzydzie-
+@line y=272
+ści Sześć liczący, w Obecności Tadeusza Cichockiego lat
+@line y=312
+Czterdzieści Dwa, y Antoniego Kortowskiego, lat Dwadzie-
+@line y=350
+ścia pięć liczących, Ułanów z Pułku Drugiego, w Pucha-
+@line y=388
+czowie Konsystujących, y Okazał Nam Dziecię płci
+@line y=429
+Męzkiey, urodzone w Puchaczowie dnia Dziesiątego Paździer-
+@line y=467
+nika, roku bieżącego, o~godzinie Ósmey z~rana, z Jego
+@line y=511
+Małżonki Franciszki z Kwaśniowskich,{?Tak w rękopisie (zamknięte „o”), por. Skorniowski} lat Trzydzieści
+@line y=552
+maiącey, Dziecięciu temu na Chrzcie Swiętym odby-
+@line y=594
+tym w~dniu dzisieyszym nadane zostało Imię Fran-
+@line y=636
+ciszek, a Rodzicami Jego Chrzestnemi byli wyżey wspo-
+@line y=674
+mnieni Tadeusz Cichocki, y Petronella Kydicewska{?Nazwisko słabo czytelne; pierwsza litera K lub R, środek wyrazu niepewny} Anto-
+@line y=712
+ni Kortowski, y Karolina Cichocka, Mateusz Grześkie-{?Odczyt niepewny; razem z „wicz” w następnym wierszu: Grześkiewicz}
+@line y=754
+wicz, y Maryanna Bartnicka — Akt ten Stawaiącemu
+@line y=792
+y Swiadkom przeczytany przez Nas podpisany, Ociec
+@line y=831
+y Swiadkowie pisać nieumieią.—
+@line y=883
+X. Franciszek Brzozowski Ad-

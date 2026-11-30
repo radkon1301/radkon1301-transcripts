@@ -1,0 +1,70 @@
+# Source transcription file (see CLAUDE.md, "Source format").
+# Used ONCE to create documents/data/<id>.js with tools/build_document.py.
+# After that, the .js data file is the source of truth (the website edits it).
+
+@id Jan_Tuszewski_1866
+@title Jan Tuszewski — akt urodzenia nr 63 (1866)
+@image documents/images/Jan_Tuszewski_1866.jpeg
+@original akt. jan tuszewski1866.png
+@language pl
+@script Polish cursive (Latin script), 1860s orthography
+@script_pl polskie pismo odręczne (alfabet łaciński), pisownia z lat 60. XIX w.
+
+@fact Typ aktu = Akt urodzenia i chrztu nr 63 (akta stanu cywilnego parafii Puchaczów)
+@fact Miejsce = Puchaczów (miasto)
+@fact Data spisania aktu = 23 czerwca 1866, godz. 19:00
+@fact Dziecko = Jan Tuszewski (w akcie: „Tuszeski”), płeć męska
+@fact Data urodzenia = 22 czerwca 1866, godz. 20:00, Puchaczów
+@fact Ojciec = Jędrzej (podpisał się: Andrzej) Tuszewski, w akcie „Tuszeski”, mieszczanin, 24 lata, zam. w Puchaczowie
+@fact Matka = Franciszka z Krzychowów (odczyt niepewny), 21 lat
+@fact Świadkowie = Tomasz Klimkiewicz (23 l.) i Stanisław Paluch (30 l.), obaj mieszczanie zam. w Puchaczowie
+@fact Chrzcił = ks. Piotr Rutkowski
+@fact Rodzice chrzestni = Tomasz Niewęgłoski (zapewne Niewęgłowski), mieszczanin, i Karolina Klimkiewiczowa
+@fact Podpisali = urzędnik stanu cywilnego (proboszcz; nazwisko nieczytelne) i ojciec; świadkowie pisać nie umieli
+
+@note Nazwisko ojca zapisano w treści aktu „Tuszeski” (bez „w”). Tak samo wygląda własnoręczny podpis ojca na końcu aktu („Andrzej Tuszeski”). W innych aktach rodzina występuje jako Tuszewski, dlatego nazwa pliku używa tej formy.
+@note Ojciec w treści nazwany „Jędrzej”, a podpisał się „Andrzej”. To dwie formy tego samego imienia.
+@note Nazwisko panieńskie matki odczytano jako „Krzychowów”; odczyt niepewny. Pierwsza litera to K (taka sama jak w słowie „Księdza”). Środek wyrazu jest niewyraźny; możliwe są też odczyty „Krzychowców” lub podobne.
+@note Nazwisko ojca chrzestnego odczytano „Niewęgłoski”. Podobnie jak przy „Tuszeski” brak w nim „w”; zapewne chodzi o nazwisko Niewęgłowski.
+@note Pisownia oryginału: „dwódziestego”, „dwódziestym” (z „ó”), „męzkiej” (przez „z”), „Chrzestnemi”. Słowa „Działo się” i „Stawił się” są w rękopisie napisane łącznie.
+@note Podpis urzędnika stanu cywilnego (prawdopodobnie proboszcza) jest zamaszysty i przy tej rozdzielczości skanu nieczytelny. Czytelne są tylko słowa „Proboszcz utrzymujący Akta Stanu Cywilnego”. Ten sam podpis zamyka poprzedni akt u góry strony.
+@note Kreski i ogonki (ą, ę, ś, ż…) są w skanie miejscami słabo widoczne. Transkrypcja podaje je tam, gdzie je widać lub gdzie wymaga ich wyraz; zachowuje natomiast widoczne różnice pisowni.
+@note Na skanie widać też fragmenty innych aktów (koniec aktu nr 62 u góry, akt nr 64 u dołu, akty nr 66–67 z prawej). Nie są transkrybowane.
+
+@region margin | Margines | x=185-345
+@line y=75
+Akt{b=215,48,62,52} 63.{b=278,48,58,52}
+@line y=110
+Puchaczów.{b=200,88,145,50}
+
+@region body | Treść aktu | x=350-1385
+@line y=94
+Działo~się w Mieście Puchaczowie dnia dwódziestego trzeciego Czerwca Ty-
+@line y=133
+siąc ośmset sześćdziesiątego szóstego roku o godzinie siódmej po połu-
+@line y=173
+dniu. Stawił~się Jędrzej Tuszeski{?W rękopisie bez „w”: Tuszeski (tak samo w podpisie ojca); rodzina znana jako Tuszewski} mieszczanin w Puchaczowie zamiesz-
+@line y=213
+kały lat dwadzieścia cztery mający w obecności Tomasza Klimkiewicza lat
+@line y=258
+dwadzieścia trzy tudzież Stanisława Palucha lat trzydzieści mających
+@line y=296
+obydwóch mieszczan w Puchaczowie zamieszkałych i okazał Nam dziecię
+@line y=339
+płci męzkiej oświadczając iż takowe urodzone jest tu w Puchaczowie na
+@line y=387
+dniu dwódziestym drugim bieżącego miesiąca i roku o godzinie ósmej po
+@line y=423
+południu z jego małżonki Franciszki z Krzychowów{?Odczyt niepewny: pierwsza litera K, środek wyrazu niewyraźny (Krzychowców?)} lat dwadzieścia jeden ma-
+@line y=459
+jącej. Dziecięciu temu na Chrzcie świętym przez Księdza Piotra Rutkowskie-
+@line y=507
+go odbytym nadane zostało Imię Jan a rodzicami jego Chrzestnemi byli To-
+@line y=543
+masz Niewęgłoski{?W rękopisie bez „w”; zapewne Niewęgłowski} mieszczanin i Karolina Klimkiewiczowa. Akt ten oświad-
+@line y=584
+czającemu i świadkom przeczytany, a następnie przez Nas i Ojca dziecię-
+@line y=624
+cia podpisany, świadkowie pisać nie umieją. […]{b=985,598,165,52|?Podpis urzędnika stanu cywilnego: imię nieczytelne} […]{b=1150,598,140,52|?Podpis urzędnika stanu cywilnego: nazwisko nieczytelne (zaczyna się na D)} Proboszcz{b=1290,598,95,52}
+@line y=661
+utrzymujący Akta Stanu Cywilnego. Andrzej{b=860,636,120,48|?Własnoręczny podpis ojca} Tuszeski{b=985,636,165,48|?Własnoręczny podpis ojca; bez „w”}

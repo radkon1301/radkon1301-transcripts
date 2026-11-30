@@ -9,10 +9,31 @@ window.MANIFEST = [
   "data": "documents/data/Antoni_Giej_1913.js"
  },
  {
+  "id": "Franciszek_Skorniewski_1829",
+  "title": "Franciszek Skorniewski — akt urodzenia nr 62 (1829)",
+  "language": "pl",
+  "image": "documents/images/Franciszek_Skorniewski_1829.jpeg",
+  "data": "documents/data/Franciszek_Skorniewski_1829.js"
+ },
+ {
+  "id": "Jan_Tuszewski_1866",
+  "title": "Jan Tuszewski — akt urodzenia nr 63 (1866)",
+  "language": "pl",
+  "image": "documents/images/Jan_Tuszewski_1866.jpeg",
+  "data": "documents/data/Jan_Tuszewski_1866.js"
+ },
+ {
   "id": "Janina_Abramowicz_1916",
   "title": "Janina Abramowicz — akt urodzenia nr 12 (1916)",
   "language": "pl",
   "image": "documents/images/Janina_Abramowicz_1916.jpeg",
   "data": "documents/data/Janina_Abramowicz_1916.js"
+ },
+ {
+  "id": "Jozef_Tuszewski_1818",
+  "title": "Józef Tuszewski — akt urodzenia nr 38 (1818)",
+  "language": "pl",
+  "image": "documents/images/Jozef_Tuszewski_1818.jpeg",
+  "data": "documents/data/Jozef_Tuszewski_1818.js"
  }
 ];

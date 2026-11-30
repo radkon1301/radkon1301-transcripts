@@ -1,0 +1,70 @@
+# Source transcription file (see CLAUDE.md, "Source format").
+# Used ONCE to create documents/data/<id>.js with tools/build_document.py.
+# After that, the .js data file is the source of truth (the website edits it).
+
+@id Jozef_Tuszewski_1818
+@title Józef Tuszewski — akt urodzenia nr 38 (1818)
+@image documents/images/Jozef_Tuszewski_1818.jpeg
+@original akt1818. Józef Tuszewski.png
+@language pl
+@script Polish cursive (Latin script), early 19th-century orthography (long s, i for j, -ey)
+@script_pl polskie pismo odręczne (alfabet łaciński), pisownia z początku XIX w. (długie s, „i” zamiast „j”, „-ey”)
+
+@fact Typ aktu = Akt urodzenia nr 38 (akta stanu cywilnego gminy Puchaczów)
+@fact Data spisania aktu = 14 lipca 1818, godz. 21:00 („dziewiątey wieczur”)
+@fact Urzędnik = pleban puchaczowski jako urzędnik stanu cywilnego gminy Puchaczów, powiat chełmski, województwo lubelskie
+@fact Dziecko = Józef Tuszewski, płeć męska
+@fact Data urodzenia = 14 lipca 1818, godz. 21:00, w domu ojca nr 81 w Puchaczowie
+@fact Ojciec = Jan Tuszewski, mieszczanin i rolnik, 38 lat, zam. w miasteczku Puchaczów
+@fact Matka = Franciszka z Osękiewiczów (odczyt niepewny), 30 lat
+@fact Świadkowie = Jędrzej Wróblowski, włościanin, 35 lat, zam. we Wsi Starej; Marcin Ruciński, rolnik i mieszczanin, 50 lat, zam. w Puchaczowie
+@fact Podpisał = ks. Tomasz Urbankiewicz (nazwisko odczytane niepewnie), pleban puchaczowski, urzędnik stanu cywilnego; stawający i świadkowie pisać nie umieli
+
+@note Pisarz używa dawnej pisowni: długiego „ſ” (tu oddanego jako zwykłe „s”), „i” zamiast „j” („iego”, „iest”, „maiącey”, „Woiewodztwie”), „-ey” zamiast „-ej” („dziewiątey”, „Męzkiey”, „Starey”) oraz „wieczur” zamiast „wieczór”.
+@note Pisarz często pomija kreski i kropki („Jozef”, „ktore”, „małzonki”, „zyczeniem”, „Imie”, „Dziecie”). Transkrypcja zachowuje zapis z rękopisu.
+@note Słowo „oświaczaiąc” (wiersz 8) i „oświaczenia” (wiersz 11) zapisano bez „d”, tak jak w rękopisie. „pędziesiąt” (wiersz 14) to zapis liczebnika pięćdziesiąt (50).
+@note Nazwisko panieńskie matki odczytano jako „Osękiewiczow”; trzecia litera może być „ę” albo „z”, więc odczyt jest niepewny.
+@note „o godzinie”, „po uczynieniu”, „po przeczytaniu” i „w przytomności” pisarz pisze łącznie („ogodzinie”, „wprzytomności”…). W transkrypcji pokazano je jako jedno słowo.
+@note Liczba „16” na lewym marginesie to numer strony księgi. Po prawej stronie skanu widać koniec aktu nr 40 i akt nr 41, a u dołu początek aktu nr 39. Nie są transkrybowane.
+
+@region margin | Numer aktu | x=225-640
+@line y=30
+№~38my{b=235,8,385,48}
+
+@region body | Treść aktu | x=180-1345
+@line y=56
+Roku Tysiącznego ośmset ośmnastego dnia czternastego Miesiąca Lipca
+@line y=95
+o~godzinie dziewiątey wieczur. Przed Nami Plebanem Puchaczowskim Sprawu-
+@line y=144
+iącym obowiązki Urzędnika stanu Cywilnego Gminy Puchaczowskiey Powia-
+@line y=188
+tu Chełmskiego w Woiewodztwie Lubelskim.— Stawił się Jan Tuszewski.
+@line y=231
+mieszczan i rolnik, liczący lat trzydzieści ośm, w miasteczku Puchaczowie
+@line y=270
+zamieszkały, i okazał nam Dziecie płci Męzkiey, ktore się urodziło w domu
+@line y=311
+iego pod Numerem ośmdziesiątym pierwszym, na dniu czternastym Miesiąca
+@line y=353
+Lipca roku bieżącego, o~godzinie dziewiątey wieczur, oświaczaiąc iż iest
+@line y=397
+spłodzone z niego i Franciszki z Osękiewiczow{?Odczyt niepewny: trzecia litera ę albo z} trzydzieści lat maiącey iego
+@line y=437
+małzonki, i że zyczeniem iego iest nadać mu Imie Jozef. Po~uczynieniu
+@line y=479
+powyzszego oświaczenia i okazania Dziecięcia wprzytomności Jedrzeia
+@line y=514
+Wroblowskiego Włościanina liczącego lat trzydzieści pięć w Wsi Starey za-
+@line y=553
+mieszkałego, tudzież Marcina Rucinskiego rolnika i Mieszczanina liczącego
+@line y=591
+lat pędziesiąt{?Tak w rękopisie; = pięćdziesiąt (50)} rolnika w Miasteczku Puchaczowie zamieszkałego—
+@line y=635
+Poczem Akt niniejszy urodzenia, po~przeczytaniu onego stawaiącym podpisa-
+@line y=677
+nym został przez nas, ile ze w Akcie wyrazone Osoby pisać nieumieią—
+@line y=729
+Xiądz Tomasz Urbankiewicz{?Podpis; nazwisko odczytane niepewnie} Pleban Puchaczowski
+@line y=777
+Urzędnik Stanu Cywilnego.
