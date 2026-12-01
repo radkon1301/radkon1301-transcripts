@@ -224,6 +224,12 @@ find to its table.
   `ſ` followed by a letter with a loop on top looks like `ſk`; in `Tuszeskich` it is
   `sz`. The godparents are `Grot` and `Brzoskoska` (first misread as "Grut", "Broszewska"). `C` of `Chrzcie`/`Chrzestnymi` looks like a long `ſ`.
   The scribe draws an arch over a final `o` that looks like a `d` (`ziego`).
+- **Polish cursive (Antonina 1822):** a small scan (974 px wide) of a page whose top is torn off:
+  the act number, the date of the act and the father's surname are missing; torn text is `[…]`.
+  Same priest as 1818 (Tomasz Urbankiewicz); his signature here is clear.
+  `rz` after `T` looks like an `n` (`Trzydzieści`). The scribe writes `Puhaczowie`. The dark
+  background of the tear counts as ink for `tools/rebox.py`, so its tiles are useless near the
+  tear; boxes were set by hand from narrow crops (about 300 px of the scan at 3×) with a 10 px grid.
 - **Puchaczów / Puhaczów:** the town was also spelled "Puhaczów" (the 1829
   record writes "Puhaczowie", "z Puhaczowa"). This is a period variant, not a
   scribal error: transcribe whichever form is written.
@@ -247,3 +253,4 @@ find to its table.
 | Jan_Tuszewski_1866 | pl | checked word by word; boxes checked; record spells "Tuszeski"; mother's maiden name "z Krzychowców" (= née Krzychowiec); priest's signature unread |
 | Marianna_Zakaszewska_1852 | pl | checked word by word; boxes set along each sloping line with tools/rebox.py and checked in the word gallery; father spelled "Zakaszeski"; mother "z Tuszeskich"; witness "Dworak"; godparents "Grot" and "Brzoskoska" (first misread "Grut", "Broszewska"); witness "Mieśtal" uncertain; priest Piotr (not Jakub) Dutkowski |
 | Franciszka_Krzychowiec_1844 | pl | checked word by word; boxes set along each sloping line and checked in the word gallery; same hand and priest as 1842; witness/godfather "Grzesiuk" (first misread "Gnewiek"); mother's maiden name "Niewęgło-skich"; witness "Cyranczyk" and godmother "Jędrzyczka" uncertain |
+| Antonina_Tuszewska_1822 | pl | read word by word, not yet reviewed by the user; boxes set by hand and checked in the word gallery; top of the page torn (act number, act date, father's surname "Tu[…]" missing); father Maciej, mother Jadwiga "z Skorniowskich"; witnesses "Jasczuka" and "Traszkowskiego" uncertain |

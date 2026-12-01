@@ -1,0 +1,62 @@
+# Source transcription file (see CLAUDE.md, "Source format").
+# Used ONCE to create documents/data/<id>.js with tools/build_document.py.
+# After that, the .js data file is the source of truth (the website edits it).
+
+@id Antonina_Tuszewska_1822
+@title Antonina Tuszewska — akt urodzenia (1822)
+@image documents/images/Antonina_Tuszewska_1822.jpeg
+@original antonina tuszewska 1822.png
+@language pl
+@script Polish cursive (Latin script), early 19th-century orthography (long s, i for j, -ey); top of the page torn off
+@script_pl polskie pismo odręczne (alfabet łaciński), pisownia z początku XIX w. (długie s, „i” zamiast „j”, „-ey”); górna część karty oddarta
+
+@fact Typ aktu = Akt urodzenia (numer oddarty; zapewne nr 64, bo następny akt na karcie ma nr 65), akta stanu cywilnego gminy Puchaczów
+@fact Data spisania aktu = oddarta; między 14 a 18 października 1822 (akt nr 65 spisano 18 października 1822)
+@fact Urzędnik = ks. Tomasz Urbankiewicz, pleban puchaczowski, urzędnik stanu cywilnego
+@fact Dziecko = Antonina Tuszewska (nazwisko w akcie oddarte, widać tylko „Tu…”), płeć żeńska
+@fact Data urodzenia = 14 października 1822, godz. 15:00 („trzeciey popołudniu”), w domu ojca nr 65 (?) w Puchaczowie
+@fact Ojciec = Maciej Tu[szewski], 28 lat, zam. w Puchaczowie (zawód oddarty)
+@fact Matka = Jadwiga z Skorniowskich (Skorniewskich), 20 lat
+@fact Świadkowie = Łukasz Jasczuk (odczyt niepewny, może Jaszczuk), rolnik, 40 lat, zam. w Puchaczowie; Maciej Traszkowski (odczyt niepewny, może Trzaszkowski), majster tkacki („Maystra Kunsztu Tkackiego”), 30 lat, zam. w Puchaczowie
+@fact Podpisał = ks. Tomasz Urbankiewicz, pleban puchaczowski; ojciec i świadkowie pisać nie umieli
+
+@note Górny brzeg karty jest oddarty: brakuje numeru aktu, daty i godziny spisania aktu, początku formuły, nazwiska i zawodu ojca oraz początków wierszy 1–6. Oddarte miejsca oznaczono „[…]”. Uzupełnienia w przypisach są tylko domysłami z formuły aktu.
+@note Rok 1822 wynika z nazwy pliku i z początku następnego aktu (nr 65) u dołu skanu: „Roku Tysiącznego Osmsetnego, Dwudziestego Drugiego, Dnia Osiemnastego, miesiąca Pazdziernika, o godzinie drugiey popołudniu”. Ten akt nie jest transkrybowany.
+@note Skan ma małą rozdzielczość, więc kropki i kreski (ż, ś, ń, ł, ę) są słabo widoczne. Gdzie ich nie widać wyraźnie, transkrypcja podaje je tak jak w formule; „osm”, „ktore”, „Swiadkowie” i „Pazdziernika” zapisano bez znaków, bo tak wyglądają w rękopisie.
+@note Pisarz pisze „Puhaczowie”, „Puhaczowski” (dawny wariant nazwy Puchaczów), „Ociec” (ojciec), „Maystra”, „niniey-szy”, „trzeciey”, „maiącey”, „iest”.
+@note Formuła mówi „nadać mu Imię Antonina” (rodzaj męski „mu” mimo dziewczynki) — tak w rękopisie.
+@note Matka, Jadwiga z Skorniowskich, nosi to samo nazwisko co Franciszek Skorniewski z aktu z 1829 r. (tam też zapisane „Skorniowski”).
+@note Numer domu: z liczebnika widać tylko „…esdziesiątym piątym”, więc najpewniej 65 („Szesdziesiątym piątym”), ale początek słowa jest oddarty.
+@note Nazwiska świadków są niepewne: „Jasczuka” (może „Jaszczuka”) i „Traszkowskiego” (może „Trzaszkowskiego”). Podpis księdza „Urbankiewicz” jest tu wyraźny; ten sam pleban podpisał akt z 1818 r.
+
+@region body | Treść aktu | x=40-945
+@line y=48
+[…]{?Początek wiersza oddarty} Gminy Puh[…]{?Dalsza część oddarta; zapewne „Puhaczowskiey”}
+@line y=82
+[…]twie{?Początek słowa oddarty; zapewne „Woiewodztwie”} Lubelskiem, Stawił się, Maciey Tu[…]{?Nazwisko oddarte; widać tylko początek, zapewne „Tuszewski”}
+@line y=112
+[…]t{?Początek wiersza oddarty; zapewne „lat”} Dwadzieścia osm, w Puhaczowie Zamieszkały, y
+@line y=140
+[…]ecie{?Początek słowa oddarty; zapewne „Dziecie” (dziecię)} płci Żeńskiey, ktore się Urodziło w~Domu Jego pod Num[…]{?Koniec słowa oddarty; „Numerem”}
+@line y=172
+[…]esdziesiątym{?Początek słowa oddarty; prawdopodobnie „Szesdziesiątym” (60)} piątym, na~dniu Czternastym miesiąca Pazdziernika, roku
+@line y=205
+[…]żącego,{?Początek słowa oddarty; „bieżącego”} o~godzinie trzeciey popołudniu, Oświadczaiąc, iż iest Spłodzone
+@line y=238
+z~niego, y Jadwigi z~Skorniowskich, Dwadzieścia lat maiącey Jego Małżo-
+@line y=270
+nki,{?Początek wiersza słabo widoczny} y że życzeniem Jego iest nadać mu Imię Antonina Po~uczynieniu po-
+@line y=303
+wyższego Oświadczenia, y Okazania, Dziecięcia, w~przytomności Łukasza
+@line y=340
+Jasczuka,{?Odczyt niepewny: J-a-ſ-c-z-u-k-a; może „Jaszczuka” (nazwisko Jaszczuk)} Rolnika, liczącego lat Czterdzieści, w~Puhaczowie Zamieszkałego
+@line y=378
+tudzież Macieja Traszkowskiego,{?Odczyt niepewny: druga litera „r” (jak w „Trzydzieści”), może też „Trzaszkowskiego”} Maystra Kunsztu Tkackiego, liczącego lat
+@line y=413
+Trzydzieści, także w~Puhaczowie Zamieszkałego, Poczem Akt niniey-
+@line y=448
+szy Urodzenia, po~przeczytaniu Onego, stawaiącym, podpisany został przez
+@line y=480
+Nas, ile że Ociec, y Swiadkowie pisać nieumieią.—
+@line y=518
+X.~Tomasz Urbankiewicz Pleban Puhaczowski Urzędnik{?Podpis; ostatnie słowo zapisane ukośnie przy prawym brzegu}

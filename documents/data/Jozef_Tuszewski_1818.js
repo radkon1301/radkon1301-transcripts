@@ -48,7 +48,8 @@ window.TRANSCRIPTS["Jozef_Tuszewski_1818"] = {
   "Słowo „oświaczaiąc” (wiersz 8) i „oświaczenia” (wiersz 11) zapisano bez „d”, tak jak w rękopisie. „piędziesiąt” (wiersz 14) to zapis liczebnika pięćdziesiąt (50).",
   "Nazwisko panieńskie matki zapisano „Osękiewiczow” (z Osękiewiczów).",
   "„o godzinie”, „po uczynieniu”, „po przeczytaniu” i „w przytomności” pisarz pisze łącznie („ogodzinie”, „wprzytomności”…). W transkrypcji pokazano je jako jedno słowo.",
-  "Liczba „16” na lewym marginesie to numer strony księgi. Po prawej stronie skanu widać koniec aktu nr 40 i akt nr 41, a u dołu początek aktu nr 39. Nie są transkrybowane."
+  "Liczba „16” na lewym marginesie to numer strony księgi. Po prawej stronie skanu widać koniec aktu nr 40 i akt nr 41, a u dołu początek aktu nr 39. Nie są transkrybowane.",
+  "Nazwisko księdza „Urbankiewicz” potwierdza jego wyraźny podpis w akcie urodzenia Antoniny Tuszewskiej z 1822 r. (ten sam pleban puchaczowski)."
  ],
  "regions": [
   {

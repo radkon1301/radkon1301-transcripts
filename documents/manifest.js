@@ -16,6 +16,13 @@ window.MANIFEST = [
   "data": "documents/data/Antoni_Giej_1913.js"
  },
  {
+  "id": "Antonina_Tuszewska_1822",
+  "title": "Antonina Tuszewska — akt urodzenia (1822)",
+  "language": "pl",
+  "image": "documents/images/Antonina_Tuszewska_1822.jpeg",
+  "data": "documents/data/Antonina_Tuszewska_1822.js"
+ },
+ {
   "id": "Franciszek_Skorniewski_1829",
   "title": "Franciszek Skorniewski — akt urodzenia nr 62 (1829)",
   "language": "pl",

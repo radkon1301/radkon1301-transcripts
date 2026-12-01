@@ -97,7 +97,8 @@ Giej, Abramowicz, Cichocki, Kozłowski, Bartnicki, Kwaśniowski, Brzozowski,
 Ukalski, Madecki, Mazurkiewicz(owa), Kowalczyk, Dutkowski (priest, 1842 and 1844),
 Krzychowiec, Niewęgłowski, Grzesiuk, Cyranczyk (uncertain),
 Zakaszewski ("Zakaszeski", 1852), Dworak, Mieśtal/Mistal (uncertain), Grot,
-Brzoskoska. Priests: Jakub Dutkowski (1842, 1844), Piotr Dutkowski (1852).
+Brzoskoska, Jasczuk/Jaszczuk and Traszkowski/Trzaszkowski (both uncertain, 1822).
+Priests: Tomasz Urbankiewicz (1818, 1822), Jakub Dutkowski (1842, 1844), Piotr Dutkowski (1852).
 
 ## Older records (1700s and earlier): Latin parish books
 
