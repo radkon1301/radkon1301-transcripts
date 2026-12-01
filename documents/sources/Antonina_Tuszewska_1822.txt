@@ -17,7 +17,7 @@
 @fact Data urodzenia = 14 października 1822, godz. 15:00 („trzeciey popołudniu”), w domu ojca nr 65 (?) w Puchaczowie
 @fact Ojciec = Maciej Tu[szewski], 28 lat, zam. w Puchaczowie (zawód oddarty)
 @fact Matka = Jadwiga z Skorniowskich (Skorniewskich), 20 lat
-@fact Świadkowie = Łukasz Jasczuk (odczyt niepewny, może Jaszczuk), rolnik, 40 lat, zam. w Puchaczowie; Maciej Traszkowski (odczyt niepewny, może Trzaszkowski), majster tkacki („Maystra Kunsztu Tkackiego”), 30 lat, zam. w Puchaczowie
+@fact Świadkowie = Łukasz Jasczuk, rolnik, 40 lat, zam. w Puchaczowie; Maciej Trzaskowski, majster tkacki („Maystra Kunsztu Tkackiego”), 30 lat, zam. w Puchaczowie
 @fact Podpisał = ks. Tomasz Urbankiewicz, pleban puchaczowski; ojciec i świadkowie pisać nie umieli
 
 @note Górny brzeg karty jest oddarty: brakuje numeru aktu, daty i godziny spisania aktu, początku formuły, nazwiska i zawodu ojca oraz początków wierszy 1–6. Oddarte miejsca oznaczono „[…]”. Uzupełnienia w przypisach są tylko domysłami z formuły aktu.
@@ -27,7 +27,7 @@
 @note Formuła mówi „nadać mu Imię Antonina” (rodzaj męski „mu” mimo dziewczynki) — tak w rękopisie.
 @note Matka, Jadwiga z Skorniowskich, nosi to samo nazwisko co Franciszek Skorniewski z aktu z 1829 r. (tam też zapisane „Skorniowski”).
 @note Numer domu: z liczebnika widać tylko „…esdziesiątym piątym”, więc najpewniej 65 („Szesdziesiątym piątym”), ale początek słowa jest oddarty.
-@note Nazwiska świadków są niepewne: „Jasczuka” (może „Jaszczuka”) i „Traszkowskiego” (może „Trzaszkowskiego”). Podpis księdza „Urbankiewicz” jest tu wyraźny; ten sam pleban podpisał akt z 1818 r.
+@note Podpis księdza „Urbankiewicz” jest tu wyraźny; ten sam pleban podpisał akt z 1818 r.
 
 @region body | Treść aktu | x=40-945
 @line y=48
@@ -49,9 +49,9 @@ nki,{?Początek wiersza słabo widoczny} y że życzeniem Jego iest nadać mu Im
 @line y=303
 wyższego Oświadczenia, y Okazania, Dziecięcia, w~przytomności Łukasza
 @line y=340
-Jasczuka,{?Odczyt niepewny: J-a-ſ-c-z-u-k-a; może „Jaszczuka” (nazwisko Jaszczuk)} Rolnika, liczącego lat Czterdzieści, w~Puhaczowie Zamieszkałego
+Jasczuka, Rolnika, liczącego lat Czterdzieści, w~Puhaczowie Zamieszkałego
 @line y=378
-tudzież Macieja Traszkowskiego,{?Odczyt niepewny: druga litera „r” (jak w „Trzydzieści”), może też „Trzaszkowskiego”} Maystra Kunsztu Tkackiego, liczącego lat
+tudzież Macieja Trzaskowskiego, Maystra Kunsztu Tkackiego, liczącego lat
 @line y=413
 Trzydzieści, także w~Puhaczowie Zamieszkałego, Poczem Akt niniey-
 @line y=448

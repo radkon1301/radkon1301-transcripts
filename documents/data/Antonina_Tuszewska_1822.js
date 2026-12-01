@@ -34,7 +34,7 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
   },
   {
    "k": "Świadkowie",
-   "v": "Łukasz Jasczuk (odczyt niepewny, może Jaszczuk), rolnik, 40 lat, zam. w Puchaczowie; Maciej Traszkowski (odczyt niepewny, może Trzaszkowski), majster tkacki („Maystra Kunsztu Tkackiego”), 30 lat, zam. w Puchaczowie"
+   "v": "Łukasz Jasczuk, rolnik, 40 lat, zam. w Puchaczowie; Maciej Trzaskowski, majster tkacki („Maystra Kunsztu Tkackiego”), 30 lat, zam. w Puchaczowie"
   },
   {
    "k": "Podpisał",
@@ -49,7 +49,7 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
   "Formuła mówi „nadać mu Imię Antonina” (rodzaj męski „mu” mimo dziewczynki) — tak w rękopisie.",
   "Matka, Jadwiga z Skorniowskich, nosi to samo nazwisko co Franciszek Skorniewski z aktu z 1829 r. (tam też zapisane „Skorniowski”).",
   "Numer domu: z liczebnika widać tylko „…esdziesiątym piątym”, więc najpewniej 65 („Szesdziesiątym piątym”), ale początek słowa jest oddarty.",
-  "Nazwiska świadków są niepewne: „Jasczuka” (może „Jaszczuka”) i „Traszkowskiego” (może „Trzaszkowskiego”). Podpis księdza „Urbankiewicz” jest tu wyraźny; ten sam pleban podpisał akt z 1818 r."
+  "Podpis księdza „Urbankiewicz” jest tu wyraźny; ten sam pleban podpisał akt z 1818 r."
  ],
  "regions": [
   {
@@ -78,9 +78,9 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "Gminy",
        "b": [
-        345,
-        35,
-        53,
+        347,
+        30,
+        91,
         40
        ],
        "u": false,
@@ -90,9 +90,9 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "Puh[…]",
        "b": [
-        405,
-        35,
-        155,
+        445,
+        30,
+        115,
         35
        ],
        "u": true,
@@ -121,7 +121,7 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
        "b": [
         260,
         62,
-        112,
+        144,
         46
        ],
        "u": false,
@@ -131,9 +131,9 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "Stawił",
        "b": [
-        428,
-        60,
-        74,
+        430,
+        63,
+        94,
         38
        ],
        "u": false,
@@ -143,8 +143,8 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "się,",
        "b": [
-        503,
-        72,
+        520,
+        66,
         45,
         38
        ],
@@ -196,10 +196,10 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "Dwadzieścia",
        "b": [
-        220,
-        104,
-        142,
-        30
+        207,
+        99,
+        146,
+        32
        ],
        "u": false,
        "n": "",
@@ -208,8 +208,8 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "osm,",
        "b": [
-        382,
-        104,
+        376,
+        103,
         46,
         30
        ],
@@ -232,10 +232,10 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "Puhaczowie",
        "b": [
-        476,
-        104,
-        116,
-        30
+        472,
+        100,
+        127,
+        32
        ],
        "u": false,
        "n": "",
@@ -256,8 +256,8 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "y",
        "b": [
-        752,
-        108,
+        768,
+        100,
         24,
         32
        ],
@@ -273,10 +273,10 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "[…]ecie",
        "b": [
-        95,
-        142,
-        51,
-        23
+        102,
+        138,
+        64,
+        27
        ],
        "u": true,
        "n": "Początek słowa oddarty; zapewne „Dziecie” (dziecię)",
@@ -285,8 +285,8 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "płci",
        "b": [
-        156,
-        138,
+        170,
+        130,
         56,
         37
        ],
@@ -297,8 +297,8 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "Żeńskiey,",
        "b": [
-        215,
-        138,
+        232,
+        127,
         113,
         42
        ],
@@ -309,10 +309,10 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "ktore",
        "b": [
-        350,
-        138,
-        48,
-        32
+        367,
+        135,
+        60,
+        33
        ],
        "u": false,
        "n": "",
@@ -321,8 +321,8 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "się",
        "b": [
-        398,
-        138,
+        431,
+        136,
         34,
         32
        ],
@@ -333,8 +333,8 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "Urodziło",
        "b": [
-        450,
-        138,
+        479,
+        128,
         98,
         32
        ],
@@ -345,8 +345,8 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "w Domu",
        "b": [
-        552,
-        138,
+        581,
+        129,
         110,
         32
        ],
@@ -357,8 +357,8 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "Jego",
        "b": [
-        668,
-        132,
+        688,
+        124,
         60,
         46
        ],
@@ -369,8 +369,8 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "pod",
        "b": [
-        733,
-        138,
+        753,
+        126,
         55,
         32
        ],
@@ -381,8 +381,8 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "Num[…]",
        "b": [
-        798,
-        140,
+        814,
+        129,
         54,
         25
        ],
@@ -422,10 +422,10 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "na dniu",
        "b": [
-        352,
-        168,
-        70,
-        32
+        350,
+        165,
+        79,
+        33
        ],
        "u": false,
        "n": "",
@@ -436,8 +436,8 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
        "b": [
         440,
         160,
-        118,
-        55
+        139,
+        44
        ],
        "u": false,
        "n": "",
@@ -446,8 +446,8 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "miesiąca",
        "b": [
-        565,
-        165,
+        577,
+        159,
         111,
         40
        ],
@@ -458,10 +458,10 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "Pazdziernika,",
        "b": [
-        686,
-        160,
-        119,
-        50
+        690,
+        155,
+        142,
+        40
        ],
        "u": false,
        "n": "",
@@ -470,8 +470,8 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "roku",
        "b": [
-        812,
-        168,
+        833,
+        160,
         72,
         32
        ],
@@ -487,10 +487,10 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "[…]żącego,",
        "b": [
-        55,
+        74,
         200,
-        87,
-        30
+        97,
+        34
        ],
        "u": true,
        "n": "Początek słowa oddarty; „bieżącego”",
@@ -501,7 +501,7 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
        "b": [
         192,
         200,
-        92,
+        108,
         30
        ],
        "u": false,
@@ -535,9 +535,9 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "Oświadczaiąc,",
        "b": [
-        548,
+        539,
         195,
-        140,
+        149,
         37
        ],
        "u": false,
@@ -547,10 +547,10 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "iż",
        "b": [
-        690,
-        200,
-        26,
-        30
+        681,
+        194,
+        30,
+        33
        ],
        "u": false,
        "n": "",
@@ -559,10 +559,10 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "iest",
        "b": [
-        716,
-        200,
-        40,
-        30
+        712,
+        188,
+        45,
+        37
        ],
        "u": false,
        "n": "",
@@ -572,7 +572,7 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
        "t": "Spłodzone",
        "b": [
         758,
-        195,
+        188,
         104,
         37
        ],
@@ -589,9 +589,9 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
        "t": "z niego,",
        "b": [
         68,
-        238,
-        78,
-        28
+        237,
+        86,
+        32
        ],
        "u": false,
        "n": "",
@@ -600,8 +600,8 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "y",
        "b": [
-        148,
-        240,
+        159,
+        233,
         29,
         42
        ],
@@ -612,9 +612,9 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "Jadwigi",
        "b": [
-        190,
-        232,
-        93,
+        193,
+        228,
+        98,
         50
        ],
        "u": false,
@@ -624,10 +624,10 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "z Skorniowskich,",
        "b": [
-        283,
-        238,
-        173,
-        28
+        299,
+        227,
+        184,
+        37
        ],
        "u": false,
        "n": "",
@@ -636,10 +636,10 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "Dwadzieścia",
        "b": [
-        460,
-        232,
-        172,
-        30
+        481,
+        226,
+        152,
+        38
        ],
        "u": false,
        "n": "",
@@ -648,10 +648,10 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "lat",
        "b": [
-        636,
-        234,
-        36,
-        28
+        643,
+        222,
+        45,
+        34
        ],
        "u": false,
        "n": "",
@@ -660,8 +660,8 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "maiącey",
        "b": [
-        676,
-        234,
+        683,
+        224,
         96,
         38
        ],
@@ -672,8 +672,8 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "Jego",
        "b": [
-        775,
-        232,
+        783,
+        220,
         58,
         43
        ],
@@ -684,10 +684,10 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "Małżo-",
        "b": [
-        848,
-        232,
-        70,
-        30
+        849,
+        221,
+        75,
+        35
        ],
        "u": false,
        "n": "",
@@ -702,10 +702,10 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "nki,",
        "b": [
-        66,
-        276,
-        29,
-        26
+        69,
+        274,
+        31,
+        31
        ],
        "u": true,
        "n": "Początek wiersza słabo widoczny",
@@ -715,10 +715,10 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "y",
        "b": [
-        97,
-        280,
-        23,
-        30
+        104,
+        276,
+        28,
+        36
        ],
        "u": false,
        "n": "",
@@ -751,9 +751,9 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "Jego",
        "b": [
-        268,
-        262,
-        70,
+        271,
+        261,
+        81,
         48
        ],
        "u": false,
@@ -763,10 +763,10 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "iest",
        "b": [
-        354,
-        276,
-        34,
-        26
+        356,
+        262,
+        46,
+        35
        ],
        "u": false,
        "n": "",
@@ -775,10 +775,10 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "nadać",
        "b": [
-        398,
-        276,
-        70,
-        26
+        408,
+        263,
+        75,
+        30
        ],
        "u": false,
        "n": "",
@@ -787,10 +787,10 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "mu",
        "b": [
-        468,
-        276,
-        29,
-        26
+        497,
+        261,
+        36,
+        31
        ],
        "u": false,
        "n": "",
@@ -799,10 +799,10 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "Imię",
        "b": [
-        497,
-        262,
-        90,
-        40
+        530,
+        258,
+        68,
+        36
        ],
        "u": false,
        "n": "",
@@ -811,8 +811,8 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "Antonina",
        "b": [
-        588,
-        262,
+        603,
+        255,
         120,
         38
        ],
@@ -825,7 +825,7 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
        "b": [
         730,
         256,
-        157,
+        164,
         36
        ],
        "u": false,
@@ -835,10 +835,10 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "po-",
        "b": [
-        887,
-        256,
-        33,
-        36
+        893,
+        254,
+        36,
+        37
        ],
        "u": false,
        "n": "",
@@ -855,7 +855,7 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
        "b": [
         72,
         304,
-        80,
+        91,
         34
        ],
        "u": false,
@@ -890,8 +890,8 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "Okazania,",
        "b": [
-        392,
-        304,
+        393,
+        296,
         100,
         34
        ],
@@ -903,7 +903,7 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
        "t": "Dziecięcia,",
        "b": [
         500,
-        304,
+        292,
         110,
         34
        ],
@@ -914,8 +914,8 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "w przytomności",
        "b": [
-        613,
-        304,
+        617,
+        291,
         185,
         34
        ],
@@ -926,10 +926,10 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "Łukasza",
        "b": [
-        812,
-        290,
-        81,
-        48
+        817,
+        283,
+        103,
+        43
        ],
        "u": false,
        "n": "",
@@ -943,13 +943,13 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "Jasczuka,",
        "b": [
-        52,
-        333,
-        106,
-        62
+        66,
+        334,
+        107,
+        52
        ],
-       "u": true,
-       "n": "Odczyt niepewny: J-a-ſ-c-z-u-k-a; może „Jaszczuka” (nazwisko Jaszczuk)",
+       "u": false,
+       "n": "",
        "s": null
       },
       {
@@ -967,9 +967,9 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "liczącego",
        "b": [
-        302,
-        340,
-        90,
+        312,
+        337,
+        93,
         32
        ],
        "u": false,
@@ -979,10 +979,10 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "lat",
        "b": [
-        402,
-        340,
-        38,
-        32
+        420,
+        325,
+        52,
+        38
        ],
        "u": false,
        "n": "",
@@ -991,10 +991,10 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "Czterdzieści,",
        "b": [
-        445,
-        335,
-        163,
-        37
+        472,
+        324,
+        141,
+        39
        ],
        "u": false,
        "n": "",
@@ -1003,8 +1003,8 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "w Puhaczowie",
        "b": [
-        612,
-        340,
+        613,
+        325,
         170,
         32
        ],
@@ -1032,10 +1032,10 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "tudzież",
        "b": [
-        80,
+        68,
         378,
-        53,
-        26
+        65,
+        33
        ],
        "u": false,
        "n": "",
@@ -1044,34 +1044,34 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "Macieja",
        "b": [
-        155,
+        148,
         376,
-        63,
-        30
+        88,
+        33
        ],
        "u": false,
        "n": "",
        "s": null
       },
       {
-       "t": "Traszkowskiego,",
+       "t": "Trzaskowskiego,",
        "b": [
-        255,
-        372,
-        142,
+        251,
+        367,
+        183,
         40
        ],
-       "u": true,
-       "n": "Odczyt niepewny: druga litera „r” (jak w „Trzydzieści”), może też „Trzaszkowskiego”",
+       "u": false,
+       "n": "",
        "s": null
       },
       {
        "t": "Maystra",
        "b": [
-        438,
-        372,
-        94,
-        36
+        449,
+        361,
+        98,
+        42
        ],
        "u": false,
        "n": "",
@@ -1080,10 +1080,10 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "Kunsztu",
        "b": [
-        558,
-        372,
-        79,
-        36
+        555,
+        362,
+        81,
+        39
        ],
        "u": false,
        "n": "",
@@ -1092,10 +1092,10 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "Tkackiego,",
        "b": [
-        648,
-        370,
-        114,
-        38
+        646,
+        358,
+        122,
+        39
        ],
        "u": false,
        "n": "",
@@ -1104,9 +1104,9 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "liczącego",
        "b": [
-        785,
-        372,
-        87,
+        784,
+        361,
+        93,
         36
        ],
        "u": false,
@@ -1116,8 +1116,8 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "lat",
        "b": [
-        875,
-        368,
+        885,
+        367,
         43,
         32
        ],
@@ -1135,7 +1135,7 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
        "b": [
         58,
         405,
-        145,
+        161,
         37
        ],
        "u": false,
@@ -1145,9 +1145,9 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "także",
        "b": [
-        205,
-        410,
-        63,
+        236,
+        407,
+        66,
         30
        ],
        "u": false,
@@ -1157,8 +1157,8 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "w Puhaczowie",
        "b": [
-        282,
-        410,
+        307,
+        405,
         170,
         30
        ],
@@ -1169,9 +1169,9 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "Zamieszkałego,",
        "b": [
-        498,
-        410,
-        120,
+        491,
+        403,
+        147,
         30
        ],
        "u": false,
@@ -1181,9 +1181,9 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "Poczem",
        "b": [
-        675,
+        658,
         398,
-        73,
+        95,
         42
        ],
        "u": false,
@@ -1193,8 +1193,8 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "Akt",
        "b": [
-        770,
-        400,
+        773,
+        393,
         55,
         40
        ],
@@ -1205,10 +1205,10 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "niniey-",
        "b": [
-        828,
-        400,
-        94,
-        40
+        836,
+        399,
+        91,
+        36
        ],
        "u": false,
        "n": "",
@@ -1224,9 +1224,9 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
        "t": "szy",
        "b": [
         70,
-        445,
-        33,
-        27
+        442,
+        40,
+        30
        ],
        "u": false,
        "n": "",
@@ -1236,8 +1236,8 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "Urodzenia,",
        "b": [
-        120,
-        445,
+        119,
+        443,
         118,
         27
        ],
@@ -1248,10 +1248,10 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "po przeczytaniu",
        "b": [
-        242,
-        445,
-        163,
-        27
+        246,
+        438,
+        176,
+        31
        ],
        "u": false,
        "n": "",
@@ -1260,8 +1260,8 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "Onego,",
        "b": [
-        408,
-        440,
+        434,
+        433,
         76,
         35
        ],
@@ -1272,10 +1272,10 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "stawaiącym,",
        "b": [
-        488,
-        445,
-        194,
-        27
+        515,
+        438,
+        169,
+        35
        ],
        "u": false,
        "n": "",
@@ -1284,8 +1284,8 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "podpisany",
        "b": [
-        692,
-        440,
+        687,
+        438,
         115,
         38
        ],
@@ -1325,10 +1325,10 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "Nas,",
        "b": [
-        68,
-        476,
-        50,
-        26
+        74,
+        471,
+        57,
+        31
        ],
        "u": false,
        "n": "",
@@ -1349,10 +1349,10 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "że",
        "b": [
-        195,
-        476,
-        33,
-        26
+        183,
+        470,
+        36,
+        30
        ],
        "u": false,
        "n": "",
@@ -1362,9 +1362,9 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
        "t": "Ociec,",
        "b": [
         240,
-        476,
+        466,
         72,
-        26
+        36
        ],
        "u": false,
        "n": "",
@@ -1373,8 +1373,8 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "y",
        "b": [
-        312,
-        472,
+        318,
+        468,
         30,
         36
        ],
@@ -1385,10 +1385,10 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "Swiadkowie",
        "b": [
-        355,
-        476,
-        118,
-        26
+        357,
+        465,
+        130,
+        35
        ],
        "u": false,
        "n": "",
@@ -1397,9 +1397,9 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "pisać",
        "b": [
-        486,
-        476,
-        62,
+        504,
+        471,
+        69,
         32
        ],
        "u": false,
@@ -1409,9 +1409,9 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "nieumieią.—",
        "b": [
-        552,
-        476,
-        240,
+        585,
+        473,
+        204,
         26
        ],
        "u": false,
@@ -1427,9 +1427,9 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
        "t": "X. Tomasz",
        "b": [
         370,
-        502,
-        108,
-        33
+        497,
+        121,
+        38
        ],
        "u": false,
        "n": "",
@@ -1440,7 +1440,7 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
        "b": [
         500,
         502,
-        142,
+        153,
         33
        ],
        "u": false,
@@ -1450,8 +1450,8 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "Pleban",
        "b": [
-        675,
-        502,
+        667,
+        499,
         83,
         33
        ],
@@ -1462,9 +1462,9 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
       {
        "t": "Puhaczowski",
        "b": [
-        758,
+        755,
         496,
-        144,
+        147,
         36
        ],
        "u": false,
@@ -1476,7 +1476,7 @@ window.TRANSCRIPTS["Antonina_Tuszewska_1822"] = {
        "b": [
         838,
         522,
-        87,
+        93,
         34
        ],
        "u": true,
