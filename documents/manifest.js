@@ -63,5 +63,12 @@ window.MANIFEST = [
   "language": "pl",
   "image": "documents/images/Marianna_Zakaszewska_1852.jpeg",
   "data": "documents/data/Marianna_Zakaszewska_1852.js"
+ },
+ {
+  "id": "Piotr_Skorniewski_1897",
+  "title": "Piotr Skorniewski i Franciszka Trzaskowska — akt małżeństwa nr 1 (1897)",
+  "language": "ru",
+  "image": "documents/images/Piotr_Skorniewski_1897.jpeg",
+  "data": "documents/data/Piotr_Skorniewski_1897.js"
  }
 ];

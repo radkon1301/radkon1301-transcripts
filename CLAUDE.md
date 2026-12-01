@@ -32,7 +32,7 @@ work/                      scratch output (overlays); safe to delete, may not ex
 .claude/launch.json        static server, only for previewing in the Claude app
 ```
 
-`<id>` is the person born, ASCII only, `Firstname_Surname_YYYY`. Use the
+`<id>` is the person born (for a marriage record, the groom and the year of the wedding), ASCII only, `Firstname_Surname_YYYY`. Use the
 surname spelling from the record's margin or the Latin-script form if one is
 given, e.g. `Antoni_Giej_1913`. If two people have the same id, add `_2`.
 
@@ -120,7 +120,7 @@ Word modifiers (no spaces between the word and the braces):
 A word ending in `-` at the end of a line is linked to the first word of the
 next line (hyphenation). Hovering either one highlights both.
 
-Common region ids: `margin` (number, village, name), `body`, `annotation`
+Common region ids: `header` (page heading, e.g. the year), `margin` (number, village, name), `body`, `annotation`
 (later notes, e.g. blue-ink civil-registry entries), `prev` (fragments of
 the neighbouring record).
 
@@ -233,6 +233,14 @@ find to its table.
   `rz` after `T` looks like an `n` (`Trzydzieści`). The scribe writes `Puhaczowie`. The dark
   background of the tear counts as ink for `tools/rebox.py`, so its tiles are useless near the
   tear; boxes were set by hand from narrow crops (about 300 px of the scan at 3×) with a 10 px grid.
+- **Russian cursive (Piotr 1897, marriage):** a small scan (918 px tall, two pages; only the
+  right page, Akt 1, is transcribed). Lines are ~27 px apart and almost level (+4 px across);
+  the ink is faint, so the automatic boxes and `tools/rebox.py` tiles fail. Boxes were set with
+  `rebox.py --set "x902-x944 …"` (pixel edges read off line crops with a 10 px ruler, `--ends`
+  from the line y, `--up 17 --down 9`) and checked in the gallery. `х` is small and looks like
+  `г` in `Пухачевъ`. Descenders from the line above fall into words below (the `р` of
+  `родителями` sits in `было` and looks like a `д`). Words are often joined (`незаключили`,
+  `было словесно`).
 - **Puchaczów / Puhaczów:** the town was also spelled "Puhaczów" (the 1829
   record writes "Puhaczowie", "z Puhaczowa"). This is a period variant, not a
   scribal error: transcribe whichever form is written.
@@ -257,3 +265,4 @@ find to its table.
 | Marianna_Zakaszewska_1852 | pl | checked word by word; boxes set along each sloping line with tools/rebox.py and checked in the word gallery; father spelled "Zakaszeski"; mother "z Tuszeskich"; witness "Dworak"; godparents "Grot" and "Brzoskoska" (first misread "Grut", "Broszewska"); witness "Mieśtal" uncertain; priest Piotr (not Jakub) Dutkowski |
 | Franciszka_Krzychowiec_1844 | pl | checked word by word; boxes set along each sloping line and checked in the word gallery; same hand and priest as 1842; witness/godfather "Grzesiuk" (first misread "Gnewiek"); mother's maiden name "Niewęgło-skich"; witness "Cyranczyk" and godmother "Jędrzyczka" uncertain |
 | Antonina_Tuszewska_1822 | pl | checked word by word and reviewed by the user; boxes fine-tuned by the user in the viewer; top of the page torn (act number, act date, father's surname "Tu[…]" missing); father Maciej, mother Jadwiga "z Skorniowskich"; witnesses "Jasczuka" and "Trzaskowskiego" (first misread "Traszkowskiego") |
+| Piotr_Skorniewski_1897 | ru | marriage record (Akt 1, Puchaczów), checked word by word; boxes set with tools/rebox.py and checked in the word gallery; Polish translation done; record spells "Скурневскій" / "Skurniowskim" (Latin form uncertain); bride Franciszka Trzaskowska, her mother "z Zakaszewskich"; "заключено" (for заключенъ) uncertain; priest Antoni Ostrowski; not yet reviewed by the user |

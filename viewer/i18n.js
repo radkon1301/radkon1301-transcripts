@@ -60,7 +60,7 @@ window.I18N = {
     help: "Help", helpTitle: "Show how to use this page",
     simple: "Simple mode", simpleTitle: "Hide advanced tools and extra details",
     originalLabel: "Original text · {lang}",
-    regions: { prev: "Signature from the previous record", margin: "Margin", body: "Record text", annotation: "Later annotation (blue ink, in Polish)" },
+    regions: { prev: "Signature from the previous record", header: "Page heading", margin: "Margin", body: "Record text", annotation: "Later annotation (blue ink, in Polish)" },
     tourClose: "Close", tourBack: "Back", tourNext: "Next", tourDone: "Start", tourStepOf: "Step {n} of {total}",
     tour: {
       welcome: ["Welcome!", "This page shows a photo of an old document next to its text, written out in modern letters. A few short steps will show you how to use it. You can open this guide again at any time with the Help button at the top."],

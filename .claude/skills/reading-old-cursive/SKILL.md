@@ -97,8 +97,10 @@ Giej, Abramowicz, Cichocki, Kozłowski, Bartnicki, Kwaśniowski, Brzozowski,
 Ukalski, Madecki, Mazurkiewicz(owa), Kowalczyk, Dutkowski (priest, 1842 and 1844),
 Krzychowiec, Niewęgłowski, Grzesiuk, Cyranczyk (uncertain),
 Zakaszewski ("Zakaszeski", 1852), Dworak, Mieśtal/Mistal (uncertain), Grot,
-Brzoskoska, Jasczuk and Trzaskowski (1822; "Trzaskowskiego" first misread "Traszkowskiego").
-Priests: Tomasz Urbankiewicz (1818, 1822), Jakub Dutkowski (1842, 1844), Piotr Dutkowski (1852).
+Brzoskoska, Jasczuk and Trzaskowski (1822; "Trzaskowskiego" first misread "Traszkowskiego"),
+Skurniewski (1897, Russian "Скурневскій", Latin "Skurniowski"), Trzaskowski (1897, "Тржасковскій"), Grabowska, Zakaszewska (1897, "Закашевская").
+Priests: Tomasz Urbankiewicz (1818, 1822), Jakub Dutkowski (1842, 1844), Piotr Dutkowski (1852),
+Antoni Ostrowski (1897, administrator of Puchaczów parish).
 
 ## Older records (1700s and earlier): Latin parish books
 
