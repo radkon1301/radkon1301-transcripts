@@ -162,6 +162,15 @@ body.show-boxes .box-layer .wbox, body.editing .box-layer .wbox,
 .box-layer .wbox.sentence, .box-layer .wbox.selected { display: block; }
 .box-layer .wbox.uncertain { border-color: rgba(194, 138, 0, .8); border-style: dashed; }
 .box-layer .wbox.selected { border: calc(2.5px * var(--inv, 1)) solid var(--sel); background: rgba(36, 99, 209, .10); }
+.box-layer .wbox .handle {
+  position: absolute; width: calc(9px * var(--inv, 1)); height: calc(9px * var(--inv, 1));
+  background: #fff; border: calc(1.5px * var(--inv, 1)) solid var(--sel); border-radius: calc(2px * var(--inv, 1));
+  box-sizing: border-box; pointer-events: none;
+}
+.box-layer .wbox .handle.nw { left: 0; top: 0; transform: translate(-50%, -50%); }
+.box-layer .wbox .handle.ne { right: 0; top: 0; transform: translate(50%, -50%); }
+.box-layer .wbox .handle.sw { left: 0; bottom: 0; transform: translate(-50%, 50%); }
+.box-layer .wbox .handle.se { right: 0; bottom: 0; transform: translate(50%, 50%); }
 .box-layer .wbox.sentence { background: rgba(255, 213, 107, .16); border-color: rgba(224, 99, 27, .35); }
 .hover-box {
   position: absolute; pointer-events: none;

@@ -173,6 +173,9 @@ Read and write it with `tools/doclib.py` (`load_doc`, `save_doc`), then run
 - "All boxes" shows every box. "Enhance" raises contrast.
 - **Edit mode** (`E`): click a word to change its text, mark it uncertain, add a
   note, redraw its box (`B`), insert a word after it, or delete it. Tab moves to the next word.
+  The selected word's box shows corner handles: drag inside it to move it, drag a
+  corner or edge to resize it (each drag is one undo step). In edit mode, hovering
+  the transcript does not pan the scan; clicking a transcript word centres it.
   Translation sentences, facts and notes become editable in place.
   Edits are kept in the browser's localStorage until **Save file** writes
   `documents/data/<id>.js`. Chrome/Edge show a save dialog: pick that file to

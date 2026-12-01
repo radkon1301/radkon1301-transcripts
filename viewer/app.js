@@ -371,7 +371,9 @@
       const sp = spanFor(r);
       if (sp) scrollIntoViewIfNeeded(sp, $("transcriptWrap"));
     }
-    if (source === "text") ensureBoxVisible(r);
+    // In edit mode hovering the text must not move the scan (it gets in the way
+    // of fixing boxes); a click centres the word instead.
+    if (source === "text" && !state.editing) ensureBoxVisible(r);
     // translation sentence
     if (r.w.s != null) {
       const ts = $("translation").querySelector('.tsent[data-sid="' + cssEsc(r.w.s) + '"]');
@@ -512,6 +514,32 @@
     zoomAt(f, e.clientX - r.left, e.clientY - r.top, false);
   }, { passive: false });
 
+  /* Edit mode: the selected word's box can be moved (drag inside it) or
+     resized (drag a corner or an edge). Returns null, "move", or a string of
+     the edges being dragged ("nw", "e", ...). */
+  const HANDLE_PX = 9; // grab distance in screen pixels
+  function boxHit(clientX, clientY) {
+    if (!state.editing || state.drawing || !state.selected) return null;
+    const r = refByKey(state.selected);
+    if (!r || !r.w.b) return null;
+    const p = toImage(clientX, clientY), b = r.w.b, tol = HANDLE_PX / state.view.s;
+    const x0 = b[0], y0 = b[1], x1 = b[0] + b[2], y1 = b[1] + b[3];
+    if (p.x < x0 - tol || p.x > x1 + tol || p.y < y0 - tol || p.y > y1 + tol) return null;
+    let dir = "";
+    if (Math.abs(p.y - y0) <= tol) dir += "n"; else if (Math.abs(p.y - y1) <= tol) dir += "s";
+    if (Math.abs(p.x - x0) <= tol) dir += "w"; else if (Math.abs(p.x - x1) <= tol) dir += "e";
+    if (dir) return dir;
+    return p.x >= x0 && p.x <= x1 && p.y >= y0 && p.y <= y1 ? "move" : null;
+  }
+  const HIT_CURSOR = { move: "move", n: "ns-resize", s: "ns-resize", e: "ew-resize", w: "ew-resize",
+    nw: "nwse-resize", se: "nwse-resize", ne: "nesw-resize", sw: "nesw-resize" };
+
+  function liveBox(key, b) {
+    const bx = $("boxLayer").querySelector('.wbox[data-key="' + key + '"]');
+    if (bx) setRect(bx, b);
+    if (state.hover && state.hover.key === key && !$("hoverBox").hidden) setRect($("hoverBox"), b);
+  }
+
   let drag = null;
   stage.addEventListener("pointerdown", (e) => {
     if (e.button !== 0) return;
@@ -522,6 +550,12 @@
       const db = $("drawBox");
       setRect(db, [p.x, p.y, 0, 0]);
       db.hidden = false;
+      return;
+    }
+    const hit = boxHit(e.clientX, e.clientY);
+    if (hit) {
+      const r = refByKey(state.selected);
+      drag = { mode: "box", hit, key: r.key, p0: toImage(e.clientX, e.clientY), b0: r.w.b.slice(), b: r.w.b.slice(), moved: false };
       return;
     }
     drag = { mode: "pan", sx: e.clientX, sy: e.clientY, tx: state.view.tx, ty: state.view.ty, moved: false };
@@ -541,13 +575,45 @@
       setRect($("drawBox"), [Math.min(p.x, drag.x0), Math.min(p.y, drag.y0), Math.abs(p.x - drag.x0), Math.abs(p.y - drag.y0)]);
       return;
     }
+    if (drag && drag.mode === "box") {
+      const p = toImage(e.clientX, e.clientY);
+      const dx = p.x - drag.p0.x, dy = p.y - drag.p0.y;
+      if (!drag.moved && Math.hypot(dx, dy) * state.view.s < 3) return;
+      drag.moved = true;
+      const b0 = drag.b0, h = drag.hit, MIN = 4;
+      let x0 = b0[0], y0 = b0[1], x1 = b0[0] + b0[2], y1 = b0[1] + b0[3];
+      if (h === "move") { x0 += dx; x1 += dx; y0 += dy; y1 += dy; }
+      else {
+        if (h.includes("w")) x0 = Math.min(x0 + dx, x1 - MIN);
+        if (h.includes("e")) x1 = Math.max(x1 + dx, x0 + MIN);
+        if (h.includes("n")) y0 = Math.min(y0 + dy, y1 - MIN);
+        if (h.includes("s")) y1 = Math.max(y1 + dy, y0 + MIN);
+      }
+      drag.b = [x0, y0, x1 - x0, y1 - y0].map(Math.round);
+      liveBox(drag.key, drag.b);
+      return;
+    }
     if (state.drawing) return;
+    const hit = boxHit(e.clientX, e.clientY);
+    stage.style.cursor = hit ? HIT_CURSOR[hit] : "";
     setHover(wordAt(toImage(e.clientX, e.clientY)), "image");
   });
   stage.addEventListener("pointerup", (e) => {
     if (!drag) return;
     const d = drag; drag = null;
     stage.classList.remove("panning");
+    if (d.mode === "box") {
+      if (d.moved) {
+        commitOpenEditor();
+        commit(() => { refByKey(d.key).w.b = d.b; }, "box");
+        openEditor(refByKey(d.key));
+      } else {
+        // a plain click inside the selected box: select the (smallest) word under it
+        const r = wordAt(toImage(e.clientX, e.clientY));
+        if (r && r.key !== d.key) openEditor(r);
+      }
+      return;
+    }
     if (d.mode === "draw") {
       $("drawBox").hidden = true;
       const p = toImage(e.clientX, e.clientY);
@@ -567,7 +633,7 @@
       if (r) { state.hover = null; setHover(r, "image"); } else clearHover();
     }
   });
-  stage.addEventListener("pointerleave", () => { if (!drag) unhover(); });
+  stage.addEventListener("pointerleave", () => { if (!drag) { unhover(); stage.style.cursor = ""; } });
 
   $("zoomIn").onclick = () => zoomAt(1.3, stage.clientWidth / 2, stage.clientHeight / 2, true);
   $("zoomOut").onclick = () => zoomAt(1 / 1.3, stage.clientWidth / 2, stage.clientHeight / 2, true);
@@ -584,7 +650,7 @@
     const sp = e.target.closest(".w");
     if (!sp) return;
     const r = refByKey(sp.dataset.key);
-    if (state.editing) { openEditor(r); return; }
+    if (state.editing) { openEditor(r); centerOn(r); return; }
     pin(r);
     centerOn(r, 1.0);
   });
@@ -782,12 +848,17 @@
   }
 
   function applySelection() {
-    document.querySelectorAll(".w.selected, .wbox.selected").forEach((e) => e.classList.remove("selected"));
+    document.querySelectorAll(".w.selected, .wbox.selected").forEach((e) => { e.classList.remove("selected"); e.textContent = ""; });
     if (!state.selected) return;
     const sp = $("transcript").querySelector('.w[data-key="' + state.selected + '"]');
     if (sp) sp.classList.add("selected");
     const bx = $("boxLayer").querySelector('.wbox[data-key="' + state.selected + '"]');
-    if (bx) bx.classList.add("selected");
+    if (bx) {
+      bx.classList.add("selected");
+      if (state.editing && !bx.firstChild) ["nw", "ne", "sw", "se"].forEach((c) => {
+        const h = document.createElement("span"); h.className = "handle " + c; bx.appendChild(h);
+      });
+    }
   }
 
   function step(dir) {
