@@ -30,6 +30,13 @@ window.MANIFEST = [
   "data": "documents/data/Franciszek_Skorniewski_1829.js"
  },
  {
+  "id": "Franciszek_Skorniewski_1901",
+  "title": "Franciszek Skorniewski — akt zgonu nr 80 (1901)",
+  "language": "ru",
+  "image": "documents/images/Franciszek_Skorniewski_1901.jpeg",
+  "data": "documents/data/Franciszek_Skorniewski_1901.js"
+ },
+ {
   "id": "Franciszka_Krzychowiec_1844",
   "title": "Franciszka Krzychowiec — akt urodzenia nr 59 (1844)",
   "language": "pl",

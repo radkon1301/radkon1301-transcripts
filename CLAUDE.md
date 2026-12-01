@@ -32,7 +32,7 @@ work/                      scratch output (overlays); safe to delete, may not ex
 .claude/launch.json        static server, only for previewing in the Claude app
 ```
 
-`<id>` is the person born (for a marriage record, the groom and the year of the wedding), ASCII only, `Firstname_Surname_YYYY`. Use the
+`<id>` is the person born (for a marriage record, the groom and the year of the wedding; for a death record, the deceased and the year of death), ASCII only, `Firstname_Surname_YYYY`. Use the
 surname spelling from the record's margin or the Latin-script form if one is
 given, e.g. `Antoni_Giej_1913`. If two people have the same id, add `_2`.
 
@@ -241,6 +241,15 @@ find to its table.
   `г` in `Пухачевъ`. Descenders from the line above fall into words below (the `р` of
   `родителями` sits in `было` and looks like a `д`). Words are often joined (`незаключили`,
   `было словесно`).
+- **Russian cursive (Franciszek 1901, death):** Akt 80, Puchaczów, the same priest and a
+  similar small scan (918 px tall) as 1897, but a clearer hand; lines ~45 px apart and level.
+  The scribe writes brackets as slashes (`пятнадцатаго/двадцать восьмаго/ Мая`,
+  `/Franciszek Skórniewski/`) and spells `Пухачовъ`, `однаго`, `одинадцать`, `Маріянны`.
+  `ж` looks like `ок` (`жительствующіе`, `Андржея`). Words run together at `ь`+`ч`
+  (`шесть часовъ`, `одинадцать часовъ`) and `только подписанъ`: the `tools/rebox.py` tiles
+  were misgrouped there, so those boxes were set by pixel from crops with a 10 px ruler.
+  The deceased is most likely the Franciszek born in 1829 (same parents, age 71) and the
+  father of Piotr (1897).
 - **Puchaczów / Puhaczów:** the town was also spelled "Puhaczów" (the 1829
   record writes "Puhaczowie", "z Puhaczowa"). This is a period variant, not a
   scribal error: transcribe whichever form is written.
@@ -266,3 +275,4 @@ find to its table.
 | Franciszka_Krzychowiec_1844 | pl | checked word by word; boxes set along each sloping line and checked in the word gallery; same hand and priest as 1842; witness/godfather "Grzesiuk" (first misread "Gnewiek"); mother's maiden name "Niewęgło-skich"; witness "Cyranczyk" and godmother "Jędrzyczka" uncertain |
 | Antonina_Tuszewska_1822 | pl | checked word by word and reviewed by the user; boxes fine-tuned by the user in the viewer; top of the page torn (act number, act date, father's surname "Tu[…]" missing); father Maciej, mother Jadwiga "z Skorniowskich"; witnesses "Jasczuka" and "Trzaskowskiego" (first misread "Traszkowskiego") |
 | Piotr_Skorniewski_1897 | ru | marriage record (Akt 1, Puchaczów), checked word by word; boxes set with tools/rebox.py and checked in the word gallery; Polish translation done; record spells "Скурневскій" / "Skurniowskim" (Latin form uncertain); bride Franciszka Trzaskowska, her mother "z Zakaszewskich"; "заключено" (for заключенъ) uncertain; priest Antoni Ostrowski; not yet reviewed by the user |
+| Franciszek_Skorniewski_1901 | ru | death record (Akt 80, Puchaczów), checked word by word; boxes checked in the word gallery; Polish translation done; record spells "Скурневскій" / "Skórniewski"; wife "Маріянны" née Grabowska, parents "Андржей" and Franciszka née "Квасьневская"; declarants Piotr (27) and Łukasz (33) Skurniewski; priest Antoni Ostrowski; not yet reviewed by the user |

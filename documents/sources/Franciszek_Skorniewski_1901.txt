@@ -1,0 +1,75 @@
+# Source transcription file (see CLAUDE.md, "Source format").
+# Used ONCE to create documents/data/<id>.js with tools/build_document.py.
+# After that, the .js data file is the source of truth (the website edits it).
+# Only Akt 80 (middle of the scan) is transcribed. The left page, the end of
+# Akt 79 at the top and the start of Akt 81 at the bottom are left out.
+
+@id Franciszek_Skorniewski_1901
+@title Franciszek Skorniewski — akt zgonu nr 80 (1901)
+@image documents/images/Franciszek_Skorniewski_1901.jpeg
+@original aktzgonuFranciszekSkorniewski1901.png
+@language ru
+@script Russian cursive, pre-1918 orthography (ѣ, і, ъ)
+@script_pl rosyjskie pismo odręczne, pisownia sprzed 1918 r. (ѣ, і, ъ)
+
+@fact Typ aktu = Akt zgonu nr 80 (akta stanu cywilnego parafii Puchaczów)
+@fact Data spisania aktu = 15 (28) maja 1901, godz. 11 rano, Puchaczów
+@fact Zmarły = Franciszek Skurniewski (w akcie: „Скурневскій”, łacińskimi literami „Franciszek Skórniewski”), rolnik, wdowiec, lat 71
+@fact Data zgonu = 15 (28) maja 1901, godz. 6 rano, Puchaczów
+@fact Miejsce zamieszkania i urodzenia = Puchaczów („tamże urodzony”)
+@fact Żona (zmarła) = Marianna z Grabowskich (w akcie: „Маріянны урожденной Грабовской”)
+@fact Rodzice (zmarli) = Andrzej („Андржей”) i Franciszka z Kwaśniewskich („урожденной Квасьневской”), prawni małżonkowie Skurniewscy
+@fact Zgłaszający = Piotr Skurniewski (27 l.) i Łukasz Skurniewski (33 l.), rolnicy z Puchaczowa
+@fact Podpisał = ks. Antoni Ostrowski, administrator parafii Puchaczów, urzędnik stanu cywilnego
+@note To najpewniej ten sam Franciszek, którego akt urodzenia z 1829 r. jest w zbiorze (Franciszek_Skorniewski_1829): urodzony 10 października 1829 w Puchaczowie z Jędrzeja i Franciszki z Kwaśniowskich. Wiek 71 lat w maju 1901 r. się zgadza, a imiona rodziców i nazwisko panieńskie matki też (tu w formie rosyjskiej „Квасьневской”).
+@note Żona Marianna z Grabowskich i zgłaszający Piotr Skurniewski występują też w akcie małżeństwa Piotra z 1897 r. (Piotr_Skorniewski_1897), gdzie Piotr jest synem Franciszka i Marianny z Grabowskich i ma 23 lata (tu, cztery lata później, 27). Akt nie mówi, kim zgłaszający byli dla zmarłego; Piotr był jego synem, Łukasz był może drugim synem. W akcie z 1897 r. Franciszek ma podane 64 lata, co nie zgadza się z wiekiem 71 lat w 1901 r. ani z rokiem urodzenia 1829.
+@note Pisarz zapisuje nawiasy jako ukośniki: „пятнадцатаго/двадцать восьмаго/ Мая” = 15 (28) maja, data według starego i nowego stylu (po 1900 r. różnica 13 dni); „/Franciszek Skórniewski/” = forma nazwiska łacińskimi literami.
+@note Pisownia sprzed 1918 r. i tego pisarza zachowana: „однаго” (= одного), „одинадцать” (jedno „н”), „Пухачовъ” (w akcie z 1897 r. „Пухачевъ”), „Маріянны”.
+@note Akt nie wymienia świadków osobno: zgłaszający są jednocześnie świadkami zgonu. Formuła „неумѣющимъ писать” (niepiśmiennym) została tu pominięta: „актъ сей присутствующимъ прочитанъ и затѣмъ нами только подписанъ”.
+
+@region margin | Margines | x=1650-1820
+@line y=119
+|m1| № 80.-
+@line y=185
+Пухачовъ.
+
+@region body | Treść aktu | x=495-1645
+@line y=137
+|1| Состоялось въ посадѣ Пухачовѣ пятнадцатаго/двадцать вось-
+@line y=182
+маго/ Мая тысяча девятьсотъ перваго года въ одинадцать часовъ
+@line y=227
+утра. |2| Явились Петръ Скурневскій, двадцати семи лѣтъ, и Лукашъ
+@line y=271
+Скурневскій, тридцати трехъ лѣтъ отъ роду, оба хлѣбопашцы,
+@line y=315
+жительствующіе въ посадѣ Пухачовѣ и объявили, что сегодняшняго
+@line y=363
+числа текущихъ мѣсяца и года въ шесть часовъ утра умеръ
+@line y=408
+Францишекъ Скурневскій /Franciszek Skórniewski/ семидесяти
+@line y=454
+однаго года отъ роду, хлѣбопашецъ, вдовецъ послѣ покойной
+@line y=498
+Маріянны,{?Tak w rękopisie: „Маріянны” (z „я”, jak w „Мая”), zamiast zwykłego „Маріанны”} урожденной Грабовской, жительствовавшій въ по-
+@line y=542
+садѣ Пухачовѣ и тутъ-же родившійся, сынъ покойныхъ Ан-
+@line y=587
+држея и Францишки, урожденной Квасьневской, законныхъ
+@line y=633
+супруговъ Скурневскихъ. |3| По наочномъ удостовѣреніи о кончинѣ
+@line y=678
+Францишка Скурневскаго, актъ сей присутствующимъ про-
+@line y=725
+читанъ и затѣмъ нами только подписанъ. |4| Администраторъ
+@line y=769
+Пухачовскаго прихода содержащій акты гражданскаго состо-
+@line y=812
+янія Кс. Антоній Островскій
+
+@translation pl
+[m1] Nr 80. Puchaczów.
+[1] Działo się w osadzie Puchaczów piętnastego (dwudziestego ósmego) maja tysiąc dziewięćset pierwszego roku o jedenastej godzinie rano.
+[2] Stawili się Piotr Skurniewski, lat dwadzieścia siedem, i Łukasz Skurniewski, lat trzydzieści trzy, obaj rolnicy zamieszkali w osadzie Puchaczów, i oświadczyli, że dnia dzisiejszego bieżącego miesiąca i roku o szóstej godzinie rano zmarł Franciszek Skurniewski (Franciszek Skórniewski), lat siedemdziesiąt jeden, rolnik, wdowiec po zmarłej Mariannie z domu Grabowskiej, zamieszkały w osadzie Puchaczów i tamże urodzony, syn zmarłych Andrzeja i Franciszki z domu Kwaśniewskiej, prawnych małżonków Skurniewskich.
+[3] Po naocznym przekonaniu się o zgonie Franciszka Skurniewskiego akt ten obecnym został przeczytany, a następnie tylko przez nas podpisany.
+[4] Administrator parafii puchaczowskiej, prowadzący akta stanu cywilnego, ks. Antoni Ostrowski.
