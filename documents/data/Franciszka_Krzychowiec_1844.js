@@ -646,7 +646,7 @@ window.TRANSCRIPTS["Franciszka_Krzychowiec_1844"] = {
         201,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "Odczyt niepewny: litery po „Cy-” ściśnięte",
        "s": null
       },
@@ -1444,14 +1444,14 @@ window.TRANSCRIPTS["Franciszka_Krzychowiec_1844"] = {
        "s": null
       },
       {
-       "t": "Jędrzyczka",
+       "t": "Jazdżyczka",
        "b": [
         1491,
         664,
         191,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "Odczyt niepewny: po „J” kształt jak „as” (zapewne „ę”), potem d, rzy, cz, ka",
        "s": null
       }
