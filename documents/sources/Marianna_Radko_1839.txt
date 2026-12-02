@@ -1,0 +1,71 @@
+# Source transcription file (see CLAUDE.md, "Source format").
+# Used ONCE to create documents/data/<id>.js with tools/build_document.py.
+# After that, the .js data file is the source of truth (the website edits it).
+
+@id Marianna_Radko_1839
+@title Marianna Radko — akt urodzenia nr 36 (1839)
+@image documents/images/Marianna_Radko_1839.jpeg
+@original 2 MaryannaRadko1839Nadrybie.png
+@language pl
+@script Polish cursive (Latin script), 1830s orthography
+@script_pl polskie pismo odręczne (alfabet łaciński), pisownia z lat 30. XIX w.
+
+@fact Typ aktu = Akt urodzenia i chrztu nr 36 (akta stanu cywilnego parafii Puchaczów)
+@fact Miejsce spisania = Puchaczów (miasto), w akcie „w Mieście Puhaczowie”
+@fact Data spisania aktu = 15 czerwca 1839, godz. 17:00 („o godzinie piątey wieczor”)
+@fact Dziecko = Marianna (w akcie „Maryanna”) Radko, płeć żeńska
+@fact Data urodzenia = 15 czerwca 1839 („tamże, w dniu tymże”), godz. 4:00 („o godzinie czwartey rano”), Nadrybie
+@fact Ojciec = Stanisław Radko, rolnik, 40 lat, zam. we wsi Nadrybie
+@fact Matka = Małgorzata z Skoczylasów (z domu Skoczylas), 30 lat
+@fact Świadkowie = Michał Jazdzyk (nazwisko niepewne; 26 l.) i Tomasz Ratka (w akcie „Tomasza Ratki”; 25 l.), obaj rolnicy zam. w Nadrybiu
+@fact Chrzest = w dniu spisania aktu; imię Maryanna
+@fact Rodzice chrzestni = Michał Jazdzyk (nazwisko niepewne; ten sam co pierwszy świadek) i Maryanna Dziurówna
+@fact Podpisał = ks. M. Wrześniewski (w podpisie „X: MWrzesniewski”; inicjał niepewny), administrator parafii; ojciec i świadkowie pisać nie umieli
+@note Pismo jest wyraźne i staranne, linie prawie poziome. „z” wygląda jak „x” (np. „trzydzieści”, „przeczyta-”, „Chrzcie”), a „ł” ma długą kreskę przez wysoką pętlę (np. „Działo”, „Michał”, „Małżonki”).
+@note Nazwisko świadka i ojca chrzestnego (wiersze 5 i 14) jest niepewne. Odczytano „Jazdzyka” / „Jazdzyk”: długa pochyła kreska z cienkim pociągnięciem w górę (najpewniej „J”), potem „a”, „z” w kształcie „x”, „d” z pętlą w górę i w lewo (jak w „Rodzicami”), „z”, „y”, „k”. Możliwe też, że pierwsze litery to „Sz” („Szazdzyk”) albo „Gw”. Prosimy o sprawdzenie, jeśli nazwisko jest znane w rodzinie.
+@note W „pietnastego” (wiersz 1) nie widać ogonka pod „e”; przepisano tak, jak napisano.
+@note „Swiętym”, „Swiadkom”, „Swiadko-wie” są napisane bez kreski nad „S”; nad „e” w „Chrzcie” stoi daszek. Przepisano bez zmian.
+@note Podpis księdza: przed nazwiskiem stoi „X:” (= Xiądz), a inicjał imienia „M” jest zrośnięty z „W” nazwiska. Na lewym marginesie skanu ten sam podpis kończy sąsiedni akt.
+@note Na skanie widać też fragmenty sąsiednich aktów (po lewej akt kończący się tym samym podpisem, na dole początek aktu nr 37); nie zostały przepisane. Szary napis w tle („Archiwum Państwowe w Lublinie”) to znak wodny archiwum.
+
+@region margin | Margines | x=565-715
+@line y=22
+№ 36.
+
+@region body | Treść aktu | x=715-1680
+@line y=17
+Działo się w Mieście Puhaczowie, dnia pietnastego{?Nie widać ogonka pod „e”: „pietnastego”, nie „piętnastego”} Czer-
+@line y=57
+wca, Tysiąc Ośmset Trzydziestego dziewiątego roku o
+@line y=100
+godzinie piątey wieczor. Stawił się Stanisław Radko
+@line y=143
+rolnik, w Wsi Nadrybie zamieszkały, lat czterdzieści
+@line y=185
+maiący, w Obecności Michała Jazdzyka{?Nazwisko niepewne: „J” (lub „Sz”/„Gw”) – a – z – d – z – y – k – a} lat dwadzie-
+@line y=229
+ścia sześć, i Tomasza Ratki lat dwadzieścia pięć ma-
+@line y=275
+iących rolników w Nadrybie zamieszkałych, i oka-
+@line y=320
+zał nam dziecię płci żeńskiey urodzone tamże, w dniu
+@line y=365
+tymże, o godzinie czwartey rano, z iego Małżonki
+@line y=406
+Małgorzaty z Skoczylasów, lat trzydzieści maiącey,
+@line y=456
+Dziecięciu temu na Chrzcie Swiętym odbytym w dniu
+@line y=504
+dzisieyszym nadane zostało Imię Maryanna,
+@line y=553
+a Rodzicami iego Chrzestnemi byli wyżey wspo-
+@line y=601
+mniony Michał Jazdzyk,{?Nazwisko niepewne, jak w wierszu 5} i Maryanna Dziurów-
+@line y=645
+na. Akt ten Stawaiącemu i Swiadkom przeczyta-
+@line y=693
+ny, przez Nas podpisany, gdyż Oyciec i Swiadko-
+@line y=742
+wie pisać nieumieią.
+@line y=790
+X: MWrzesniewski{?Podpis: inicjał „M” zrośnięty z „W”; ks. M. Wrześniewski} Administr.

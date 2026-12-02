@@ -65,6 +65,13 @@ window.MANIFEST = [
   "data": "documents/data/Jozef_Tuszewski_1818.js"
  },
  {
+  "id": "Marianna_Radko_1839",
+  "title": "Marianna Radko — akt urodzenia nr 36 (1839)",
+  "language": "pl",
+  "image": "documents/images/Marianna_Radko_1839.jpeg",
+  "data": "documents/data/Marianna_Radko_1839.js"
+ },
+ {
   "id": "Marianna_Zakaszewska_1852",
   "title": "Marianna Zakaszewska — akt urodzenia nr 8 (1852)",
   "language": "pl",
