@@ -29,11 +29,27 @@
     view: { s: 1, tx: 0, ty: 0 },
     drawing: false,
     fileHandles: {},
+    ghBase: {},         // per id: JSON last saved to GitHub from this page
   };
   const ui = Object.assign({ split: 55, tsplit: 50, showBoxes: false, enhance: false, simple: true, fontStep: 0, tourDone: false, textView: "translation", v: 2,
     lang: "pl" }, readJSON(localStorage.getItem(LS_UI)) || {});
   if ((ui.v || 1) < 2) { ui.tsplit = 50; ui.simple = true; ui.v = 2; } // settings saved before simple mode existed
   const FONT_SCALES = [1, 1.25, 1.55];
+
+  // Saving on the hosted site: Save commits the data file to the GitHub
+  // repository through the GitHub API. The token that allows this is kept only
+  // in the editor's browser (localStorage), never in the repository. The save
+  // password is only a guard against accidental edits: just its SHA-256 hash
+  // (of "mr-save:" + password) is stored here.
+  const GH = { owner: "radkon1301", repo: "radkon1301-transcripts", branch: "main" };
+  const GH_PASS_HASH = "fdada2a71db31418c03f2f8a80270b5391798191231bb05ff3a769ae6eb61add";
+  const LS_GH_TOKEN = "mr-gh-token";
+  const HOSTED = /\.github\.io$/i.test(location.hostname) || localStorage.getItem("mr-gh-test") === "1";
+  if (HOSTED) {
+    $("saveBtn").dataset.i18n = "saveGh";
+    $("saveBtn").dataset.i18nTitle = "saveGhTitle";
+    $("localBanner").dataset.i18nHtml = "localBannerGh";
+  }
 
   function readJSON(s) { try { return s ? JSON.parse(s) : null; } catch (e) { return null; } }
   function saveUI() { localStorage.setItem(LS_UI, JSON.stringify(ui)); }
@@ -755,6 +771,7 @@
   async function save() {
     if (!state.doc) return;
     commitOpenEditor();
+    if (HOSTED) { openGhDialog(); return; }
     const text = fileText(state.doc);
     const id = state.id;
     if (window.showSaveFilePicker) {
@@ -785,6 +802,106 @@
     markSaved();
     toast(t("tDownloaded", { id }), 7000);
   }
+
+  /* save to GitHub (hosted site) */
+  async function sha256Hex(s) {
+    const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(s));
+    return Array.from(new Uint8Array(buf), (b) => b.toString(16).padStart(2, "0")).join("");
+  }
+  function utf8ToBase64(s) {
+    const bytes = new TextEncoder().encode(s);
+    let bin = "";
+    for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000));
+    return btoa(bin);
+  }
+  function base64ToUtf8(b64) {
+    const bin = atob(b64.replace(/\s/g, ""));
+    return new TextDecoder().decode(Uint8Array.from(bin, (c) => c.charCodeAt(0)));
+  }
+  function docFromFileText(text) {
+    const m = /window\.TRANSCRIPTS\[[^\]]+\]\s*=\s*/.exec(text);
+    if (!m) return null;
+    try { return JSON.parse(text.slice(m.index + m[0].length).trim().replace(/;$/, "")); } catch (e) { return null; }
+  }
+
+  function openGhDialog() {
+    const hasToken = !!localStorage.getItem(LS_GH_TOKEN);
+    $("ghTokenRow").hidden = hasToken;
+    $("ghChangeToken").hidden = !hasToken;
+    $("ghToken").value = "";
+    $("ghPass").value = "";
+    $("ghError").hidden = true;
+    $("ghSubmit").disabled = false;
+    $("ghDialog").hidden = false;
+    (hasToken ? $("ghPass") : $("ghToken")).focus();
+  }
+  function closeGhDialog() { $("ghDialog").hidden = true; }
+  function ghError(msg) { $("ghError").textContent = msg; $("ghError").hidden = false; $("ghSubmit").disabled = false; }
+
+  async function submitGhSave() {
+    $("ghSubmit").disabled = true;
+    $("ghError").hidden = true;
+    if ((await sha256Hex("mr-save:" + $("ghPass").value)) !== GH_PASS_HASH) {
+      ghError(t("ghWrongPass")); $("ghPass").select(); return;
+    }
+    const typed = $("ghToken").value.trim();
+    if (!$("ghTokenRow").hidden && !typed) { ghError(t("ghNeedToken")); $("ghToken").focus(); return; }
+    const token = typed || localStorage.getItem(LS_GH_TOKEN);
+    const id = state.id;
+    const path = "documents/data/" + id + ".js";
+    const url = "https://api.github.com/repos/" + GH.owner + "/" + GH.repo + "/contents/" + path;
+    const headers = { Authorization: "Bearer " + token, Accept: "application/vnd.github+json" };
+    $("ghStatus").hidden = false;
+    try {
+      // Current file on GitHub: its sha is needed to replace it, and its content
+      // tells us whether someone else saved this record in the meantime.
+      const cur = await fetch(url + "?ref=" + GH.branch, { headers, cache: "no-store" });
+      if (cur.status === 401 || cur.status === 403 || cur.status === 404) {
+        if (!typed) localStorage.removeItem(LS_GH_TOKEN);
+        $("ghTokenRow").hidden = false; $("ghChangeToken").hidden = true;
+        throw new Error(t("ghBadToken"));
+      }
+      if (!cur.ok) throw new Error("GitHub: " + cur.status);
+      const curInfo = await cur.json();
+      const remoteDoc = docFromFileText(base64ToUtf8(curInfo.content || ""));
+      const base = state.ghBase[id] || state.fileJson;
+      if (remoteDoc && JSON.stringify(remoteDoc) !== base && JSON.stringify(remoteDoc) !== snapshot()) {
+        if (!confirm(t("ghConflict"))) { closeGhDialog(); return; }
+      }
+      const text = fileText(state.doc);
+      const put = await fetch(url, {
+        method: "PUT",
+        headers: Object.assign({ "Content-Type": "application/json" }, headers),
+        body: JSON.stringify({
+          message: "Edit " + id + " in the viewer",
+          content: utf8ToBase64(text),
+          sha: curInfo.sha,
+          branch: GH.branch,
+        }),
+      });
+      if (put.status === 401 || put.status === 403) {
+        if (!typed) localStorage.removeItem(LS_GH_TOKEN);
+        $("ghTokenRow").hidden = false; $("ghChangeToken").hidden = true;
+        throw new Error(t("ghBadToken"));
+      }
+      if (put.status === 409) throw new Error(t("ghRetry"));
+      if (!put.ok) throw new Error("GitHub: " + put.status);
+      if (typed) localStorage.setItem(LS_GH_TOKEN, typed);
+      state.ghBase[id] = snapshot();
+      markSaved();
+      closeGhDialog();
+      toast(t("ghSaved"), 8000);
+    } catch (e) {
+      ghError(e && e.message && !/fetch/i.test(e.message) ? e.message : t("ghNetwork"));
+    } finally {
+      $("ghStatus").hidden = true;
+    }
+  }
+
+  $("ghForm").addEventListener("submit", (e) => { e.preventDefault(); submitGhSave(); });
+  $("ghCancel").onclick = closeGhDialog;
+  $("ghChangeToken").onclick = () => { $("ghTokenRow").hidden = false; $("ghChangeToken").hidden = true; $("ghToken").focus(); };
+  $("ghDialog").addEventListener("keydown", (e) => { if (e.key === "Escape") { e.preventDefault(); closeGhDialog(); } e.stopPropagation(); });
 
   function markSaved() {
     state.dirty = false;

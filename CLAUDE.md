@@ -9,7 +9,8 @@ build step.
 
 Published as a GitHub Pages site from the GitHub repository
 `radkon1301-transcripts` (the `main` branch, root folder). The folder is a git
-repository. Commit and push only when the user asks. After a push, the site
+repository. Commit and push only when the user asks. Pull first: the
+website commits edits made in the viewer directly to `main`. After a push, the site
 updates within a minute or two. GitHub Pages sites are public.
 
 ## Layout
@@ -182,9 +183,20 @@ Read and write it with `tools/doclib.py` (`load_doc`, `save_doc`), then run
   overwrite it. Firefox downloads the file instead, and the user must move it into
   `documents/data/`. After a save, check the data file is valid with
   `python3 -c "import sys; sys.path.insert(0,'tools'); import doclib; doclib.load_doc('<id>')"`.
-- On the hosted (GitHub Pages) site, Save file cannot change the repository.
-  It saves or downloads the data file to the user's computer. To publish the
-  edit, put that file into `documents/data/` in this folder, then commit and push.
+- On the hosted (GitHub Pages) site (`*.github.io`), the button is **Save / Zapisz**
+  and it commits `documents/data/<id>.js` straight to `main` through the GitHub API
+  (commit message "Edit <id> in the viewer"). It asks for a save password every
+  time; only its SHA-256 hash (of `"mr-save:" + password`) is in `viewer/app.js`
+  (`GH_PASS_HASH`). Never write the password itself into any file in this repo, a
+  commit message or a note: the repo is public. The first save in a browser also
+  asks for a fine-grained GitHub token (this repo only, Contents: read and write);
+  it is kept only in that browser's localStorage (`mr-gh-token`), never in the repo.
+  If the record changed on GitHub since the page loaded it, the user is asked
+  before it is overwritten. Locally (opened from disk or localhost) Save file works
+  as before. To test the GitHub path locally, set localStorage `mr-gh-test` to `"1"`
+  and stub `fetch` for api.github.com.
+- Because edits can now be committed from the website, **run `git pull` before
+  working on a data file here**, and before committing.
 
 ## Reading tips (these hands)
 

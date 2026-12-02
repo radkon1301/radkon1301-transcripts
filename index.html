@@ -148,6 +148,27 @@
 
 <div class="toast" id="toast" hidden role="status" aria-live="polite"></div>
 
+<div class="modal" id="ghDialog" hidden>
+  <form class="modal-card" id="ghForm" role="dialog" aria-modal="true" aria-labelledby="ghTitle" autocomplete="off">
+    <h3 id="ghTitle" data-i18n="ghTitle">Save to the website</h3>
+    <div id="ghTokenRow" hidden>
+      <p data-i18n-html="ghTokenHelp"></p>
+      <label class="field"><span data-i18n="ghTokenLabel">GitHub token</span>
+        <input id="ghToken" type="password" spellcheck="false" autocomplete="off"></label>
+    </div>
+    <label class="field"><span data-i18n="ghPassLabel">Password</span>
+      <input id="ghPass" type="password" inputmode="numeric" autocomplete="off"></label>
+    <p class="modal-error" id="ghError" hidden role="alert"></p>
+    <p class="muted" id="ghStatus" hidden data-i18n="ghSaving">Saving…</p>
+    <div class="modal-actions">
+      <button type="button" class="btn ghost small" id="ghChangeToken" data-i18n="ghChangeToken">Change token</button>
+      <span class="spacer"></span>
+      <button type="button" class="btn ghost" id="ghCancel" data-i18n="ghCancel">Cancel</button>
+      <button type="submit" class="btn primary" id="ghSubmit" data-i18n="ghSubmit">Save</button>
+    </div>
+  </form>
+</div>
+
 <div class="tour" id="tour" hidden>
   <div class="tour-spot" id="tourSpot"></div>
   <div class="tour-card" id="tourCard" role="dialog" aria-modal="true" aria-labelledby="tourTitle">
