@@ -101,7 +101,7 @@ window.MANIFEST = [
  },
  {
   "id": "Walenty_Grabowski_1822",
-  "title": "Walenty Grabowski i Agnieszka Klembukowska — akt drugiej zapowiedzi (1822)",
+  "title": "Walenty Grabowski i Agnieszka Kłembukowska — akt drugiej zapowiedzi (1822)",
   "language": "pl",
   "image": "documents/images/Walenty_Grabowski_1822.jpeg",
   "data": "documents/data/Walenty_Grabowski_1822.js"

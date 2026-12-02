@@ -848,7 +848,10 @@
   }
 
   function applySelection() {
-    document.querySelectorAll(".w.selected, .wbox.selected").forEach((e) => { e.classList.remove("selected"); e.textContent = ""; });
+    // Only the box loses its children (the resize handles); a transcript
+    // span's text must stay.
+    document.querySelectorAll(".w.selected").forEach((e) => e.classList.remove("selected"));
+    document.querySelectorAll(".wbox.selected").forEach((e) => { e.classList.remove("selected"); e.textContent = ""; });
     if (!state.selected) return;
     const sp = $("transcript").querySelector('.w[data-key="' + state.selected + '"]');
     if (sp) sp.classList.add("selected");

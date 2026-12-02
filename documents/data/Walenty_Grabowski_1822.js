@@ -22,15 +22,15 @@ window.TRANSCRIPTS["Walenty_Grabowski_1822"] = {
   },
   {
    "k": "Rodzice narzeczonego",
-   "v": "Mikołaj Grabowski i Katarzyna z Zmurków (odczyt niepewny), mieszczanie, zam. w Puchaczowie"
+   "v": "Mikołaj Grabowski i Katarzyna z Żmurków, mieszczanie, zam. w Puchaczowie"
   },
   {
    "k": "Narzeczona",
-   "v": "Agnieszka Klembukowska (odczyt nazwiska niepewny), panna, 19 lat, zam. w Puchaczowie"
+   "v": "Agnieszka Kłembukowska, panna, 19 lat, zam. w Puchaczowie"
   },
   {
    "k": "Rodzice narzeczonej",
-   "v": "Łukasz Klembukowski i Jadwiga z Rychterowiczów (odczyt niepewny), mieszczanie, zam. w Puchaczowie"
+   "v": "Łukasz Kłembukowski i Jadwiga z Rychterowiczów (odczyt niepewny), mieszczanie, zam. w Puchaczowie"
   },
   {
    "k": "Podpisał",
@@ -41,9 +41,9 @@ window.TRANSCRIPTS["Walenty_Grabowski_1822"] = {
   "To nie jest sam akt ślubu, tylko akt drugiej zapowiedzi (ogłoszenia zamiaru zawarcia małżeństwa). Nagłówek „Zap. 2ga. do. 13go.” to zapewne „Zapowiedź druga do [aktu małżeństwa nr] 13”, czyli ślub odnotowano potem jako akt nr 13 z 1822 r. — to tylko domysł.",
   "Rok jest zapisany słownie: „Roku Tysiącznego Osmsetnego Dwudziestego Drugiego” (1822), a nie 1841, jak w nazwie pliku. 3 lutego 1822 r. rzeczywiście wypadał w niedzielę, a ks. Tomasz Urbankiewicz był plebanem w Puchaczowie także w latach 1818 i 1822 (akty Józefa i Antoniny Tuszewskich).",
   "„Trzeciego” (wiersz 2): „rz” po „T” wygląda tu jak „n”, tak samo jak w „Trzydzieści” w akcie Antoniny Tuszewskiej z 1822 r. (ten sam pleban).",
-  "Nazwisko narzeczonej odczytano jako „Klembukowska” (dwa razy: „Klembukowską” i „Klembukowskiego”), ale odczyt jest niepewny. Wielka litera ma tu dokładnie ten sam kształt co „K” w „Katarzyny”. Druga litera to wysoka kreska bez pętli; przy pierwszym wystąpieniu biegnie nad nią długa cienka kreska pozioma, więc możliwe są też „Kłembukowska” albo „Ktembukowska”.",
+  "Nazwisko narzeczonej odczytano jako „Kłembukowska” (dwa razy: „Kłembukowską” i „Kłembukowskiego”). Wielka litera ma tu dokładnie ten sam kształt co „K” w „Katarzyny”. Druga litera to wysoka kreska bez pętli; przy pierwszym wystąpieniu biegnie nad nią długa cienka kreska pozioma (kreska „ł”). Drugie wystąpienie („Kłembukowskiego”) pozostaje oznaczone jako niepewne.",
   "To najpewniej ta sama para co w akcie urodzenia Marianny Grabowskiej z 1833 r. (Marianna_Grabowska_1833): ojciec Walenty Grabowski, tkacz, matka Agnieszka, tam odczytana „z Ytembukowskich”. Inny pisarz, ale ta sama końcówka „-embukowsk-”; litera odczytana tam jako „Y” może być takim samym „K” jak tutaj.",
-  "Nazwisko panieńskie matki narzeczonej „z Rychterowiczów” jest niepewne: po „Rych” jest długa, gruba kreska (tu „t”, ale może to być długie „ſ”), a pierwsza litera może być „R” albo „P”. Nazwisko panieńskie matki narzeczonego „z Zmurków” też jest niepewne.",
+  "Nazwisko panieńskie matki narzeczonej „z Rychterowiczów” jest niepewne: po „Rych” jest długa, gruba kreska (tu „t”, ale może to być długie „ſ”), a pierwsza litera może być „R” albo „P”.",
   "„Sprawuiącym” (wiersz 3): końcówka niewyraźna, może też być „Sprawuiącymi”. „Parafy” = parafii (dawna pisownia).",
   "Pisarz pisze „Puhaczowie”, „Puhaczowskiey” (dawny wariant nazwy Puchaczów), „Woiewodztwie”, „ieden”, „iedney”, „ktora”, „ogodzinie”, „poraz”, „nadrzwiach” (łącznie). Długie kreski wypełniające koniec wierszy 2 i 17 pominięto.",
   "U góry skanu (oddarty brzeg karty) jest koniec poprzedniego aktu zapowiedzi: narzeczona z Nadrybia, córka Wojciecha Kaniuki (?) i Justyny z Jędruszaków (?); podpis tego samego plebana. Oddarte miejsca pominięto. U dołu jest nagłówek następnego aktu („Akt No 7.”) i początek jego tekstu — nie są transkrybowane."
@@ -1587,15 +1587,14 @@ window.TRANSCRIPTS["Walenty_Grabowski_1822"] = {
        "s": null
       },
       {
-       "t": "Zmurków,",
+       "t": "Żmurków,",
        "b": [
         1266,
         1007,
         231,
         46
        ],
-       "u": true,
-       "n": "Odczyt niepewny; może „Żmurków”",
+       "u": false,
        "s": null
       },
       {
@@ -1755,15 +1754,15 @@ window.TRANSCRIPTS["Walenty_Grabowski_1822"] = {
        "s": null
       },
       {
-       "t": "Klembukowską,",
+       "t": "Kłembukowską,",
        "b": [
         626,
         1144,
         358,
         46
        ],
-       "u": true,
-       "n": "Odczyt niepewny: wielka litera jak „K” w „Katarzyny”; druga litera „l”, „ł” albo „t”. W akcie z 1833 r. (Marianna Grabowska) odczytano „Ytembukowskich”.",
+       "u": false,
+       "n": "Wielka litera jak „K” w „Katarzyny”; nad drugą literą długa kreska „ł”. W akcie z 1833 r. (Marianna Grabowska) odczytano „Ytembukowskich”.",
        "s": null
       },
       {
@@ -1856,7 +1855,7 @@ window.TRANSCRIPTS["Walenty_Grabowski_1822"] = {
        "s": null
       },
       {
-       "t": "Klembukowskiego,",
+       "t": "Kłembukowskiego,",
        "b": [
         944,
         1184,
@@ -2343,7 +2342,7 @@ window.TRANSCRIPTS["Walenty_Grabowski_1822"] = {
  ],
  "translation": null,
  "id": "Walenty_Grabowski_1822",
- "title": "Walenty Grabowski i Agnieszka Klembukowska — akt drugiej zapowiedzi (1822)",
+ "title": "Walenty Grabowski i Agnieszka Kłembukowska — akt drugiej zapowiedzi (1822)",
  "image": "documents/images/Walenty_Grabowski_1822.jpeg",
  "original": "4 slubWalentyGrabowski1841.jpg",
  "language": "pl",
