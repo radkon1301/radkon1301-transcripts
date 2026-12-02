@@ -262,6 +262,15 @@ find to its table.
   "wlu"); the scribe drops the `w` of -owski (`Trzaskoski`, `Majeskiego`). The `K` of
   `Krzychowców`/`Krzychowcowa` is the V-like `K` of 1842. The red rectangle on the scan is a
   marker on the digital copy, not part of the record. The scan is a PNG; it was saved as JPEG.
+- **Polish cursive (Marianna Grabowska 1833):** Akt 5, Puchaczów, signed "X. F. Brzozowski
+  Administrator" (surname uncertain); a clear, round hand with lines ~55 px apart, rising
+  ~40–55 px across the page. The automatic slope fit of `tools/rebox.py` was off on several
+  lines, so pass `--ends yL,yR` (from `tools/find_lines.py` run on the left and right thirds).
+  `ł` is a `t` with a long bar (`Działo`, `Małżonki`); `z` looks like `r` (`Brzarowski`);
+  `ą` looks like `g` (`Tysiąc`, `Dziewiątey`). The scribe writes `j` with a clear descender in
+  `mającey`, `nieumieją`. The surname of the mother and of Antoni (witness, godfather) begins
+  with a `Y`-like capital, read "Ytembukowski" (uncertain). One-letter words (`y`, `z`, `w`)
+  sit low and need boxes set by pixel from ruled crops.
 - **Puchaczów / Puhaczów:** the town was also spelled "Puhaczów" (the 1829
   record writes "Puhaczowie", "z Puhaczowa"). This is a period variant, not a
   scribal error: transcribe whichever form is written.
@@ -290,3 +299,4 @@ find to its table.
 | Franciszek_Skorniewski_1901 | ru | death record (Akt 80, Puchaczów), checked word by word; boxes checked in the word gallery; Polish translation done; record spells "Скурневскій" / "Skórniewski"; wife "Маріянны" née Grabowska, parents "Андржей" and Franciszka née "Квасьневская"; declarants Piotr (27) and Łukasz (33) Skurniewski; priest Antoni Ostrowski; not yet reviewed by the user |
 | Marianna_Radko_1839 | pl | checked word by word; boxes set along each sloping line and checked in the word gallery; Akt 36, Puchaczów; born in Nadrybie; father Stanisław Radko, mother Małgorzata "z Skoczylasów"; witness Tomasz "Ratki" (Ratka); witness/godfather "Jazdzyk" uncertain; godmother Maryanna "Dziurówna"; priest M. Wrześniewski; "pietnastego" written without ogonek; not yet reviewed by the user |
 | Pawel_Trzaskowski_1847 | pl | checked word by word; boxes set along each sloping line with tools/rebox.py and checked in the word gallery; Akt 90, Puchaczów; father Kajetan "Trzaskoski" (uncertain), mother Agnieszka "z Krzychowców"; witnesses Szymon "Majeskiego" and "Kaspra Gmucha" (both uncertain); godparents "Jakob Tokarski" (uncertain) and Maryanna "Krzychowcowa"; priest Piotr Dutkowski; not yet reviewed by the user |
+| Marianna_Grabowska_1833 | pl | checked word by word; boxes set along each sloping line with tools/rebox.py and checked in the word gallery; Akt 5, Puchaczów; father Walenty Grabowski, weaver; mother Agnieszka "z Ytembukowskich" (uncertain); witnesses Antoni "Ytembukowski" and Franciszek "Rudnicki" (both uncertain); godmother Elżbieta "Recińska" (uncertain); priest "X. F. Brzozowski" (uncertain), administrator; not yet reviewed by the user |

@@ -101,9 +101,11 @@ Brzoskoska, Jasczuk and Trzaskowski (1822; "Trzaskowskiego" first misread "Trasz
 Skurniewski (1897, Russian "Скурневскій", Latin "Skurniowski"), Trzaskowski (1897, "Тржасковскій"), Grabowska, Zakaszewska (1897, "Закашевская"), Kwaśniewska (1901, "Квасьневская"; 1829 "z Kwaśniowskich"), Łukasz Skurniewski (1901, "Лукашъ").
 Radko, Skoczylas ("z Skoczylasów"), Ratka ("Tomasza Ratki"), Dziurówna, Jazdzyk (uncertain) — 1839, Nadrybie.
 Trzaskowski ("Trzaskoski", 1847), Krzychowcowa (1847, wife of a Krzychowiec), Majeski (= Majewski?), Gmucha and Tokarski (1847, all three uncertain).
+Grabowski (Walenty, weaver, 1833), Ytembukowski ("z Ytembukowskich", 1833; first letter `Y`-like, uncertain), Rudnicki and Recińska (1833, both uncertain).
 Priests: Tomasz Urbankiewicz (1818, 1822), Jakub Dutkowski (1842, 1844), Piotr Dutkowski (1852),
 Antoni Ostrowski (1897, 1901, administrator of Puchaczów parish).
 M. Wrześniewski (1839, administrator of Puchaczów parish; signs "X: MWrzesniewski").
+F. Brzozowski (1833, administrator of Puchaczów parish; signs "X. F. Brzozowski", surname uncertain).
 
 ## Older records (1700s and earlier): Latin parish books
 

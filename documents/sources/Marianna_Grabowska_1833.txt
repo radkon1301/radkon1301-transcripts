@@ -1,0 +1,58 @@
+# Source transcription file (see CLAUDE.md, "Source format").
+# Used ONCE to create documents/data/<id>.js with tools/build_document.py.
+# After that, the .js data file is the source of truth (the website edits it).
+# Facts, notes and the detailed word notes are in the data file only.
+
+@id Marianna_Grabowska_1833
+@title Marianna Grabowska — akt urodzenia nr 5 (1833)
+@image documents/images/Marianna_Grabowska_1833.jpeg
+@original 1 MariannaGrabowska1833.jpg
+@language pl
+@script Polish cursive (Latin script), 1830s orthography
+@script_pl polskie pismo odręczne (alfabet łaciński), pisownia z lat 30. XIX w.
+
+@region margin | Margines | x=0-150
+@line y=80
+No{b=12,52,72,58} 5.{b=88,45,55,64}
+
+@region body | Treść aktu | x=150-1330
+@line y=61
+Działo się w Mieście Puhaczowie Dnia Dwudzieste-{?wygląda jak „Dwudziate”: „es” ściśnięte w jedną literę podobną do „a”}
+@line y=115
+go Czwartego Stycznia Tysiąc Osmset Trzydziestego
+@line y=180
+trzeciego roku o godzinie Dziewiątey z rana
+@line y=225
+Stawił się, Walenty Grabowski Tkacz, lat Trzydzie-
+@line y=280
+ści siedm liczący w Puhaczowie zamieszkały w Obecno-
+@line y=335
+ści Antoniego Ytembukowskiego{?nazwisko niepewne: pierwsza litera wygląda jak „Y” (może Z lub S); przed „wskiego” może być „a”} lat Trzydzieści
+@line y=392
+trzy, y Franciszka Rudnickiego{?nazwisko niepewne: „Rud…ickiego”; litera po „d” wygląda jak „o” z kropką} lat Dwadzieścia sześć{?koniec słowa wchodzi w linię marginesu}
+@line y=448
+liczących Wyrobników w Puhaczowie zamieszkałych
+@line y=499
+y okazał Nam Dziecię płci Żeńskiey, Urodzone
+@line y=551
+w Puhaczowie dnia dwudziestego trzeciego Stycznia
+@line y=606
+roku bieżącego ogodzinie Dziesiątey przedpołudniem
+@line y=659
+z Jego Małżonki Agnieszki z Ytembukowskich{?nazwisko niepewne, jak u świadka Antoniego} lat
+@line y=715
+Trzydzieści dwa maiącey. Dziecięciu temu na Chrzcie
+@line y=777
+Świętym odbytym w dniu dzisieyszym nadane zosta-
+@line y=829
+to Imię Maryanna, a Rodzicami Jego Chrzestne-
+@line y=886
+mi byli wyżey wspomniony Antoni Ytembukow-{?nazwisko niepewne}
+@line y=941
+ski y Elżbieta Recińska{?nazwisko niepewne: po „R” trzy małe litery („ece”/„uc”), potem „ińska”; może Rucińska} — Akt ten Stawa-
+@line y=1003
+iącemu y Swiadkom przeczytany przez Nas podpi-
+@line y=1064
+sany Ociec y Swiadkowie pisać nieumieią.
+@line y=1128
+X.~F.{?„X.” = Ksiądz; „F.” = inicjał imienia} Brzozowski{?nazwisko niepewne; „z” pisane jak „r” („Brzarowski”)} Administrator
