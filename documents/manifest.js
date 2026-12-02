@@ -2,6 +2,13 @@
 // Regenerate after adding/removing files in documents/data/.
 window.MANIFEST = [
  {
+  "id": "Andrzej_Skorniewski_1816",
+  "title": "Andrzej Skorniowski i Franciszka Kwaśniowska — akt drugiej zapowiedzi (1816)",
+  "language": "pl",
+  "image": "documents/images/Andrzej_Skorniewski_1816.jpeg",
+  "data": "documents/data/Andrzej_Skorniewski_1816.js"
+ },
+ {
   "id": "Andrzej_Tuszewski_1842",
   "title": "Andrzej Tuszewski — akt urodzenia nr 27 (1842)",
   "language": "pl",

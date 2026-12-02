@@ -1,0 +1,77 @@
+# Source transcription file (see CLAUDE.md, "Source format").
+# Used ONCE to create documents/data/<id>.js with tools/build_document.py.
+# After that, the .js data file is the source of truth (the website edits it).
+# The act is a banns record (second banns, "Zapowiedź 2ga do 4go Aktu"), 4 February 1816.
+# The heading of the next act at the bottom ("Zapowiedź 2ga do 3go Aktu.") is left out.
+
+@id Andrzej_Skorniewski_1816
+@title Andrzej Skorniowski i Franciszka Kwaśniowska — akt drugiej zapowiedzi (1816)
+@image documents/images/Andrzej_Skorniewski_1816.jpeg
+@original Andzej Skórniewski.slub1816.jpg
+@language pl
+@script Polish cursive (Latin script), early 19th-century orthography (long s, i for j, -ey)
+@script_pl polskie pismo odręczne (alfabet łaciński), pisownia z początku XIX w. (długie s, „i” zamiast „j”, „-ey”)
+
+@fact Typ aktu = Akt zapowiedzi przedślubnej nr 8 — druga zapowiedź („Zapowiedź 2ga do 4go Aktu”), akta stanu cywilnego gminy Puchaczów
+@fact Data = 4 lutego 1816, niedziela, godz. 12:00 („o godzinie Dwunastey w Południe”); zapowiedź ogłoszona przed drzwiami domu gminnego w Puchaczowie i przybita na tych drzwiach
+@fact Urzędnik = ks. Tomasz Urbankiewicz, pleban puchaczowski, urzędnik stanu cywilnego gminy Puchaczów, powiat chełmski, departament lubelski
+@fact Narzeczony = Andrzej („Andrzejem”) Skorniowski (= Skórniewski), kawaler („Młodzian”), rolnik, 24 lata, zam. w Puchaczowie
+@fact Rodzice narzeczonego = Wojciech („Woyciecha”) i Marianna („Maryanny”) Skorniowscy, mieszczanie, zam. w Puchaczowie
+@fact Narzeczona = Franciszka Kwaśniowska, panna, 17 lat, zam. w Puchaczowie
+@fact Rodzice narzeczonej = Kasper („Kaspra”) i Tekla Kwaśniowscy, mieszczanie, zam. w Puchaczowie
+@fact Podpisał = ks. Tomasz Urbankiewicz, pleban puchaczowski, urzędnik cywilny
+
+@note To nie jest sam akt ślubu, tylko akt drugiej zapowiedzi (ogłoszenia zamiaru zawarcia małżeństwa), nr 8 na marginesie. Nagłówek „Zapowiedź 2ga do 4go Aktu” to zapewne „druga zapowiedź do [aktu małżeństwa nr] 4” — to tylko domysł, jak w zapowiedzi Walentego Grabowskiego z 1822 r.
+@note Rok jest zapisany słownie: „Roku Tysiącznego Osmsetnego Szesnastego” (1816). 4 lutego 1816 r. rzeczywiście wypadał w niedzielę. Pleban ks. Tomasz Urbankiewicz to ten sam kapłan co w aktach z 1818 i 1822 r.; pismo jest to samo co w zapowiedzi Walentego Grabowskiego (1822).
+@note To najpewniej rodzice Franciszka Skorniowskiego, urodzonego w 1829 r. (ojciec „Jędrzey” Skorniowski, matka Franciszka „z Kwaśniowskich”), i dziadkowie Piotra (1897). W akcie zgonu Franciszka z 1901 r. jego rodzice to Andrzej i Franciszka z Kwaśniewskich.
+@note „Andrzejem”: „rz” wygląda tu jak „n” (jak w „Trzeciego” w 1822 r.), a długa kreska przez to słowo to laska litery z wiersza wyżej. „Skorniowskiem”, „Skorniowskich” — pisownia aktu (por. „Skorniowski” w 1829 r.).
+@note „cztyry” (wiersz 9): po „t” jest litera z laską w dół, jak „y”, więc pisarz napisał raczej „cztyry” niż „cztery”. Wiek narzeczonego: 24 lata, czyli urodzony ok. 1791–1792.
+@note „Kwaśniowską” (wiersz 12): litery „wa” są pogrubione, zapewne poprawione przez pisarza (wygląda jak „Kawaś…”). Drugi raz nazwisko jest napisane wyraźnie: „Kwaśniowskich” (wiersz 13).
+@note „Sprawuiący” (wiersz 3): po „-cy” jest zakręcony znak, zapewne ogonek „ą” przesunięty w prawo; w zapowiedzi z 1822 r. ten sam pisarz napisał „Sprawuiącym”. „przybitą” (wiersz 15): końcówka ma zawijas jak ogonek „ą” (w 1822 r. „przybita”).
+@note Pisarz pisze „Puhaczowie”, „Puhaczowskiey” (dawny wariant nazwy Puchaczów), „Departamencie Lubelskiem”, „Woyciecha”, „Maryanny”, „iedney”, „Ktora”, „ogodzinie”, „poraz”, „zdrugiey”, „nadrzwiach” (łącznie). Długie kreski wypełniające koniec wierszy 2 i 16 pominięto. U dołu jest nagłówek następnego aktu („Zapowiedź 2ga do 3go Aktu.”) — nie jest transkrybowany. Czerwony prostokąt w prawym dolnym rogu to znacznik na kopii cyfrowej.
+
+@region margin | Numer aktu | x=0-60
+@line y=118
+8.
+
+@region header | Nagłówek aktu | x=130-700
+@line y=92
+Zapowiedź 2ga do 4go Aktu.
+
+@region body | Treść aktu | x=60-1445
+@line y=185
+Roku Tysiącznego Osmsetnego Szesnastego, Dnia Czwartego miesiąca
+@line y=242
+Lutego, w Niedziele
+@line y=300
+My Pleban Parafy Puhaczowskiey, Sprawuiący{?Po „-cy” zakręcony znak, zapewne ogonek „ą”; w 1822 r. „Sprawuiącym”} Obowiązki Urzę-
+@line y=365
+dnika Stanu Cywilnego, Gminy Puhaczowskiey Powiatu Chełm-
+@line y=430
+skiego, w Departamencie Lubelskiem, Udawszy się, przed Drzwi
+@line y=495
+Główne, w Mieście do domu Gminnego, ogodzinie Dwunastey w Południe
+@line y=562
+Donieśliśmy y ogłosiliśmy poraz drugi iż zaszło przyrzeczenie Mał-
+@line y=630
+żeństwa między, Młodzianem Andrzejem Skorniowskiem Rolnikiem
+@line y=697
+liczącym lat Dwadzieścia cztyry{?Po „t” litera z laską w dół, jak „y” (= cztery)} w Puhaczowie Zamieszkałym,
+@line y=765
+Woyciecha y Maryanny{?Litera „r” niewidoczna albo zlana z „y”: wygląda jak „Mayanny”} Skorniowskich, Mieszczan w Puhaczowie Za-
+@line y=832
+mieszkałych, Spłodzonym Synem z iedney, a Panną Franciszką
+@line y=900
+Kwaśniowską,{?Litery „wa” pogrubione, zapewne poprawione przez pisarza} liczącą lat Siedemnaście w Puhaczowie Zamieszkałą
+@line y=970
+Kaspra y Tekli Kwaśniowskich Mieszczan w Puhaczowie Zamiesz-
+@line y=1040
+kałych Spłodzoną Córką zdrugiey Strony, Ktora to Zapowiedź po-
+@line y=1110
+przeczytaniu Oney Głośno y wyraźnie przybitą{?Końcówka z zawijasem jak ogonek „ą”; w 1822 r. „przybita”} została nadrzwiach
+@line y=1180
+Domu Gminnego, Czego Akt Spisaliśmy
+@line y=1255
+Xiądz Tomasz Urbankiewicz Pleban Puhaczowski
+@line y=1328
+Urzędnik Cywilny

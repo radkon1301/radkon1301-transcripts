@@ -293,6 +293,14 @@ find to its table.
   page counts as ink for `tools/rebox.py`, so the `prev` region and the heading were boxed by
   pixel from ruler crops. `rebox.py` re-fits the line from the current boxes on every run, so the
   tile numbers change after a `--set`: re-run the proposal before a second `--set`.
+- **Polish cursive (Andrzej Skorniewski 1816, banns):** the second banns (`Zapowiedź 2ga do 4go
+  Aktu.`, margin number 8) for Andrzej Skorniowski and Franciszka Kwaśniowska, 4 February 1816 (a
+  Sunday), the same priest and hand as 1822 (Tomasz Urbankiewicz); the parents of Franciszek 1829.
+  Lines are ~67 px apart; the top lines rise ~25 px to the right and the lower ones fall ~15–30 px,
+  so pass `--ends` (from `tools/find_lines.py` on the left and right thirds) to `tools/rebox.py`.
+  `rz` looks like `n` (`Andrzejem`); the `ą` ogonek is a large z-like hook, sometimes after the
+  word (`Sprawuiący`, `przybitą`). Pixel edges read off 1.4× crops of a whole line were 20–40 px
+  out: use the numbered tiles, or 3× crops of short stretches.
 - **Puchaczów / Puhaczów:** the town was also spelled "Puhaczów" (the 1829
   record writes "Puhaczowie", "z Puhaczowa"). This is a period variant, not a
   scribal error: transcribe whichever form is written.
@@ -323,3 +331,4 @@ find to its table.
 | Pawel_Trzaskowski_1847 | pl | checked word by word; boxes set along each sloping line with tools/rebox.py and checked in the word gallery; Akt 90, Puchaczów; father Kajetan "Trzaskoski" (uncertain), mother Agnieszka "z Krzychowców"; witnesses Szymon "Majeskiego" and "Kaspra Gmucha" (both uncertain); godparents "Jakob Tokarski" (uncertain) and Maryanna "Krzychowcowa"; priest Piotr Dutkowski; not yet reviewed by the user |
 | Marianna_Grabowska_1833 | pl | checked word by word; boxes set along each sloping line with tools/rebox.py and checked in the word gallery; Akt 5, Puchaczów; father Walenty Grabowski, weaver; mother Agnieszka "z Ytembukowskich" (uncertain); witnesses Antoni "Ytembukowski" and Franciszek "Rudnicki" (both uncertain); godmother Elżbieta "Recińska" (uncertain); priest "X. F. Brzozowski" (uncertain), administrator; not yet reviewed by the user |
 | Walenty_Grabowski_1822 | pl | banns record (second banns, 3 Feb 1822, Puchaczów), checked word by word; boxes set along each sloping line with tools/rebox.py and checked in the word gallery; groom Walenty Grabowski, journeyman weaver, 21, parents Mikołaj and Katarzyna "z Żmurków"; bride Agnieszka "Kłembukowska" (second occurrence "Kłembukowskiego" still uncertain; = "Ytembukowskich" in 1833?), 19, parents Łukasz and Jadwiga "z Rychterowiczów" (uncertain); priest Tomasz Urbankiewicz; top fragment of the previous banns (bride from Nadrybie) transcribed as `prev`; not yet reviewed by the user |
+| Andrzej_Skorniewski_1816 | pl | banns record (second banns, 4 Feb 1816, Puchaczów, nr 8), checked word by word; boxes set along each line with tools/rebox.py and checked in the word gallery; groom Andrzej "Skorniowski", farmer, 24, parents Wojciech and "Maryanny" (r unclear) Skorniowski; bride Franciszka "Kwaśniowska" (letters "wa" corrected by the scribe), 17, parents Kasper and Tekla Kwaśniowski; "cztyry" written for cztery; priest Tomasz Urbankiewicz; not yet reviewed by the user |
