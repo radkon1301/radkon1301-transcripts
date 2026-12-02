@@ -406,7 +406,7 @@ window.TRANSCRIPTS["Pawel_Trzaskowski_1847"] = {
         132,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "nazwisko niepewne",
        "s": null
       },
@@ -545,7 +545,7 @@ window.TRANSCRIPTS["Pawel_Trzaskowski_1847"] = {
         190,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "nazwisko niepewne",
        "s": null
       },
@@ -624,19 +624,19 @@ window.TRANSCRIPTS["Pawel_Trzaskowski_1847"] = {
         128,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "3. litera „s” lub „c”",
        "s": null
       },
       {
-       "t": "Gmucha",
+       "t": "Żmurka",
        "b": [
         741,
         303,
         114,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "nazwisko niepewne",
        "s": null
       },
@@ -1358,7 +1358,7 @@ window.TRANSCRIPTS["Pawel_Trzaskowski_1847"] = {
         94,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "imię niepewne",
        "s": null
       },
@@ -1370,7 +1370,7 @@ window.TRANSCRIPTS["Pawel_Trzaskowski_1847"] = {
         118,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "nazwisko niepewne",
        "s": null
       },
