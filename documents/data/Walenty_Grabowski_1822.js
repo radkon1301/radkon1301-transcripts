@@ -1862,7 +1862,7 @@ window.TRANSCRIPTS["Walenty_Grabowski_1822"] = {
         365,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "Odczyt niepewny: wielka litera jak „K” w „Katarzyny”; druga litera „l”, „ł” albo „t”. W akcie z 1833 r. (Marianna Grabowska) odczytano „Ytembukowskich”.",
        "s": null
       },
