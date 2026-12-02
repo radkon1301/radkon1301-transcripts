@@ -34,7 +34,7 @@ window.TRANSCRIPTS["Franciszka_Krzychowiec_1844"] = {
   },
   {
    "k": "Świadkowie",
-   "v": "Maciej Grzesiuk (31 l.) i Józef Cyranczyk (42 l.; nazwisko niepewne), obaj mieszczanie zam. w Puchaczowie"
+   "v": "Maciej Grzesiuk (31 l.) i Józef Cyranczyk (42 l.), obaj mieszczanie zam. w Puchaczowie"
   },
   {
    "k": "Chrzest",
@@ -42,7 +42,7 @@ window.TRANSCRIPTS["Franciszka_Krzychowiec_1844"] = {
   },
   {
    "k": "Rodzice chrzestni",
-   "v": "Maciej Grzesiuk (ten sam co pierwszy świadek) i Maryanna Jędrzyczka (nazwisko niepewne)"
+   "v": "Maciej Grzesiuk (ten sam co pierwszy świadek) i Maryanna Jazdżyczka (żona lub córka Jazdżyka)"
   },
   {
    "k": "Podpisali",
@@ -57,8 +57,8 @@ window.TRANSCRIPTS["Franciszka_Krzychowiec_1844"] = {
   "Pismo jest bardzo podobne do aktu Andrzeja Tuszewskiego z 1842 r. (ten sam administrator, ks. Jakub Dutkowski, i prawdopodobnie ten sam pisarz): wąskie, pochylone, z dużymi zawijasami wchodzącymi w sąsiednie wiersze. Pisarz pisze łącznie m.in. „wMieście”, „ogodzinie”, „wobe-cności”, „ziego”, „wdniu”, „nieumieią”; w transkrypcji są to jeden wyraz ze spacją (jedna ramka).",
   "Podpis „Antoni Krzychowiec” na końcu aktu jest inną ręką (ojciec umiał pisać). W treści aktu nazwisko zapisano tak samo: „Krzychowiec”.",
   "Nazwisko pierwszego świadka (wiersz 4, „Grzesiuka”) i ojca chrzestnego (wiersz 10, „Grzesiuk”) to ta sama osoba („wyżey wspomniany Maciey”). Wcześniej błędnie odczytywano je jako „Gnewieka”/„Gnewiek”.",
-  "Nazwisko drugiego świadka odczytano „Cyranczyka” (mianownik Cyranczyk lub Cyrańczyk); litery po „Cy-” ściśnięte, odczyt niepewny.",
-  "Nazwisko matki chrzestnej odczytano „Jędrzyczka”; po „J” widać kształt podobny do „as” (zapewne „ę”), potem „d” z pętlą, „rzy”, „cz” z długim ogonkiem i „ka”. Odczyt niepewny.",
+  "Nazwisko drugiego świadka: „Cyranczyka” (mianownik Cyranczyk lub Cyrańczyk); litery po „Cy-” są ściśnięte, odczyt potwierdzony przy przeglądzie.",
+  "Nazwisko matki chrzestnej: „Jazdżyczka” (poprawione przy przeglądzie; pierwszy odczyt „Jędrzyczka” — kształt po „J” wzięto za „ę”). To forma żeńska od nazwiska Jazdżyk, które występuje w akcie Marianny Radko z 1839 r. (świadek i ojciec chrzestny Michał Jazdżyk).",
   "Nazwisko panieńskie matki jest podzielone między wiersze 7 i 8: „z Niewęgło-” / „skich”. Brak „w” (Niewęgło-skich zamiast Niewęgłowskich) przypomina zapis „Tuszeski” w akcie z 1842 r. Imię matki zapisano „Rozalij” (dawna forma dopełniacza).",
   "W wierszach 5–6 słowo „dziecię” podzielono „dzi-” / „cię”; „e” na końcu wiersza 5 albo zlało się z „z”, albo zostało pominięte.",
   "Pisownia oryginału: „Puhaczów”/„Puhaczowie” (dawna forma nazwy Puchaczów), „-ey” zamiast „-ej” („czwartey”, „żeńskiey”, „iedynastey”, „liczącey”, „dzisieyszym”, „wyżey”), „i” zamiast „j” („iego”, „ieden”, „umieią”, „Stawaiącemu”), „Maciey”, „Oyca”, „Jakób”, „Xiądz”, „obydwoch”, „Maryanna”. Imię dziecka wpisano większymi literami i podkreślono.",
@@ -646,8 +646,7 @@ window.TRANSCRIPTS["Franciszka_Krzychowiec_1844"] = {
         201,
         46
        ],
-       "u": false,
-       "n": "Odczyt niepewny: litery po „Cy-” ściśnięte",
+       "n": "Litery po „Cy-” ściśnięte; potwierdzone przy przeglądzie",
        "s": null
       },
       {
@@ -1451,8 +1450,7 @@ window.TRANSCRIPTS["Franciszka_Krzychowiec_1844"] = {
         191,
         46
        ],
-       "u": false,
-       "n": "Odczyt niepewny: po „J” kształt jak „as” (zapewne „ę”), potem d, rzy, cz, ka",
+       "n": "Poprawione przy przeglądzie (pierwszy odczyt „Jędrzyczka”); por. „Jazdżyk” w akcie z 1839 r.",
        "s": null
       }
      ]

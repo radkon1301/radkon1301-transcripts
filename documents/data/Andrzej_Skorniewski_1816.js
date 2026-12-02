@@ -22,7 +22,7 @@ window.TRANSCRIPTS["Andrzej_Skorniewski_1816"] = {
   },
   {
    "k": "Rodzice narzeczonego",
-   "v": "Wojciech („Woyciecha”) i Marianna („Maryanny”) Skorniowscy, mieszczanie, zam. w Puchaczowie"
+   "v": "Wojciech („Woyciecha”) i Marianna („Marjanny”) Skorniowscy, mieszczanie, zam. w Puchaczowie"
   },
   {
    "k": "Narzeczona",
@@ -42,10 +42,10 @@ window.TRANSCRIPTS["Andrzej_Skorniewski_1816"] = {
   "Rok jest zapisany słownie: „Roku Tysiącznego Osmsetnego Szesnastego” (1816). 4 lutego 1816 r. rzeczywiście wypadał w niedzielę. Pleban ks. Tomasz Urbankiewicz to ten sam kapłan co w aktach z 1818 i 1822 r.; pismo jest to samo co w zapowiedzi Walentego Grabowskiego (1822).",
   "To najpewniej rodzice Franciszka Skorniowskiego, urodzonego w 1829 r. (ojciec „Jędrzey” Skorniowski, matka Franciszka „z Kwaśniowskich”), i dziadkowie Piotra (1897). W akcie zgonu Franciszka z 1901 r. jego rodzice to Andrzej i Franciszka z Kwaśniewskich.",
   "„Andrzejem”: „rz” wygląda tu jak „n” (jak w „Trzeciego” w 1822 r.), a długa kreska przez to słowo to laska litery z wiersza wyżej. „Skorniowskiem”, „Skorniowskich” — pisownia aktu (por. „Skorniowski” w 1829 r.).",
-  "„cztyry” (wiersz 9): po „t” jest litera z laską w dół, jak „y”, więc pisarz napisał raczej „cztyry” niż „cztery”. Wiek narzeczonego: 24 lata, czyli urodzony ok. 1791–1792.",
-  "„Kwaśniowską” (wiersz 12): litery „wa” są pogrubione, zapewne poprawione przez pisarza (wygląda jak „Kawaś…”). Drugi raz nazwisko jest napisane wyraźnie: „Kwaśniowskich” (wiersz 13).",
-  "„Sprawuiący” (wiersz 3): po „-cy” jest zakręcony znak, zapewne ogonek „ą” przesunięty w prawo; w zapowiedzi z 1822 r. ten sam pisarz napisał „Sprawuiącym”. „przybitą” (wiersz 15): końcówka ma zawijas jak ogonek „ą” (w 1822 r. „przybita”).",
-  "Pisarz pisze „Puhaczowie”, „Puhaczowskiey” (dawny wariant nazwy Puchaczów), „Departamencie Lubelskiem”, „Woyciecha”, „Maryanny”, „iedney”, „Ktora”, „ogodzinie”, „poraz”, „zdrugiey”, „nadrzwiach” (łącznie). Długie kreski wypełniające koniec wierszy 2 i 16 pominięto. U dołu jest nagłówek następnego aktu („Zapowiedź 2ga do 3go Aktu.”) — nie jest transkrybowany. Czerwony prostokąt w prawym dolnym rogu to znacznik na kopii cyfrowej."
+  "„cztyry” (wiersz 9): pisarz napisał „cztyry” zamiast „cztery” (potwierdzone przy przeglądzie). Wiek narzeczonego: 24 lata, czyli urodzony ok. 1791–1792.",
+  "„Kwaśniowską” (wiersz 12): litery „wa” są pogrubione, poprawione przez pisarza (wygląda jak „Kawaś…”); odczyt potwierdzony przy przeglądzie. Drugi raz nazwisko jest napisane wyraźnie: „Kwaśniowskich” (wiersz 13).",
+  "„Sprawujący” (wiersz 3): po „-cy” jest zakręcony znak, ogonek „ą” przesunięty w prawo (w zapowiedzi z 1822 r. ten sam pisarz napisał „Sprawuiącym”). „przybitą” (wiersz 15): końcówka ma zawijas, ogonek „ą” (w 1822 r. „przybita”). Oba odczyty potwierdzone przy przeglądzie.",
+  "Pisarz pisze „Puhaczowie”, „Puhaczowskiey” (dawny wariant nazwy Puchaczów), „Departamencie Lubelskiem”, „Woyciecha”, „Marjanny” (imię matki narzeczonego; „r” zlane z „j”, odczyt potwierdzony przy przeglądzie), „iedney”, „Ktora”, „ogodzinie”, „poraz”, „zdrugiey”, „nadrzwiach” (łącznie). Długie kreski wypełniające koniec wierszy 2 i 16 pominięto. U dołu jest nagłówek następnego aktu („Zapowiedź 2ga do 3go Aktu.”) — nie jest transkrybowany. Czerwony prostokąt w prawym dolnym rogu to znacznik na kopii cyfrowej."
  ],
  "regions": [
   {
@@ -347,8 +347,7 @@ window.TRANSCRIPTS["Andrzej_Skorniewski_1816"] = {
         243,
         46
        ],
-       "u": false,
-       "n": "Po „-cy” zakręcony znak, zapewne ogonek „ą”; w 1822 r. „Sprawuiącym”",
+       "n": "Po „-cy” zakręcony znak: ogonek „ą”; potwierdzone przy przeglądzie",
        "s": null
       },
       {
@@ -935,8 +934,7 @@ window.TRANSCRIPTS["Andrzej_Skorniewski_1816"] = {
         129,
         46
        ],
-       "u": false,
-       "n": "Po „t” litera z laską w dół, jak „y” (= cztery)",
+       "n": "Pisarz napisał „cztyry” (= cztery); potwierdzone przy przeglądzie",
        "s": null
       },
       {
@@ -1012,8 +1010,7 @@ window.TRANSCRIPTS["Andrzej_Skorniewski_1816"] = {
         198,
         46
        ],
-       "u": false,
-       "n": "Litera „r” niewidoczna albo zlana z „y”: wygląda jak „Mayanny”",
+       "n": "„r” zlane z „j”; potwierdzone przy przeglądzie",
        "s": null
       },
       {
@@ -1192,8 +1189,7 @@ window.TRANSCRIPTS["Andrzej_Skorniewski_1816"] = {
         266,
         46
        ],
-       "u": false,
-       "n": "Litery „wa” pogrubione, zapewne poprawione przez pisarza",
+       "n": "Litery „wa” poprawione przez pisarza; potwierdzone przy przeglądzie",
        "s": null
       },
       {
@@ -1559,8 +1555,7 @@ window.TRANSCRIPTS["Andrzej_Skorniewski_1816"] = {
         196,
         46
        ],
-       "u": false,
-       "n": "Końcówka z zawijasem jak ogonek „ą”; w 1822 r. „przybita”",
+       "n": "Końcówka z zawijasem: ogonek „ą”; potwierdzone przy przeglądzie",
        "s": null
       },
       {

@@ -34,7 +34,7 @@ window.TRANSCRIPTS["Marianna_Radko_1839"] = {
   },
   {
    "k": "Świadkowie",
-   "v": "Michał Jazdzyk (nazwisko niepewne; 26 l.) i Tomasz Ratka (w akcie „Tomasza Ratki”; 25 l.), obaj rolnicy zam. w Nadrybiu"
+   "v": "Michał Jazdżyk (26 l.) i Tomasz Ratka (w akcie „Tomasza Ratki”; 25 l.), obaj rolnicy zam. w Nadrybiu"
   },
   {
    "k": "Chrzest",
@@ -42,7 +42,7 @@ window.TRANSCRIPTS["Marianna_Radko_1839"] = {
   },
   {
    "k": "Rodzice chrzestni",
-   "v": "Michał Jazdzyk (nazwisko niepewne; ten sam co pierwszy świadek) i Maryanna Dziurówna"
+   "v": "Michał Jazdżyk (ten sam co pierwszy świadek) i Maryanna Dziurówna"
   },
   {
    "k": "Podpisał",
@@ -51,8 +51,8 @@ window.TRANSCRIPTS["Marianna_Radko_1839"] = {
  ],
  "notes": [
   "Pismo jest wyraźne i staranne, linie prawie poziome. „z” wygląda jak „x” (np. „trzydzieści”, „przeczyta-”, „Chrzcie”), a „ł” ma długą kreskę przez wysoką pętlę (np. „Działo”, „Michał”, „Małżonki”).",
-  "Nazwisko świadka i ojca chrzestnego (wiersze 5 i 14) jest niepewne. Odczytano „Jazdzyka” / „Jazdzyk”: długa pochyła kreska z cienkim pociągnięciem w górę (najpewniej „J”), potem „a”, „z” w kształcie „x”, „d” z pętlą w górę i w lewo (jak w „Rodzicami”), „z”, „y”, „k”. Możliwe też, że pierwsze litery to „Sz” („Szazdzyk”) albo „Gw”. Prosimy o sprawdzenie, jeśli nazwisko jest znane w rodzinie.",
-  "W „pietnastego” (wiersz 1) nie widać ogonka pod „e”; przepisano tak, jak napisano.",
+  "Nazwisko świadka i ojca chrzestnego (wiersze 5 i 14): „Jazdżyka” / „Jazdżyk” (potwierdzone przy przeglądzie; pierwszy odczyt „Jazdzyk” oznaczony jako niepewny). Długa pochyła kreska z cienkim pociągnięciem w górę to „J”, potem „a”, „z” w kształcie „x”, „d” z pętlą w górę i w lewo (jak w „Rodzicami”), „ż”, „y”, „k”. W akcie Franciszki Krzychowiec z 1844 r. matka chrzestna to Maryanna „Jazdżyczka”.",
+  "W „pietnastego” (wiersz 1) nie ma ogonka pod „e”; przepisano tak, jak napisano (potwierdzone przy przeglądzie).",
   "„Swiętym”, „Swiadkom”, „Swiadko-wie” są napisane bez kreski nad „S”; nad „e” w „Chrzcie” stoi daszek. Przepisano bez zmian.",
   "Podpis księdza: przed nazwiskiem stoi „X:” (= Xiądz), a inicjał imienia „M” jest zrośnięty z „W” nazwiska. Na lewym marginesie skanu ten sam podpis kończy sąsiedni akt.",
   "Na skanie widać też fragmenty sąsiednich aktów (po lewej akt kończący się tym samym podpisem, na dole początek aktu nr 37); nie zostały przepisane. Szary napis w tle („Archiwum Państwowe w Lublinie”) to znak wodny archiwum."
@@ -188,8 +188,7 @@ window.TRANSCRIPTS["Marianna_Radko_1839"] = {
         197,
         27
        ],
-       "u": false,
-       "n": "Nie widać ogonka pod „e”: „pietnastego”, nie „piętnastego”",
+       "n": "Bez ogonka pod „e”: „pietnastego”, nie „piętnastego”; potwierdzone przy przeglądzie",
        "s": null
       },
       {
@@ -534,8 +533,7 @@ window.TRANSCRIPTS["Marianna_Radko_1839"] = {
         175,
         42
        ],
-       "u": false,
-       "n": "Nazwisko niepewne: „J” (lub „Sz”/„Gw”) – a – z – d – z – y – k – a",
+       "n": "potwierdzone przy przeglądzie",
        "s": null
       },
       {
@@ -1355,8 +1353,7 @@ window.TRANSCRIPTS["Marianna_Radko_1839"] = {
         165,
         42
        ],
-       "u": false,
-       "n": "Nazwisko niepewne, jak w wierszu 5",
+       "n": "potwierdzone przy przeglądzie",
        "s": null
       },
       {

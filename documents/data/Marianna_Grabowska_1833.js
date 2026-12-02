@@ -26,11 +26,11 @@ window.TRANSCRIPTS["Marianna_Grabowska_1833"] = {
   },
   {
    "k": "Matka",
-   "v": "Agnieszka z Ytembukowskich (nazwisko niepewne), 32 lata"
+   "v": "Agnieszka z Kłembukowskich, 32 lata"
   },
   {
    "k": "Świadkowie",
-   "v": "Antoni Ytembukowski (nazwisko niepewne), 33 lata; Franciszek Rudnicki (nazwisko niepewne), 26 lat; obaj wyrobnicy zam. w Puchaczowie"
+   "v": "Antoni Kłembukowski, 33 lata; Franciszek Rudnicki (nazwisko niepewne), 26 lat; obaj wyrobnicy zam. w Puchaczowie"
   },
   {
    "k": "Chrzest",
@@ -38,21 +38,21 @@ window.TRANSCRIPTS["Marianna_Grabowska_1833"] = {
   },
   {
    "k": "Rodzice chrzestni",
-   "v": "Antoni Ytembukowski (świadek) i Elżbieta Recińska (nazwisko niepewne)"
+   "v": "Antoni Kłembukowski (świadek) i Elżbieta Rucińska"
   },
   {
    "k": "Podpisał",
-   "v": "ks. F. Brzozowski (nazwisko niepewne), administrator; ojciec i świadkowie pisać nie umieli"
+   "v": "ks. F. Brzozowski (zapewne Franciszek Brzozowski, który podpisał akt z 1829 r.), administrator; ojciec i świadkowie pisać nie umieli"
   }
  ],
  "notes": [
   "Pisarz pisze „Puhaczowie” (dawny wariant nazwy Puchaczów), „Osmset”, „Ociec” (ojciec), „Żeńskiey”, „Dziesiątey”, „dzisieyszym”, „wyżey”, „y” (i). „mającey” i „nieumieją” zapisano przez „j” z wyraźnym ogonkiem pod linią.",
-  "Nazwisko matki i świadka/ojca chrzestnego Antoniego czytane jako „Ytembukowski” („z Ytembukowskich”, „Ytembukowskiego”, „Ytembukow-ski”). Pierwsza duża litera wygląda jak „Y” (we wszystkich trzech miejscach podobnie); może to być inna forma „Z” lub „S”, a samo nazwisko to być może Stębukowski/Ztembukowski. Po niej wyraźnie „t” z poprzeczką, potem „embuk…”. W wierszach 6 i 12 przed „wsk-” litera może być „a” („-kawskiego”), w wierszu 16 jest wyraźne „o”. Do potwierdzenia przez kogoś, kto zna rodziny z Puchaczowa.",
+  "Nazwisko matki i świadka/ojca chrzestnego Antoniego: „Kłembukowski” („z Kłembukowskich”, „Kłembukowskiego”, „Kłembukow-ski”), potwierdzone przy przeglądzie. Pierwsza duża litera wygląda jak „Y”, dlatego najpierw odczytano „Ytembukowski”; to „K” z „ł”, jak w zapowiedzi Walentego Grabowskiego i Agnieszki Kłembukowskiej z 1822 r.",
   "Świadek Franciszek: nazwisko czytane „Rudnickiego” (D.lp.). Wyraźne „R”, „u”, pętlowe „d”, potem litera podobna do „o” z kropką (może „n”) i „-ickiego”. Niepewne.",
-  "Matka chrzestna: „Elżbieta Recińska” — po „R” są trzy małe litery („ece” lub „uc”), potem „ińska”; może Rucińska. Niepewne.",
+  "Matka chrzestna: „Elżbieta Rucińska” (poprawione przy przeglądzie; pierwszy odczyt „Recińska” — po „R” trzy małe litery wzięto za „ece”).",
   "Słowo na końcu wiersza 1 wygląda jak „Dwudziate-”: „es” w „Dwudzieste-go” jest ściśnięte w jedną literę podobną do „a”. Data 24 stycznia jest pewna („dwudziestego trzeciego Stycznia” jako dzień urodzenia, dzień wcześniej).",
-  "Podpis: „X. F. Brzozowski Administrator” — „X.” = Ksiądz, „F.” to inicjał imienia (nierozwinięty). W nazwisku „z” pisane jak „r” („Brzarowski”), więc odczyt „Brzozowski” jest prawdopodobny, ale niepewny.",
-  "Ojciec Walenty Grabowski to zapewne ten sam Walenty Grabowski, którego akt ślubu z 1841 r. jest wśród nowych skanów. Marianna Grabowska urodzona w 1833 r. to możliwie żona Franciszka Skurniewskiego („Маріянны” z Grabowskich) z aktu zgonu z 1901 r. — to tylko przypuszczenie, do sprawdzenia.",
+  "Podpis: „X. F. Brzozowski Administrator” — „X.” = Ksiądz, „F.” to inicjał imienia (zapewne Franciszek: akt z 1829 r. podpisał „X. Franciszek Brzozowski Ad-ministrator”). W nazwisku „z” pisane jak „r” („Brzarowski”); odczyt „Brzozowski” potwierdzony przy przeglądzie.",
+  "Ojciec Walenty Grabowski i matka Agnieszka z Kłembukowskich to ta sama para co w zapowiedzi przedślubnej z 1822 r. (Walenty_Grabowski_1822). Marianna Grabowska urodzona w 1833 r. to możliwie żona Franciszka Skurniewskiego („Маріянны” z Grabowskich) z aktu zgonu z 1901 r. — to tylko przypuszczenie, do sprawdzenia.",
   "U dołu skanu widać początek następnego aktu (nie transkrybowany)."
  ],
  "regions": [
@@ -589,8 +589,7 @@ window.TRANSCRIPTS["Marianna_Grabowska_1833"] = {
         406,
         46
        ],
-       "u": false,
-       "n": "nazwisko niepewne: pierwsza litera wygląda jak „Y” (może Z lub S); przed „wskiego” może być „a”",
+       "n": "Wielka litera wygląda jak „Y”, ale to „K” (por. zapowiedź z 1822 r.); potwierdzone przy przeglądzie",
        "s": null
       },
       {
@@ -1075,8 +1074,7 @@ window.TRANSCRIPTS["Marianna_Grabowska_1833"] = {
         321,
         46
        ],
-       "u": false,
-       "n": "nazwisko niepewne, jak u świadka Antoniego",
+       "n": "potwierdzone przy przeglądzie",
        "s": null
       },
       {
@@ -1435,8 +1433,7 @@ window.TRANSCRIPTS["Marianna_Grabowska_1833"] = {
         272,
         46
        ],
-       "u": false,
-       "n": "nazwisko niepewne",
+       "n": "potwierdzone przy przeglądzie",
        "s": null,
        "g": 6
       }
@@ -1490,8 +1487,7 @@ window.TRANSCRIPTS["Marianna_Grabowska_1833"] = {
         232,
         46
        ],
-       "u": false,
-       "n": "nazwisko niepewne: po „R” trzy małe litery („ece”/„uc”), potem „ińska”; może Rucińska",
+       "n": "Poprawione przy przeglądzie (pierwszy odczyt „Recińska”)",
        "s": null
       },
       {
@@ -1737,8 +1733,7 @@ window.TRANSCRIPTS["Marianna_Grabowska_1833"] = {
         359,
         46
        ],
-       "u": false,
-       "n": "nazwisko niepewne; „z” pisane jak „r” („Brzarowski”)",
+       "n": "„z” pisane jak „r” („Brzarowski”); potwierdzone przy przeglądzie",
        "s": null
       },
       {

@@ -19,6 +19,11 @@ Each one came from reading what the record *should* say, not what is written:
 | 1852 | `Grut`, `Broszewska` (godparents) | `Grot`, `Brzoskoska` | corrected by the user on review; the `sz` rule from `Tuszeskich` was applied to a word where the pair is `sk` |
 | 1866 | `Krzychowów` (mother's maiden name) | `Krzychowców` (= née Krzychowiec) | corrected by the user on review; the unclear middle was guessed |
 | 1818 | `pędziesiąt` | `piędziesiąt` | corrected by the user on review; the `i` was missed |
+| 1833 | `Ytembukowski`, `z Ytembukowskich` | `Kłembukowski`, `z Kłembukowskich` | corrected by the user on review; this hand's capital `K` looks like `Y` and `ł` like a crossed `t`. The same couple's 1822 banns, in another hand, settle it |
+| 1833 | `Recińska` (godmother) | `Rucińska` | corrected by the user on review; three small letters after `R` were taken for `ece` |
+| 1844 | `Jędrzyczka` (godmother) | `Jazdżyczka` | corrected by the user on review; the shape after `J` was explained as `ę`. The surname Jazdżyk appears in 1839 |
+| 1847 | `Gmucha` (witness) | `Żmurka` | corrected by the user on review; the loop above the line is the `Ż`, and `-rka` was read as `-cha` |
+| 1816 | `Maryanny` | `Marjanny` | corrected by the user on review; the `r` merges with the `j` |
 
 Names, numbers and archaic spellings are where errors cluster. The formula
 helps with the rest of the text, but it can't tell you a name.
@@ -95,19 +100,19 @@ Salomea, Konstancja, Wiktoria, Apolonia.
 Surnames from this area seen so far: Skorniewski/Skorniowski, Tuszewski/Tuszeski,
 Giej, Abramowicz, Cichocki, Kozłowski, Bartnicki, Kwaśniowski, Brzozowski,
 Ukalski, Madecki, Mazurkiewicz(owa), Kowalczyk, Dutkowski (priest, 1842 and 1844),
-Krzychowiec, Niewęgłowski, Grzesiuk, Cyranczyk (uncertain),
+Krzychowiec, Niewęgłowski, Grzesiuk, Cyranczyk, Jazdżyczka (1844),
 Zakaszewski ("Zakaszeski", 1852), Dworak, Mieśtal/Mistal (uncertain), Grot,
 Brzoskoska, Jasczuk and Trzaskowski (1822; "Trzaskowskiego" first misread "Traszkowskiego"),
 Skurniewski (1897, Russian "Скурневскій", Latin "Skurniowski"), Trzaskowski (1897, "Тржасковскій"), Grabowska, Zakaszewska (1897, "Закашевская"), Kwaśniewska (1901, "Квасьневская"; 1829 "z Kwaśniowskich"), Łukasz Skurniewski (1901, "Лукашъ").
-Radko, Skoczylas ("z Skoczylasów"), Ratka ("Tomasza Ratki"), Dziurówna, Jazdzyk (uncertain) — 1839, Nadrybie.
-Trzaskowski ("Trzaskoski", 1847), Krzychowcowa (1847, wife of a Krzychowiec), Majeski (= Majewski?), Gmucha and Tokarski (1847, all three uncertain).
-Grabowski (Walenty, weaver, 1833), Ytembukowski ("z Ytembukowskich", 1833; first letter `Y`-like, uncertain), Rudnicki and Recińska (1833, both uncertain).
-Skorniowski (Andrzej, son of Wojciech and Maryanna, 1816 banns), Kwaśniowski (Franciszka, daughter of Kasper and Tekla, 1816).
-Klembukowski ("Klembukowska", 1822 banns; capital = `K` of `Katarzyny`, so probably the same name as 1833 "Ytembukowski"; second letter `l`/`ł`/`t` uncertain), Zmurek ("z Zmurków"), Rychterowicz ("z Rychterowiczów"), Kaniuka and Jędruszak (1822, all uncertain).
+Radko, Skoczylas ("z Skoczylasów"), Ratka ("Tomasza Ratki"), Dziurówna, Jazdżyk — 1839, Nadrybie.
+Trzaskowski ("Trzaskoski", 1847), Krzychowcowa (1847, wife of a Krzychowiec), Majeski (= Majewski?), Żmurek ("Kaspra Żmurka", first misread "Gmucha") and Tokarski (1847).
+Grabowski (Walenty, weaver, 1833), Kłembukowski ("z Kłembukowskich", 1833; capital `K` written like `Y`, first misread "Ytembukowski"), Rudnicki (uncertain) and Rucińska (1833).
+Skorniowski (Andrzej, son of Wojciech and Marianna ("Marjanny"), 1816 banns), Kwaśniowski (Franciszka, daughter of Kasper and Tekla, 1816).
+Kłembukowski ("Kłembukowska", 1822 banns; capital = `K` of `Katarzyny`; the same family as 1833), Żmurek ("z Żmurków"), and, uncertain: Rychterowicz ("z Rychterowiczów"), Kaniuka and Jędruszak (1822).
 Priests: Tomasz Urbankiewicz (1816, 1818, 1822), Jakub Dutkowski (1842, 1844), Piotr Dutkowski (1852),
 Antoni Ostrowski (1897, 1901, administrator of Puchaczów parish).
 M. Wrześniewski (1839, administrator of Puchaczów parish; signs "X: MWrzesniewski").
-F. Brzozowski (1833, administrator of Puchaczów parish; signs "X. F. Brzozowski", surname uncertain).
+F. Brzozowski (1833, administrator of Puchaczów parish; signs "X. F. Brzozowski"; = Franciszek Brzozowski of 1829).
 
 ## Older records (1700s and earlier): Latin parish books
 

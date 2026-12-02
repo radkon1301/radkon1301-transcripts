@@ -26,7 +26,7 @@ window.TRANSCRIPTS["Pawel_Trzaskowski_1847"] = {
   },
   {
    "k": "Ojciec",
-   "v": "Kajetan Trzaskowski (w akcie „Trzaskoski”, odczyt niepewny), mieszczanin, 30 lat, zam. w Puchaczowie"
+   "v": "Kajetan Trzaskowski (w akcie „Trzaskoski”), mieszczanin, 30 lat, zam. w Puchaczowie"
   },
   {
    "k": "Matka",
@@ -34,7 +34,7 @@ window.TRANSCRIPTS["Pawel_Trzaskowski_1847"] = {
   },
   {
    "k": "Świadkowie",
-   "v": "Szymon Majeski (zapewne = Majewski; 65 l.; nazwisko niepewne) i Kasper (w akcie „Kaspra”) Gmucha (45 l.; nazwisko niepewne), obaj mieszczanie zam. w Puchaczowie"
+   "v": "Szymon Majeski (zapewne = Majewski; 65 l.) i Kasper (w akcie „Kaspra”) Żmurek (w akcie „Żmurka”; 45 l.), obaj mieszczanie zam. w Puchaczowie"
   },
   {
    "k": "Chrzest",
@@ -42,7 +42,7 @@ window.TRANSCRIPTS["Pawel_Trzaskowski_1847"] = {
   },
   {
    "k": "Rodzice chrzestni",
-   "v": "Jakub (w akcie „Jakob”, odczyt niepewny) Tokarski (nazwisko niepewne) i Maryanna Krzychowcowa (żona Krzychowca)"
+   "v": "Jakub (w akcie „Jakob”) Tokarski i Maryanna Krzychowcowa (żona Krzychowca)"
   },
   {
    "k": "Podpisał",
@@ -50,15 +50,15 @@ window.TRANSCRIPTS["Pawel_Trzaskowski_1847"] = {
   },
   {
    "k": "Rodzina",
-   "v": "Matka „z Krzychowców” i matka chrzestna „Krzychowcowa” to zapewne ta sama rodzina co w akcie Franciszki Krzychowiec z 1844 r. (ojciec Antoni Krzychowiec, mieszczanin z Puchaczowa) i matka „z Krzychowców” w akcie Jana Tuszewskiego z 1866 r. Nazwisko Trzaskowski występuje też w aktach z 1822 r. (świadek) i 1897 r. (panna młoda Franciszka Trzaskowska). Ten akt tych powiązań nie potwierdza."
+   "v": "Matka „z Krzychowców” i matka chrzestna „Krzychowcowa” to zapewne ta sama rodzina co w akcie Franciszki Krzychowiec z 1844 r. (ojciec Antoni Krzychowiec, mieszczanin z Puchaczowa) i matka „z Krzychowców” w akcie Jana Tuszewskiego z 1866 r. Nazwisko Trzaskowski występuje też w aktach z 1822 r. (świadek) i 1897 r. (panna młoda Franciszka Trzaskowska). Nazwisko Żmurek (świadek Kasper) występuje w zapowiedzi Walentego Grabowskiego z 1822 r. (matka narzeczonego Katarzyna „z Żmurków”). Ten akt tych powiązań nie potwierdza."
   }
  ],
  "notes": [
   "Pismo jest bardzo podobne do aktów z 1842, 1844 i 1852 r. (ten sam krąg: administrator ks. Dutkowski): wąskie, pochylone, z dużymi zawijasami wchodzącymi w sąsiednie wiersze; wiersze opadają w prawo o ok. 15–20 px. Pisarz pisze łącznie m.in. „wMieście”, „ogodzinie”, „wobecności”, „zrana”, „wpołudnie”, „ziego”, „wdniu”, „nieumieią”; w transkrypcji są to jeden wyraz ze spacją (jedna ramka).",
-  "Nazwisko ojca odczytano „Trzaskoski” (= Trzaskowski). Po „T” litery są ściśnięte: widać „r”, krótką kreskę, potem długie „ſ”, „k”, „o”, „ſ”, „ki”. Brak „w” przypomina zapisy tego pisarza „Tuszeski” i „Zakaszeski”. Odczyt niepewny; nazwisko w nagłówku pliku przyjęto w formie Trzaskowski.",
-  "Nazwisko pierwszego świadka odczytano „Majeskiego” (mianownik Majeski, zapewne = Majewski, jak „Tuszeski” = Tuszewski). Po „Maj” litery są ściśnięte (e, s?, k), potem „iego”. Odczyt niepewny.",
-  "Drugi świadek: imię „Kaspra” (trzecia litera „s” albo „c”: Kaspra/Kacpra, czyli Kasper/Kacper). Nazwisko „Gmucha”: pierwsza litera to pętla nad wierszem schodząca do linii (możliwe G, C albo S), dalej wyraźnie „mucha”. Odczyt niepewny.",
-  "Ojciec chrzestny: imię odczytano „Jakob” (J, a, k, o, b; kreski nad „o” nie widać, w akcie z 1844 r. pisarz pisze „Jakób”). Nazwisko „Tokarski”: „T” takie samo jak w „Trzaskoski”, potem „oka”, „r” zlane z długim „ſ”, „ki”. Odczyt niepewny.",
+  "Nazwisko ojca: „Trzaskoski” (= Trzaskowski; potwierdzone przy przeglądzie). Po „T” litery są ściśnięte: „r”, krótka kreska, potem długie „ſ”, „k”, „o”, „ſ”, „ki”. Brak „w” przypomina zapisy tego pisarza „Tuszeski” i „Zakaszeski”. Nazwisko w nagłówku pliku przyjęto w formie Trzaskowski.",
+  "Nazwisko pierwszego świadka: „Majeskiego” (mianownik Majeski, zapewne = Majewski, jak „Tuszeski” = Tuszewski); potwierdzone przy przeglądzie.",
+  "Drugi świadek: „Kaspra Żmurka” (Kasper Żmurek), potwierdzone przy przeglądzie. Pierwszy odczyt nazwiska, „Gmucha”, był błędny: pętla nad wierszem to „Ż”, a końcówka to „-rka”, nie „-cha”. Nazwisko Żmurek występuje też w zapowiedzi z 1822 r. („z Żmurków”).",
+  "Ojciec chrzestny: „Jakob Tokarski” (potwierdzone przy przeglądzie; kreski nad „o” w „Jakob” nie widać, w akcie z 1844 r. pisarz pisze „Jakób”). „T” w „Tokarski” jest takie samo jak w „Trzaskoski”.",
   "Matka chrzestna „Maryanna Krzychowcowa”: „K” wygląda jak „V” z pętlą (tak jak w akcie z 1842 r.), tak samo jak w nazwisku panieńskim matki „z Krzychowców” (wiersz 9), więc oba odczyty się potwierdzają.",
   "W tym piśmie „roku” wygląda jak „wlu” („r” podobne do „w”), w wierszach 2 i 8 tak samo. W wierszu 8 „ziego” („z iego”): „z” wygląda jak „la”.",
   "Pisownia oryginału: „Puhaczów”/„Puhaczowie” (dawna forma nazwy Puchaczów), „-ey” zamiast „-ej” („dziewiątey”, „dwunastey”, „męzkiey”, „liczącey”, „dzisieyszym”), „i” zamiast „j” („iego”, „stawaiącemu”, „nieumieią”), „męzkiey”, „obydwoch”, „Maryanna”, „Xiądz”. Imię dziecka „Paweł” wpisano większymi literami i podkreślono.",
@@ -406,8 +406,7 @@ window.TRANSCRIPTS["Pawel_Trzaskowski_1847"] = {
         132,
         46
        ],
-       "u": false,
-       "n": "nazwisko niepewne",
+       "n": "potwierdzone przy przeglądzie",
        "s": null
       },
       {
@@ -545,8 +544,7 @@ window.TRANSCRIPTS["Pawel_Trzaskowski_1847"] = {
         190,
         46
        ],
-       "u": false,
-       "n": "nazwisko niepewne",
+       "n": "potwierdzone przy przeglądzie (= Majewski?)",
        "s": null
       },
       {
@@ -624,8 +622,7 @@ window.TRANSCRIPTS["Pawel_Trzaskowski_1847"] = {
         128,
         46
        ],
-       "u": false,
-       "n": "3. litera „s” lub „c”",
+       "n": "3. litera „s”; potwierdzone przy przeglądzie",
        "s": null
       },
       {
@@ -636,8 +633,7 @@ window.TRANSCRIPTS["Pawel_Trzaskowski_1847"] = {
         114,
         46
        ],
-       "u": false,
-       "n": "nazwisko niepewne",
+       "n": "Poprawione przy przeglądzie (pierwszy odczyt „Gmucha”)",
        "s": null
       },
       {
@@ -1358,8 +1354,7 @@ window.TRANSCRIPTS["Pawel_Trzaskowski_1847"] = {
         94,
         46
        ],
-       "u": false,
-       "n": "imię niepewne",
+       "n": "potwierdzone przy przeglądzie",
        "s": null
       },
       {
@@ -1370,8 +1365,7 @@ window.TRANSCRIPTS["Pawel_Trzaskowski_1847"] = {
         118,
         46
        ],
-       "u": false,
-       "n": "nazwisko niepewne",
+       "n": "potwierdzone przy przeglądzie",
        "s": null
       },
       {

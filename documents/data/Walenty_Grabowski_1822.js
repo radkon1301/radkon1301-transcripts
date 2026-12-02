@@ -41,8 +41,8 @@ window.TRANSCRIPTS["Walenty_Grabowski_1822"] = {
   "To nie jest sam akt ślubu, tylko akt drugiej zapowiedzi (ogłoszenia zamiaru zawarcia małżeństwa). Nagłówek „Zap. 2ga. do. 13go.” to zapewne „Zapowiedź druga do [aktu małżeństwa nr] 13”, czyli ślub odnotowano potem jako akt nr 13 z 1822 r. — to tylko domysł.",
   "Rok jest zapisany słownie: „Roku Tysiącznego Osmsetnego Dwudziestego Drugiego” (1822), a nie 1841, jak w nazwie pliku. 3 lutego 1822 r. rzeczywiście wypadał w niedzielę, a ks. Tomasz Urbankiewicz był plebanem w Puchaczowie także w latach 1818 i 1822 (akty Józefa i Antoniny Tuszewskich).",
   "„Trzeciego” (wiersz 2): „rz” po „T” wygląda tu jak „n”, tak samo jak w „Trzydzieści” w akcie Antoniny Tuszewskiej z 1822 r. (ten sam pleban).",
-  "Nazwisko narzeczonej odczytano jako „Kłembukowska” (dwa razy: „Kłembukowską” i „Kłembukowskiego”). Wielka litera ma tu dokładnie ten sam kształt co „K” w „Katarzyny”. Druga litera to wysoka kreska bez pętli; przy pierwszym wystąpieniu biegnie nad nią długa cienka kreska pozioma (kreska „ł”). Drugie wystąpienie („Kłembukowskiego”) pozostaje oznaczone jako niepewne.",
-  "To najpewniej ta sama para co w akcie urodzenia Marianny Grabowskiej z 1833 r. (Marianna_Grabowska_1833): ojciec Walenty Grabowski, tkacz, matka Agnieszka, tam odczytana „z Ytembukowskich”. Inny pisarz, ale ta sama końcówka „-embukowsk-”; litera odczytana tam jako „Y” może być takim samym „K” jak tutaj.",
+  "Nazwisko narzeczonej: „Kłembukowska” (dwa razy: „Kłembukowską” i „Kłembukowskiego”), potwierdzone przy przeglądzie. Wielka litera ma tu dokładnie ten sam kształt co „K” w „Katarzyny”. Druga litera to wysoka kreska bez pętli; przy pierwszym wystąpieniu biegnie nad nią długa cienka kreska pozioma (kreska „ł”).",
+  "To ta sama para co w akcie urodzenia Marianny Grabowskiej z 1833 r. (Marianna_Grabowska_1833): ojciec Walenty Grabowski, tkacz, matka Agnieszka „z Kłembukowskich” (tam najpierw błędnie odczytana „Ytembukowskich”: inny pisarz, którego „K” wygląda jak „Y”).",
   "Nazwisko panieńskie matki narzeczonej „z Rychterowiczów” jest niepewne: po „Rych” jest długa, gruba kreska (tu „t”, ale może to być długie „ſ”), a pierwsza litera może być „R” albo „P”.",
   "„Sprawuiącym” (wiersz 3): końcówka niewyraźna, może też być „Sprawuiącymi”. „Parafy” = parafii (dawna pisownia).",
   "Pisarz pisze „Puhaczowie”, „Puhaczowskiey” (dawny wariant nazwy Puchaczów), „Woiewodztwie”, „ieden”, „iedney”, „ktora”, „ogodzinie”, „poraz”, „nadrzwiach” (łącznie). Długie kreski wypełniające koniec wierszy 2 i 17 pominięto.",
@@ -1761,8 +1761,7 @@ window.TRANSCRIPTS["Walenty_Grabowski_1822"] = {
         358,
         46
        ],
-       "u": false,
-       "n": "Wielka litera jak „K” w „Katarzyny”; nad drugą literą długa kreska „ł”. W akcie z 1833 r. (Marianna Grabowska) odczytano „Ytembukowskich”.",
+       "n": "Wielka litera jak „K” w „Katarzyny”; nad drugą literą długa kreska „ł”. To samo nazwisko co w akcie z 1833 r. (Marianna Grabowska).",
        "s": null
       },
       {
@@ -1862,8 +1861,7 @@ window.TRANSCRIPTS["Walenty_Grabowski_1822"] = {
         365,
         46
        ],
-       "u": false,
-       "n": "Odczyt niepewny: wielka litera jak „K” w „Katarzyny”; druga litera „l”, „ł” albo „t”. W akcie z 1833 r. (Marianna Grabowska) odczytano „Ytembukowskich”.",
+       "n": "Wielka litera jak „K” w „Katarzyny”; potwierdzone przy przeglądzie",
        "s": null
       },
       {
