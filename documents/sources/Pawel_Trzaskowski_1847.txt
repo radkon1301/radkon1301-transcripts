@@ -1,0 +1,47 @@
+# Source transcription file (see CLAUDE.md, "Source format").
+# Used ONCE to create documents/data/<id>.js with tools/build_document.py.
+# After that, the .js data file is the source of truth (the website edits it).
+
+@id Pawel_Trzaskowski_1847
+@title Paweł Trzaskowski — akt urodzenia nr 90 (1847)
+@image documents/images/Pawel_Trzaskowski_1847.jpeg
+@original 3 Paweł Trzaskowski1847.png
+@language pl
+@script Polish cursive (Latin script), 1840s orthography
+@script_pl polskie pismo odręczne (alfabet łaciński), pisownia z lat 40. XIX w.
+
+@region margin | Margines | x=270-445
+@line y=91
+Akt 90.
+@line y=136
+Miasto Puhaczów
+
+@region body | Treść aktu | x=445-1445
+@line y=150
+Działo się w~Mieście Puhaczowie dnia osiemnastego Miesiąca Paździer-
+@line y=199
+nika Tysiąc Ośmset czterdziestego siódmego roku o~godzinie dziewiątey z~rana.
+@line y=246
+Stawił się Kajetan Trzaskoski{?nazwisko niepewne} lat trzydzieści liczący Mieszczanin w~Mieście Pu-
+@line y=292
+haczowie zamieszkały w~obecności Szymona Majeskiego{?nazwisko niepewne} lat sześćdzie-
+@line y=342
+siąt pięć i Kaspra{?3. litera „s” lub „c”} Gmucha{?nazwisko niepewne} lat czterdzieści pięć liczących obydwoch Mie-
+@line y=381
+szczan w~Mieście Puhaczowie zamieszkałych i okazał Nam dziecię płci
+@line y=430
+męzkiey urodzone w~Mieście Puhaczowie dnia piętnastego bieżącego
+@line y=482
+miesiąca i roku o~godzinie dwunastey w~południe z~iego małżonki Agnie-
+@line y=532
+szki z Krzychowców lat trzydzieści liczącey. Dziecięciu temu na Chrzcie świę-
+@line y=579
+tym odbytym w~dniu dzisieyszym nadane zostało Imię Paweł a Rodzica-
+@line y=625
+mi iego Chrzestnymi byli Jakob{?imię niepewne} Tokarski{?nazwisko niepewne} i Maryanna Krzychowcowa —
+@line y=674
+Akt ten stawaiącemu i świadkom przeczytany przez Nas podpisany gdyż
+@line y=720
+stawaiący i świadkowie pisać nieumieią — Xiądz Piotr Dutkowski Ad-
+@line y=767
+ministrator —

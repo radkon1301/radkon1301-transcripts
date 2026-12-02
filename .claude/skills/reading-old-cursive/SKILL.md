@@ -100,6 +100,7 @@ Zakaszewski ("Zakaszeski", 1852), Dworak, Mieśtal/Mistal (uncertain), Grot,
 Brzoskoska, Jasczuk and Trzaskowski (1822; "Trzaskowskiego" first misread "Traszkowskiego"),
 Skurniewski (1897, Russian "Скурневскій", Latin "Skurniowski"), Trzaskowski (1897, "Тржасковскій"), Grabowska, Zakaszewska (1897, "Закашевская"), Kwaśniewska (1901, "Квасьневская"; 1829 "z Kwaśniowskich"), Łukasz Skurniewski (1901, "Лукашъ").
 Radko, Skoczylas ("z Skoczylasów"), Ratka ("Tomasza Ratki"), Dziurówna, Jazdzyk (uncertain) — 1839, Nadrybie.
+Trzaskowski ("Trzaskoski", 1847), Krzychowcowa (1847, wife of a Krzychowiec), Majeski (= Majewski?), Gmucha and Tokarski (1847, all three uncertain).
 Priests: Tomasz Urbankiewicz (1818, 1822), Jakub Dutkowski (1842, 1844), Piotr Dutkowski (1852),
 Antoni Ostrowski (1897, 1901, administrator of Puchaczów parish).
 M. Wrześniewski (1839, administrator of Puchaczów parish; signs "X: MWrzesniewski").

@@ -256,6 +256,12 @@ find to its table.
   witness/godfather's surname, read `Jazdzyk`, is uncertain: it starts with a long slanting
   stroke (`J`, or `Sz`). The scan is a PNG with an archive watermark; it was saved as JPEG.
   Boxes were set by pixel from ruler crops, with each line's slope from `tools/rebox.py`.
+- **Polish cursive (Paweł 1847):** Akt 90, Puchaczów, the hand of 1842/1844/1852 (priest Piotr
+  Dutkowski); lines ~47 px apart, falling ~15–20 px to the right. `tools/rebox.py` tiles worked,
+  with a few word edges set by pixel from ruler crops. `r` looks like `w` (`roku` reads like
+  "wlu"); the scribe drops the `w` of -owski (`Trzaskoski`, `Majeskiego`). The `K` of
+  `Krzychowców`/`Krzychowcowa` is the V-like `K` of 1842. The red rectangle on the scan is a
+  marker on the digital copy, not part of the record. The scan is a PNG; it was saved as JPEG.
 - **Puchaczów / Puhaczów:** the town was also spelled "Puhaczów" (the 1829
   record writes "Puhaczowie", "z Puhaczowa"). This is a period variant, not a
   scribal error: transcribe whichever form is written.
@@ -283,3 +289,4 @@ find to its table.
 | Piotr_Skorniewski_1897 | ru | marriage record (Akt 1, Puchaczów), checked word by word; boxes set with tools/rebox.py and checked in the word gallery; Polish translation done; record spells "Скурневскій" / "Skurniowskim" (Latin form uncertain); bride Franciszka Trzaskowska, her mother "z Zakaszewskich"; "заключено" (for заключенъ) uncertain; priest Antoni Ostrowski; not yet reviewed by the user |
 | Franciszek_Skorniewski_1901 | ru | death record (Akt 80, Puchaczów), checked word by word; boxes checked in the word gallery; Polish translation done; record spells "Скурневскій" / "Skórniewski"; wife "Маріянны" née Grabowska, parents "Андржей" and Franciszka née "Квасьневская"; declarants Piotr (27) and Łukasz (33) Skurniewski; priest Antoni Ostrowski; not yet reviewed by the user |
 | Marianna_Radko_1839 | pl | checked word by word; boxes set along each sloping line and checked in the word gallery; Akt 36, Puchaczów; born in Nadrybie; father Stanisław Radko, mother Małgorzata "z Skoczylasów"; witness Tomasz "Ratki" (Ratka); witness/godfather "Jazdzyk" uncertain; godmother Maryanna "Dziurówna"; priest M. Wrześniewski; "pietnastego" written without ogonek; not yet reviewed by the user |
+| Pawel_Trzaskowski_1847 | pl | checked word by word; boxes set along each sloping line with tools/rebox.py and checked in the word gallery; Akt 90, Puchaczów; father Kajetan "Trzaskoski" (uncertain), mother Agnieszka "z Krzychowców"; witnesses Szymon "Majeskiego" and "Kaspra Gmucha" (both uncertain); godparents "Jakob Tokarski" (uncertain) and Maryanna "Krzychowcowa"; priest Piotr Dutkowski; not yet reviewed by the user |

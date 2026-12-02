@@ -79,6 +79,13 @@ window.MANIFEST = [
   "data": "documents/data/Marianna_Zakaszewska_1852.js"
  },
  {
+  "id": "Pawel_Trzaskowski_1847",
+  "title": "Paweł Trzaskowski — akt urodzenia nr 90 (1847)",
+  "language": "pl",
+  "image": "documents/images/Pawel_Trzaskowski_1847.jpeg",
+  "data": "documents/data/Pawel_Trzaskowski_1847.js"
+ },
+ {
   "id": "Piotr_Skorniewski_1897",
   "title": "Piotr Skorniewski i Franciszka Trzaskowska — akt małżeństwa nr 1 (1897)",
   "language": "ru",
