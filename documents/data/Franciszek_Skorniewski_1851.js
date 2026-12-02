@@ -767,7 +767,7 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1851"] = {
         180,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "nazwisko niepewne (Dudziński?)",
        "s": null,
        "g": 4
@@ -1271,7 +1271,7 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1851"] = {
         187,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "„ś” i „e” niewyraźne",
        "s": null
       },
@@ -1504,14 +1504,14 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1851"] = {
        "s": null
       },
       {
-       "t": "osimnaście",
+       "t": "ośmnaście",
        "b": [
         989,
         557,
         160,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "albo „ośmnaście”",
        "s": null
       },
@@ -1614,7 +1614,7 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1851"] = {
         210,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "po „Kł” tylko mała kreska: „ę” albo skrócone „em”; w 1822 i 1833 r. „Kłembukowska”",
        "s": null
       },
@@ -2606,7 +2606,7 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1851"] = {
         250,
         65
        ],
-       "u": true,
+       "u": false,
        "n": "własnoręczny podpis pana młodego; litery niewprawne, „r” niewyraźne",
        "s": null
       },
@@ -2618,7 +2618,7 @@ window.TRANSCRIPTS["Franciszek_Skorniewski_1851"] = {
         277,
         65
        ],
-       "u": true,
+       "u": false,
        "n": "podpis; czyta się mniej więcej „S'korniesski”",
        "s": null
       }
