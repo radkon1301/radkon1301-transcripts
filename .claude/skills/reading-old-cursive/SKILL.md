@@ -102,6 +102,7 @@ Skurniewski (1897, Russian "Скурневскій", Latin "Skurniowski"), Trzas
 Radko, Skoczylas ("z Skoczylasów"), Ratka ("Tomasza Ratki"), Dziurówna, Jazdzyk (uncertain) — 1839, Nadrybie.
 Trzaskowski ("Trzaskoski", 1847), Krzychowcowa (1847, wife of a Krzychowiec), Majeski (= Majewski?), Gmucha and Tokarski (1847, all three uncertain).
 Grabowski (Walenty, weaver, 1833), Ytembukowski ("z Ytembukowskich", 1833; first letter `Y`-like, uncertain), Rudnicki and Recińska (1833, both uncertain).
+Klembukowski ("Klembukowska", 1822 banns; capital = `K` of `Katarzyny`, so probably the same name as 1833 "Ytembukowski"; second letter `l`/`ł`/`t` uncertain), Zmurek ("z Zmurków"), Rychterowicz ("z Rychterowiczów"), Kaniuka and Jędruszak (1822, all uncertain).
 Priests: Tomasz Urbankiewicz (1818, 1822), Jakub Dutkowski (1842, 1844), Piotr Dutkowski (1852),
 Antoni Ostrowski (1897, 1901, administrator of Puchaczów parish).
 M. Wrześniewski (1839, administrator of Puchaczów parish; signs "X: MWrzesniewski").

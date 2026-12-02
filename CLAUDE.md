@@ -271,6 +271,16 @@ find to its table.
   `mającey`, `nieumieją`. The surname of the mother and of Antoni (witness, godfather) begins
   with a `Y`-like capital, read "Ytembukowski" (uncertain). One-letter words (`y`, `z`, `w`)
   sit low and need boxes set by pixel from ruled crops.
+- **Polish cursive (Walenty Grabowski 1822, banns):** the second banns (`Zap. 2ga. do. 13go.`)
+  for Walenty Grabowski and Agnieszka "Klembukowska", 3 February 1822 (a Sunday), the same priest
+  and hand as Antonina 1822 (Tomasz Urbankiewicz). The inbox file name said 1841; the year is
+  written out as 1822. Lines rise ~25–40 px to the right. `rz` after `T` looks like `n`
+  (`Trzeciego` reads "Tneciego"). Capital `K` has a hook and a loop below (`Katarzyny`); the same
+  capital starts the bride's surname, so "Ytembukowski" in the 1833 record (same couple) is
+  probably a `K` too. The second letter (`l`, `ł` or `t`) is still uncertain. The torn top of the
+  page counts as ink for `tools/rebox.py`, so the `prev` region and the heading were boxed by
+  pixel from ruler crops. `rebox.py` re-fits the line from the current boxes on every run, so the
+  tile numbers change after a `--set`: re-run the proposal before a second `--set`.
 - **Puchaczów / Puhaczów:** the town was also spelled "Puhaczów" (the 1829
   record writes "Puhaczowie", "z Puhaczowa"). This is a period variant, not a
   scribal error: transcribe whichever form is written.
@@ -300,3 +310,4 @@ find to its table.
 | Marianna_Radko_1839 | pl | checked word by word; boxes set along each sloping line and checked in the word gallery; Akt 36, Puchaczów; born in Nadrybie; father Stanisław Radko, mother Małgorzata "z Skoczylasów"; witness Tomasz "Ratki" (Ratka); witness/godfather "Jazdzyk" uncertain; godmother Maryanna "Dziurówna"; priest M. Wrześniewski; "pietnastego" written without ogonek; not yet reviewed by the user |
 | Pawel_Trzaskowski_1847 | pl | checked word by word; boxes set along each sloping line with tools/rebox.py and checked in the word gallery; Akt 90, Puchaczów; father Kajetan "Trzaskoski" (uncertain), mother Agnieszka "z Krzychowców"; witnesses Szymon "Majeskiego" and "Kaspra Gmucha" (both uncertain); godparents "Jakob Tokarski" (uncertain) and Maryanna "Krzychowcowa"; priest Piotr Dutkowski; not yet reviewed by the user |
 | Marianna_Grabowska_1833 | pl | checked word by word; boxes set along each sloping line with tools/rebox.py and checked in the word gallery; Akt 5, Puchaczów; father Walenty Grabowski, weaver; mother Agnieszka "z Ytembukowskich" (uncertain); witnesses Antoni "Ytembukowski" and Franciszek "Rudnicki" (both uncertain); godmother Elżbieta "Recińska" (uncertain); priest "X. F. Brzozowski" (uncertain), administrator; not yet reviewed by the user |
+| Walenty_Grabowski_1822 | pl | banns record (second banns, 3 Feb 1822, Puchaczów), checked word by word; boxes set along each sloping line with tools/rebox.py and checked in the word gallery; groom Walenty Grabowski, journeyman weaver, 21, parents Mikołaj and Katarzyna "z Zmurków" (uncertain); bride Agnieszka "Klembukowska" (uncertain; = "Ytembukowskich" in 1833?), 19, parents Łukasz and Jadwiga "z Rychterowiczów" (uncertain); priest Tomasz Urbankiewicz; top fragment of the previous banns (bride from Nadrybie) transcribed as `prev`; not yet reviewed by the user |

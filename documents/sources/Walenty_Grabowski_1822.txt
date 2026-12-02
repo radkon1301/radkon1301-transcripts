@@ -1,0 +1,87 @@
+# Source transcription file (see CLAUDE.md, "Source format").
+# Used ONCE to create documents/data/<id>.js with tools/build_document.py.
+# After that, the .js data file is the source of truth (the website edits it).
+# The act is a banns record (second banns, "Zap. 2ga"), 3 February 1822.
+# The heading "Akt No 7." and the start of the next act at the bottom are left out.
+
+@id Walenty_Grabowski_1822
+@title Walenty Grabowski i Agnieszka Klembukowska — akt drugiej zapowiedzi (1822)
+@image documents/images/Walenty_Grabowski_1822.jpeg
+@original 4 slubWalentyGrabowski1841.jpg
+@language pl
+@script Polish cursive (Latin script), early 19th-century orthography (long s, i for j, -ey)
+@script_pl polskie pismo odręczne (alfabet łaciński), pisownia z początku XIX w. (długie s, „i” zamiast „j”, „-ey”)
+
+@fact Typ aktu = Akt zapowiedzi przedślubnej — druga zapowiedź („Zap. 2ga. do. 13go.”), akta stanu cywilnego gminy Puchaczów
+@fact Data = 3 lutego 1822, niedziela, godz. 12:00 („o godzinie Dwunastey w Południe”); zapowiedź ogłoszona przed drzwiami domu gminnego w Puchaczowie i przybita na tych drzwiach
+@fact Urzędnik = ks. Tomasz Urbankiewicz, pleban puchaczowski, urzędnik stanu cywilnego gminy Puchaczów, powiat chełmski, województwo lubelskie
+@fact Narzeczony = Walenty Grabowski, kawaler („Młodzian”), czeladnik tkacki („Czeladnik Kunsztu Tkackiego”), 21 lat, zam. w Puchaczowie
+@fact Rodzice narzeczonego = Mikołaj Grabowski i Katarzyna z Zmurków (odczyt niepewny), mieszczanie, zam. w Puchaczowie
+@fact Narzeczona = Agnieszka Klembukowska (odczyt nazwiska niepewny), panna, 19 lat, zam. w Puchaczowie
+@fact Rodzice narzeczonej = Łukasz Klembukowski i Jadwiga z Rychterowiczów (odczyt niepewny), mieszczanie, zam. w Puchaczowie
+@fact Podpisał = ks. Tomasz Urbankiewicz, pleban puchaczowski, urzędnik stanu cywilnego
+
+@note To nie jest sam akt ślubu, tylko akt drugiej zapowiedzi (ogłoszenia zamiaru zawarcia małżeństwa). Nagłówek „Zap. 2ga. do. 13go.” to zapewne „Zapowiedź druga do [aktu małżeństwa nr] 13”, czyli ślub odnotowano potem jako akt nr 13 z 1822 r. — to tylko domysł.
+@note Rok jest zapisany słownie: „Roku Tysiącznego Osmsetnego Dwudziestego Drugiego” (1822), a nie 1841, jak w nazwie pliku. 3 lutego 1822 r. rzeczywiście wypadał w niedzielę, a ks. Tomasz Urbankiewicz był plebanem w Puchaczowie także w latach 1818 i 1822 (akty Józefa i Antoniny Tuszewskich).
+@note „Trzeciego” (wiersz 2): „rz” po „T” wygląda tu jak „n”, tak samo jak w „Trzydzieści” w akcie Antoniny Tuszewskiej z 1822 r. (ten sam pleban).
+@note Nazwisko narzeczonej odczytano jako „Klembukowska” (dwa razy: „Klembukowską” i „Klembukowskiego”). Wielka litera ma ten sam kształt co „K” w „Katarzyny”. Odczyt środka nazwiska jest niepewny.
+@note Nazwisko panieńskie matki narzeczonej „z Rychterowiczów” jest niepewne: po „Rych” jest długa, gruba kreska (tu „t”, ale może to być długie „ſ”), a pierwsza litera może być „R” albo „P”. Nazwisko panieńskie matki narzeczonego „z Zmurków” też jest niepewne.
+@note „Sprawuiącym” (wiersz 3): końcówka niewyraźna, może też być „Sprawuiącymi”. „Parafy” = parafii (dawna pisownia).
+@note Pisarz pisze „Puhaczowie”, „Puhaczowskiey” (dawny wariant nazwy Puchaczów), „Woiewodztwie”, „ieden”, „iedney”, „ktora”, „ogodzinie”, „poraz”, „nadrzwiach” (łącznie). Długie kreski wypełniające koniec wierszy 2 i 17 pominięto.
+@note U góry skanu (oddarty brzeg karty) jest koniec poprzedniego aktu zapowiedzi: narzeczona z Nadrybia, córka Wojciecha Kaniuki (?) i Justyny z Jędruszaków (?); podpis tego samego plebana. Oddarte miejsca pominięto. U dołu jest nagłówek następnego aktu („Akt No 7.”) i początek jego tekstu — nie są transkrybowane.
+
+@region prev | Koniec poprzedniego aktu | x=170-1650
+@line y=93
+Włościanką{?Koniec wiersza oddarty} liczącą lat
+@line y=156
+Woyciecha Kaniuki{?Odczyt niepewny: „Kaniuki” albo „Kaminki”} y Justyny{?Pierwsza litera słabo widoczna} z Jędruszaków{?Odczyt niepewny; dalej karta oddarta}
+@line y=211
+Nadrybie Zamieszkałych Spłodzoną Córką z drugiey Strony{?Część słowa oddarta} Ktora{?Słowo częściowo oddarte}
+@line y=272
+to Zapowiedź po przeczytaniu Oney, głośno y wyraźnie przybita
+@line y=328
+została nadrzwiach Domu Gminnego, Czego Akt Spisaliśmy.
+@line y=384
+Xiądz Tomasz Urbankiewicz Pleban Puhaczowski Urzęd.{?Skrót: Urzędnik} Cyw.{?Skrót: Cywilny; zapisane niżej}
+
+@region header | Nagłówek aktu | x=200-760
+@line y=470
+Zap. 2ga. do. 13go.
+
+@region body | Treść aktu | x=170-1650
+@line y=522
+Roku Tysiącznego Osmsetnego Dwudziestego Drugiego Dnia
+@line y=580
+Trzeciego,{?„rz” wygląda jak „n” („Tneciego”)} miesiąca Lutego, w Niedziele
+@line y=647
+My Pleban Parafy Puhaczowskiey Sprawuiącym{?Końcówka niewyraźna: „-cym” albo „-cymi”} Obowiązki Urzę-
+@line y=705
+dnika, Stanu Cywilnego, Gminy Puhaczowskiey, Powiatu Chełm-
+@line y=760
+skiego, w Woiewodztwie Lubelskiem, Udawszy się przed Drzwi Główne
+@line y=823
+w Mieście do Domu Gminnego, ogodzinie Dwunastey w Południe Do-
+@line y=879
+nieśliśmy y Ogłosiliśmy poraz Drugi, iż zaszło przyrzeczenie Mał-
+@line y=939
+żeństwa, między Młodzianem, Walentym, Grabowskim, Czeladnikiem,
+@line y=992
+Kunsztu Tkackiego, liczącym lat Dwadzieścia ieden, w Puhaczowie Za-
+@line y=1045
+mieszkałym, Mikołaja Grabowskiego, y Katarzyny z Zmurków,{?Odczyt niepewny; może „Żmurków”} Miesz-
+@line y=1095
+czan, w Puhaczowie Zamieszkałych, Spłodzonym Synem z iedney, a
+@line y=1153
+Panną, Agnieszką, Klembukowską,{?Odczyt nazwiska niepewny} liczącą lat Dziewiętnaście, w
+@line y=1212
+Puhaczowie Zamieszkałą, Łukasza Klembukowskiego,{?Odczyt nazwiska niepewny} y Jadwigi z
+@line y=1277
+Rychterowiczów,{?Odczyt niepewny: po „Rych” długa kreska — „t” albo długie „ſ”; pierwsza litera „R” albo „P”} Mieszczan w Puhaczowie Zamieszkałych, Spłodzoną
+@line y=1336
+Córką z drugiey Strony, ktora to Zapowiedź po przeczytaniu Oney,
+@line y=1402
+Głośno y wyraźnie, przybita została nadrzwiach Domu Gminnego.
+@line y=1475
+Czego Akt Spisaliśmy, Xiądz Tomasz Urbankiewicz Pleban Puhaczowski Urzęd.{?Skrót: Urzędnik}
+@line y=1540
+Cywil.{?Skrót: Cywilny; zapisane pod końcem podpisu}
