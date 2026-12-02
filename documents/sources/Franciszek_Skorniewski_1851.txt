@@ -1,0 +1,87 @@
+# Source transcription file (see CLAUDE.md, "Source format").
+# Used ONCE to create documents/data/<id>.js with tools/build_document.py.
+# After that, the .js data file is the source of truth (the website edits it).
+
+@id Franciszek_Skorniewski_1851
+@title Franciszek Skorniewski i Marianna Grabowska — akt małżeństwa nr 16 (1851)
+@image documents/images/Franciszek_Skorniewski_1851.jpeg
+@original FranciszekSkorniewski1851slub.jpg
+@language pl
+@script Polish cursive (Latin script), 1850s orthography
+@script_pl polskie pismo odręczne (alfabet łaciński), pisownia z połowy XIX w.
+
+@fact Typ aktu = Akt małżeństwa nr 16 (akta stanu cywilnego parafii Puchaczów)
+@fact Miejsce = Puchaczów (miasto), w akcie „Puhaczów”, „w Puhaczowie”
+@fact Data ślubu i spisania aktu = 23 lutego 1851, niedziela, godz. 18:00 („o godzinie szóstey popołudniu”)
+@fact Pan młody = Franciszek Skorniewski (w akcie „Skórnieskim”), mieszczanin, wdowiec od 19 lipca 1850, 22 lata, urodzony w Puchaczowie i tam mieszkający z rodzicami; podpisał akt własnoręcznie
+@fact Rodzice pana młodego = Andrzej („Jędrzeja”) i Franciszka z Kwaśniewskich („z Kwaśnieskich”) Skorniewscy („Skórnieskich”), mieszczanie w Puchaczowie
+@fact Panna młoda = Marianna („Maryanną”) Grabowska („Graboską”), panna, mieszczanka, 18 lat, urodzona w Puchaczowie i tam mieszkająca z rodzicami
+@fact Rodzice panny młodej = Walenty i Agnieszka z Kłembukowskich (w akcie „z Kłębukowskich”, odczyt niepewny) Grabowscy („Graboskich”), mieszczanie w Puchaczowie
+@fact Świadkowie = Ignacy Krzychowiec („Ignacego Krzychowca”), 63 lata, i Mateusz Dudziński („Dudzinskiego”, nazwisko niepewne), 37 lat, obaj mieszczanie z Puchaczowa
+@fact Zapowiedzi = trzy, w niedziele 9, 16 i 23 lutego 1851, w parafii Puchaczów; rodzice panny młodej obecni i zgodzili się ustnie
+@fact Umowa przedślubna = nie zawarto
+@fact Podpisali = ks. Piotr Dutkowski, administrator parafii, i pan młody; panna młoda i świadkowie pisać nie umieli
+@fact Rodzina = Pan młody to Franciszek urodzony w 1829 r. (akt nr 62), syn Andrzeja i Franciszki z Kwaśniowskich (zapowiedzi z 1816 r.); panna młoda to Marianna urodzona w 1833 r. (akt nr 5), córka Walentego Grabowskiego i Agnieszki z Kłembukowskich (zapowiedzi z 1822 r.). W akcie zgonu Franciszka z 1901 r. żona to Marianna z Grabowskich.
+
+@note Pismo i kapłan te same co w aktach z 1847 i 1852 r. (ks. Piotr Dutkowski, administrator): pochylone, z dużymi zawijasami; wiersze wznoszą się w prawo o ok. 15–30 px. Pisarz opuszcza „w” w nazwiskach na -owski/-ewski: „Skórnieskim”, „Skórnieskich”, „Kwaśnieskich”, „Graboską”, „Graboskich” (por. „Tuszeski”, „Trzaskoski”).
+@note Pan młody był już wdowcem („wdowcem od dnia dziewiętnastego Lipca Tysiąc Ośmset pięćdziesiątego roku”), choć miał tylko 22 lata. Data urodzenia z aktu z 1829 r. daje 21–22 lata w lutym 1851 r. Pierwszego małżeństwa nie znamy.
+@note „Trzeciego” (wiersz 1) i „trzy” (wiersz 11): „rz” po „T”/„t” wygląda jak „n” („Tneciego”, „tny”), jak w aktach z 1816 i 1822 r.
+@note „Krzychowca” (wiersz 3): wielkie „K” ma kształt „V” z zawiniętym ramieniem, jak w aktach z 1842 i 1847 r. („Krzychowców”), a „rz” wygląda jak „m” („Vmychowca”).
+@note „Dudzinskie-go” (wiersze 3–4): litery „Dud-zin-skie”, kreski nad „n” nie widać; nazwisko niepewne (Dudziński?).
+@note „Kwaśnieskich” (wiersz 7): „K” jak „V”; po „Kwa” jest litera jak „v” (zapewne „ś”), potem „ni”, małe „e” złączone z długim „ſ”, „kich”. W akcie zgonu z 1901 r. „Квасьневская”, w akcie z 1829 r. „z Kwaśniowskich”.
+@note „Kłębukowskich” (wiersz 10): widać „K” (jak „V”), „ł” (laska z poprzeczką), potem tylko mała kreska przed „b” — „ę” albo skrócone „em” — i „bukowskich” („k” wygląda jak „l”, „o” zlewa się z „w”). W aktach z 1822 i 1833 r. (ta sama rodzina) „Kłembukowska”, „z Kłembukowskich”. Odczyt niepewny.
+@note „osimnaście” (wiersz 9): po „o” są dwie krótkie kreski z kropką nad drugą, potem „mnaście”; możliwe też „ośmnaście”. Wiek 18 lat zgadza się z aktem urodzenia Marianny z 1833 r.
+@note „Lipca” (wiersz 6): „c” jest bardzo małe, złączone z „a”. „Tamowania małżeństwa niezaszło” = nie zgłoszono przeszkody do małżeństwa (tamowanie = sprzeciw).
+@note Podpis pana młodego na dole jest inną, niewprawną ręką. Litery czytają się mniej więcej „Fnanciszek S'korniesski”; „r” w imieniu jest niewyraźne, w nazwisku po „Skor” jest wysoka litera. Przyjęto „Franciszek Skorniewski”.
+@note Na górze skanu jest koniec poprzedniego aktu (nr 15) z podpisem ks. Piotra Dutkowskiego, a na dole margines następnego aktu („Akt 17.”), którego nie transkrybowano. Duży zawijas na lewym marginesie przy wierszu 12 to ozdobnik pisarza. Napis „PAŃSTWOWE … LINIE” to znak wodny archiwum na kopii cyfrowej, a czerwony pasek po lewej to znacznik na kopii.
+@note Pisownia oryginału: „Puhaczów”/„Puhaczowie”/„Puhaczowskiey” (dawna forma nazwy Puchaczów), „-ey” zamiast „-ej” („szóstey”, „dzisieyszym”, „Puhaczowskiey”, „zaślubioney”, „przedślubney”), „i” zamiast „j” („iako”, „oświadczaią”, „nieumieią”, „stawaiącym”), „siedm”, „Ośmset”, „obydwoch”, „Maryanną”, „Xiądz”, „Parafii”. Pisarz łączy wyrazy („popołudniu”, „niezaszło”, „niezawarli”, „nieumieią”). Kreski i kropki (ą, ę, ś, ż…) są miejscami słabo widoczne; transkrypcja podaje je tam, gdzie je widać lub gdzie wymaga ich wyraz.
+
+@region prev | Koniec poprzedniego aktu | x=285-1530
+@line y=10
+Nas{?górna część wiersza ucięta} podpisany stawaiący i świadkowie pisać nieumieią — Xiądz Piotr Dut-
+@line y=65
+kowski Administrator —
+
+@region margin | Margines | x=40-290
+@line y=62
+Akt 16.
+@line y=145
+Miasto Puhaczów
+
+@region body | Treść aktu | x=290-1515
+@line y=121
+Działo się w Mieście Puhaczowie dnia dwudziestego Trzeciego Lutego Tysiąc Ośmset pięćdzie-
+@line y=182
+siątego pierwszego roku o godzinie szóstey popołudniu — Wiadomo czynimy iż w przytom-
+@line y=238
+ności świadków Ignacego Krzychowca lat sześćdziesiąt trzy i Mateusza Dudzinskie-{?nazwisko niepewne (Dudziński?)}
+@line y=296
+go lat trzydzieści siedm liczących obydwoch mieszczan Puhaczowa na dniu dzisiey-
+@line y=354
+szym zawarte zostało Religijne małżeństwo — Między Franciszkiem Skórnieskim
+@line y=412
+mieszczaninem wdowcem od dnia dziewiętnastego Lipca Tysiąc Ośmset pięćdziesiątego
+@line y=472
+roku lat dwadzieścia dwa liczącym synem Jędrzeja i Franciszki z Kwaśnieskich{?„ś” i „e” niewyraźne} małżon-
+@line y=532
+ków Skórnieskich mieszczan w Puhaczowie urodzonym i tamże z rodzicami zamieszkałym
+@line y=595
+a Panną Maryanną Graboską mieszczanką lat osimnaście{?albo „ośmnaście”} liczącą Córką Walente-
+@line y=658
+go i Agnieszki z Kłębukowskich{?po „Kł” tylko mała kreska: „ę” albo skrócone „em”; w 1822 i 1833 r. „Kłembukowska”} małżonków Graboskich mieszczan w Puhaczowie urodzo-
+@line y=720
+ną i tamże z rodzicami zamieszkałą — Małżeństwo to poprzedziły trzy zapowiedzi w
+@line y=783
+dniach dziewiątym szesnastym i dwudziestym trzecim bieżącego miesiąca i roku
+@line y=845
+w Parafii Puhaczowskiey iako też zezwolenie ustne obecnych Aktowi małżeństwa
+@line y=905
+rodziców zaślubioney było oświadczone — Tamowania małżeństwa niezaszło —
+@line y=971
+Małżonkowie nowi oświadczaią iż niezawarli umowy przedślubney — Akt ten
+@line y=1035
+stawaiącym i świadkom przeczytany przez Nas i zaślubionego podpisany zaślu-
+@line y=1096
+biona i świadkowie pisać nieumieią — Xiądz Piotr Dutkowski Administrator
+@line y=1160
+Franciszek{?własnoręczny podpis pana młodego; litery niewprawne, „r” niewyraźne} Skorniewski{?podpis; czyta się mniej więcej „S'korniesski”}

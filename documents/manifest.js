@@ -37,6 +37,13 @@ window.MANIFEST = [
   "data": "documents/data/Franciszek_Skorniewski_1829.js"
  },
  {
+  "id": "Franciszek_Skorniewski_1851",
+  "title": "Franciszek Skorniewski i Marianna Grabowska — akt małżeństwa nr 16 (1851)",
+  "language": "pl",
+  "image": "documents/images/Franciszek_Skorniewski_1851.jpeg",
+  "data": "documents/data/Franciszek_Skorniewski_1851.js"
+ },
+ {
   "id": "Franciszek_Skorniewski_1901",
   "title": "Franciszek Skorniewski — akt zgonu nr 80 (1901)",
   "language": "ru",

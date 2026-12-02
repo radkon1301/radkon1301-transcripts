@@ -9,7 +9,9 @@ build step.
 
 Published as a GitHub Pages site from the GitHub repository
 `radkon1301-transcripts` (the `main` branch, root folder). The folder is a git
-repository. Commit and push only when the user asks. Pull first: the
+repository. **Processing a new scan from `inbox/` always ends with a commit and a
+push** (step 10 below), without asking. Other changes are committed and pushed only
+when the user asks. Pull first: the
 website commits edits made in the viewer directly to `main`. After a push, the site
 updates within a minute or two. GitHub Pages sites are public.
 
@@ -39,6 +41,15 @@ given, e.g. `Antoni_Giej_1913`. If two people have the same id, add `_2`.
 
 ## Processing new files from inbox/
 
+0. **Check for duplicates first.** Before transcribing, compare the new file with
+   the records already in `documents/`: the same image (`md5sum` against
+   `documents/images/*`, or the same scan at another size or crop: look at it next to
+   the existing image), the same `@original` file name in a data file, or the same
+   record (same act number, parish and year, same people). If it matches an
+   existing record, **do not transcribe it again and do not add it to the site**:
+   tell the user which record it matches and leave the file in `inbox/` for them to
+   decide. A different record about the same person (e.g. a birth and a marriage)
+   is not a duplicate.
 1. **Read the scan carefully, word by word.** Load the `reading-old-cursive`
    skill first (`.claude/skills/reading-old-cursive/SKILL.md`). Earlier agents
    misread names and numbers here (`Józef` for `Jędrzey`, `Kortowski` for
@@ -85,6 +96,10 @@ given, e.g. `Antoni_Giej_1913`. If two people have the same id, add `_2`.
    `@note` lines for anything a reader should know: uncertain readings,
    corrections by the scribe, omitted words, later annotations.
 9. Open `index.html` and hover over the words to check them.
+10. Add a row to the Status table below (and a "Reading tips" entry for a new
+    hand), then `git pull`, commit the image, source, data file, manifest and
+    `CLAUDE.md` changes (e.g. "Add <Firstname> <Surname> <year> <kind of> record"),
+    and `git push`. The scan must no longer be in `inbox/` (it was moved in step 2).
 
 Once the data file exists, **edit the data file, not the source**: the user
 may have corrected words in the viewer, and those edits live only in the data file.
@@ -163,6 +178,8 @@ Read and write it with `tools/doclib.py` (`load_doc`, `save_doc`), then run
   "view" step for translated records.
 
 - Pick a record in the top dropdown (or on the home page). Alt+←/→ moves between records.
+  The home page has a **Sortuj: Alfabetycznie | Według roku** switch (`ui.sort`); the
+  year is the one at the end of the record's id. The dropdown and Alt+←/→ follow the same order.
 - Hovering a word on the scan shows a box and highlights the word in the
   transcript, and also the sentence in the translation. It works the same in reverse.
 - Mouse wheel zooms, drag pans, `0` fits the page. Clicking a transcript word centres it on the scan.
@@ -303,6 +320,14 @@ find to its table.
   `rz` looks like `n` (`Andrzejem`); the `ą` ogonek is a large z-like hook, sometimes after the
   word (`Sprawujący`, `przybitą`). The groom's mother is `Marjanny` (the `r` merges with the `j`). Pixel edges read off 1.4× crops of a whole line were 20–40 px
   out: use the numbered tiles, or 3× crops of short stretches.
+- **Polish cursive (Franciszek Skorniewski 1851, marriage):** Akt 16, Puchaczów, the hand of
+  1847/1852 (priest Piotr Dutkowski); lines ~60 px apart, rising ~25–45 px to the right. The
+  automatic slope fit of `tools/rebox.py` was off on lines 7, 8, 14–16, so pass `--ends` (from
+  `tools/find_lines.py` on the left and right thirds). The scribe drops the `w` of -owski/-ewski
+  (`Skórnieskim`, `Kwaśnieskich`, `Graboską`); `rz` after `t` looks like `n` (`Trzeciego`, `trzy`);
+  the `K` is the V-like `K` of 1842 (`Krzychowca`, `Kwaśnieskich`, `Kłębukowskich`). The groom
+  signed in his own, unpractised hand. The archive watermark and a red marker on the left are on
+  the digital copy.
 - **Puchaczów / Puhaczów:** the town was also spelled "Puhaczów" (the 1829
   record writes "Puhaczowie", "z Puhaczowa"). This is a period variant, not a
   scribal error: transcribe whichever form is written.
@@ -333,4 +358,5 @@ find to its table.
 | Pawel_Trzaskowski_1847 | pl | checked word by word; boxes set along each sloping line with tools/rebox.py and checked in the word gallery; Akt 90, Puchaczów; father Kajetan "Trzaskoski", mother Agnieszka "z Krzychowców"; witnesses Szymon "Majeskiego" and "Kaspra Żmurka" (first misread "Gmucha"); godparents "Jakob Tokarski" and Maryanna "Krzychowcowa"; priest Piotr Dutkowski; readings confirmed by the user |
 | Marianna_Grabowska_1833 | pl | checked word by word; boxes set along each sloping line with tools/rebox.py and checked in the word gallery; Akt 5, Puchaczów; father Walenty Grabowski, weaver; mother Agnieszka "z Kłembukowskich" (first misread "Ytembukowskich"); witnesses Antoni "Kłembukowski" and Franciszek "Rudnicki" (still uncertain); godmother Elżbieta "Rucińska" (first misread "Recińska"); priest "X. F. Brzozowski", administrator; reviewed by the user |
 | Walenty_Grabowski_1822 | pl | banns record (second banns, 3 Feb 1822, Puchaczów), checked word by word; boxes set along each sloping line with tools/rebox.py and checked in the word gallery; groom Walenty Grabowski, journeyman weaver, 21, parents Mikołaj and Katarzyna "z Żmurków"; bride Agnieszka "Kłembukowska" (both occurrences confirmed by the user; = "z Kłembukowskich" in 1833), 19, parents Łukasz and Jadwiga "z Rychterowiczów" (uncertain); priest Tomasz Urbankiewicz; top fragment of the previous banns (bride from Nadrybie) transcribed as `prev`; reviewed by the user |
+| Franciszek_Skorniewski_1851 | pl | marriage record (Akt 16, 23 Feb 1851, Puchaczów), checked word by word; boxes set along each sloping line with tools/rebox.py and checked in the word gallery; groom Franciszek "Skórnieski", 22, widower since 19 July 1850, son of "Jędrzej" and Franciszka "z Kwaśnieskich"; bride "Maryanna Graboska", 18, daughter of Walenty and Agnieszka "z Kłębukowskich" (uncertain; "Kłembukowska" in 1822/1833); witnesses Ignacy "Krzychowiec" (63) and Mateusz "Dudzinski" (uncertain, 37); banns 9, 16 and 23 Feb; groom's own signature; priest Piotr Dutkowski; not yet reviewed by the user |
 | Andrzej_Skorniewski_1816 | pl | banns record (second banns, 4 Feb 1816, Puchaczów, nr 8), checked word by word; boxes set along each line with tools/rebox.py and checked in the word gallery; groom Andrzej "Skorniowski", farmer, 24, parents Wojciech and "Marjanny" Skorniowski; bride Franciszka "Kwaśniowska" (letters "wa" corrected by the scribe), 17, parents Kasper and Tekla Kwaśniowski; "cztyry" written for cztery; "Sprawujący", "przybitą"; priest Tomasz Urbankiewicz; readings confirmed by the user |
