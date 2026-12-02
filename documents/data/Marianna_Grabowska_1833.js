@@ -582,14 +582,14 @@ window.TRANSCRIPTS["Marianna_Grabowska_1833"] = {
        "s": null
       },
       {
-       "t": "Ytembukowskiego",
+       "t": "Kłembukowskiego",
        "b": [
         494,
         303,
         406,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "nazwisko niepewne: pierwsza litera wygląda jak „Y” (może Z lub S); przed „wskiego” może być „a”",
        "s": null
       },
@@ -1068,14 +1068,14 @@ window.TRANSCRIPTS["Marianna_Grabowska_1833"] = {
        "s": null
       },
       {
-       "t": "Ytembukowskich",
+       "t": "Kłembukowskich",
        "b": [
         845,
         612,
         321,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "nazwisko niepewne, jak u świadka Antoniego",
        "s": null
       },
@@ -1428,14 +1428,14 @@ window.TRANSCRIPTS["Marianna_Grabowska_1833"] = {
        "s": null
       },
       {
-       "t": "Ytembukow-",
+       "t": "Kłembukow-",
        "b": [
         1049,
         834,
         272,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "nazwisko niepewne",
        "s": null,
        "g": 6
@@ -1483,14 +1483,14 @@ window.TRANSCRIPTS["Marianna_Grabowska_1833"] = {
        "s": null
       },
       {
-       "t": "Recińska",
+       "t": "Rucińska",
        "b": [
         539,
         912,
         232,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "nazwisko niepewne: po „R” trzy małe litery („ece”/„uc”), potem „ińska”; może Rucińska",
        "s": null
       },
@@ -1737,7 +1737,7 @@ window.TRANSCRIPTS["Marianna_Grabowska_1833"] = {
         359,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "nazwisko niepewne; „z” pisane jak „r” („Brzarowski”)",
        "s": null
       },
