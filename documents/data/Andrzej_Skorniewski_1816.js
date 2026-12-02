@@ -340,14 +340,14 @@ window.TRANSCRIPTS["Andrzej_Skorniewski_1816"] = {
        "s": null
       },
       {
-       "t": "Sprawuiący",
+       "t": "Sprawujący",
        "b": [
         908,
         266,
         243,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "Po „-cy” zakręcony znak, zapewne ogonek „ą”; w 1822 r. „Sprawuiącym”",
        "s": null
       },
@@ -935,7 +935,7 @@ window.TRANSCRIPTS["Andrzej_Skorniewski_1816"] = {
         129,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "Po „t” litera z laską w dół, jak „y” (= cztery)",
        "s": null
       },
@@ -1005,14 +1005,14 @@ window.TRANSCRIPTS["Andrzej_Skorniewski_1816"] = {
        "s": null
       },
       {
-       "t": "Maryanny",
+       "t": "Marjanny",
        "b": [
         373,
         736,
         198,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "Litera „r” niewidoczna albo zlana z „y”: wygląda jak „Mayanny”",
        "s": null
       },
@@ -1192,7 +1192,7 @@ window.TRANSCRIPTS["Andrzej_Skorniewski_1816"] = {
         266,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "Litery „wa” pogrubione, zapewne poprawione przez pisarza",
        "s": null
       },
@@ -1559,7 +1559,7 @@ window.TRANSCRIPTS["Andrzej_Skorniewski_1816"] = {
         196,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "Końcówka z zawijasem jak ogonek „ą”; w 1822 r. „przybita”",
        "s": null
       },
