@@ -56,6 +56,13 @@
 
 <main id="home" class="home" hidden>
   <div class="home-inner">
+    <div class="home-tools">
+      <span class="sort-label" id="sortLabel" data-i18n="sortBy">Sort:</span>
+      <div class="lang-switch sort-switch" id="sortSwitch" role="group" aria-labelledby="sortLabel">
+        <button type="button" data-sort="alpha" data-i18n="sortAlpha">A–Z</button>
+        <button type="button" data-sort="year" data-i18n="sortYear">By year</button>
+      </div>
+    </div>
     <div id="cards" class="cards"></div>
   </div>
 </main>

@@ -32,7 +32,7 @@
     ghBase: {},         // per id: JSON last saved to GitHub from this page
   };
   const ui = Object.assign({ split: 55, tsplit: 50, showBoxes: false, enhance: false, simple: true, fontStep: 0, tourDone: false, textView: "translation", v: 2,
-    lang: "pl" }, readJSON(localStorage.getItem(LS_UI)) || {});
+    lang: "pl", sort: "alpha" }, readJSON(localStorage.getItem(LS_UI)) || {});
   if ((ui.v || 1) < 2) { ui.tsplit = 50; ui.simple = true; ui.v = 2; } // settings saved before simple mode existed
   const FONT_SCALES = [1, 1.25, 1.55];
 
@@ -73,7 +73,7 @@
     document.querySelectorAll("[data-i18n-title]").forEach((el) => { el.title = t(el.dataset.i18nTitle); });
     document.querySelectorAll("[data-i18n-aria]").forEach((el) => { el.setAttribute("aria-label", t(el.dataset.i18nAria)); });
     document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => { el.placeholder = t(el.dataset.i18nPlaceholder); });
-    document.querySelectorAll(".lang-switch button").forEach((b) => b.classList.toggle("active", b.dataset.lang === ui.lang));
+    document.querySelectorAll(".lang-switch button[data-lang]").forEach((b) => b.classList.toggle("active", b.dataset.lang === ui.lang));
   }
 
   function setLang(lang) {
@@ -1081,14 +1081,36 @@
     if (location.hash) history.replaceState(null, "", location.pathname);
   }
 
+  // The year of a record is the one in its id (Firstname_Surname_YYYY[_2]).
+  function docYear(m) { const r = /_(\d{4})(?:_\d+)?$/.exec(m.id); return r ? +r[1] : 9999; }
+  // Records in the order chosen on the home page: alphabetical (by title) or by year.
+  function orderedDocs() {
+    const byTitle = (a, b) => a.title.localeCompare(b.title, ui.lang);
+    return MANIFEST.slice().sort(ui.sort === "year" ? (a, b) => docYear(a) - docYear(b) || byTitle(a, b) : byTitle);
+  }
+  function setSort(v) {
+    ui.sort = v === "year" ? "year" : "alpha";
+    saveUI();
+    buildPicker();
+    if (state.id) $("docSelect").value = state.id;
+  }
+  // (sortSwitch may be missing if the browser still has an older index.html cached)
+  document.querySelectorAll("#sortSwitch button").forEach((b) => { b.onclick = () => setSort(b.dataset.sort); });
+
   function buildPicker() {
+    const docs = orderedDocs();
+    document.querySelectorAll("#sortSwitch button").forEach((b) => {
+      const on = b.dataset.sort === (ui.sort === "year" ? "year" : "alpha");
+      b.classList.toggle("active", on);
+      b.setAttribute("aria-pressed", on ? "true" : "false");
+    });
     const sel = $("docSelect");
     sel.innerHTML = '<option value="">' + esc(t("chooseRecord")) + "</option>" +
-      MANIFEST.map((m) => '<option value="' + esc(m.id) + '">' + esc(m.title) + (ui.simple ? "" : " · " + esc(langName(m.language))) + "</option>").join("");
+      docs.map((m) => '<option value="' + esc(m.id) + '">' + esc(m.title) + (ui.simple ? "" : " · " + esc(langName(m.language))) + "</option>").join("");
     sel.onchange = () => { if (sel.value) location.hash = encodeURIComponent(sel.value); else showHome(); };
     const cards = $("cards");
     cards.innerHTML = "";
-    MANIFEST.forEach((m) => {
+    docs.forEach((m) => {
       const c = document.createElement("button");
       c.className = "card";
       c.innerHTML = '<div class="thumb" style="background-image:url(\'' + esc(m.image) + '\')"></div>' +
@@ -1101,10 +1123,11 @@
   }
 
   function moveDoc(dir) {
-    if (!MANIFEST.length) return;
-    let i = MANIFEST.findIndex((m) => m.id === state.id);
-    i = (i + dir + MANIFEST.length) % MANIFEST.length;
-    location.hash = encodeURIComponent(MANIFEST[i].id);
+    const docs = orderedDocs();
+    if (!docs.length) return;
+    let i = docs.findIndex((m) => m.id === state.id);
+    i = (i + dir + docs.length) % docs.length;
+    location.hash = encodeURIComponent(docs[i].id);
   }
 
   function route() {
@@ -1331,7 +1354,7 @@
   $("tourClose").onclick = closeTour;
   $("helpBtn").onclick = openTour;
 
-  document.querySelectorAll(".lang-switch button").forEach((b) => { b.onclick = () => setLang(b.dataset.lang); });
+  document.querySelectorAll(".lang-switch button[data-lang]").forEach((b) => { b.onclick = () => setLang(b.dataset.lang); });
   document.body.classList.toggle("simple", ui.simple);
   $("simpleMode").checked = ui.simple;
   setFontStep(ui.fontStep);
