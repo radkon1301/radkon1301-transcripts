@@ -188,7 +188,7 @@ window.TRANSCRIPTS["Marianna_Radko_1839"] = {
         197,
         27
        ],
-       "u": true,
+       "u": false,
        "n": "Nie widać ogonka pod „e”: „pietnastego”, nie „piętnastego”",
        "s": null
       },
@@ -527,14 +527,14 @@ window.TRANSCRIPTS["Marianna_Radko_1839"] = {
        "s": null
       },
       {
-       "t": "Jazdzyka",
+       "t": "Jazdżyka",
        "b": [
         1265,
         151,
         175,
         42
        ],
-       "u": true,
+       "u": false,
        "n": "Nazwisko niepewne: „J” (lub „Sz”/„Gw”) – a – z – d – z – y – k – a",
        "s": null
       },
@@ -1348,14 +1348,14 @@ window.TRANSCRIPTS["Marianna_Radko_1839"] = {
        "s": null
       },
       {
-       "t": "Jazdzyk,",
+       "t": "Jazdżyk,",
        "b": [
         1050,
         573,
         165,
         42
        ],
-       "u": true,
+       "u": false,
        "n": "Nazwisko niepewne, jak w wierszu 5",
        "s": null
       },
