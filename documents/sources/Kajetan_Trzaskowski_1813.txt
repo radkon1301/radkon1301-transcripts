@@ -1,0 +1,78 @@
+# Source transcription file (see CLAUDE.md, "Source format").
+# Used ONCE to create documents/data/<id>.js with tools/build_document.py.
+# After that, the .js data file is the source of truth (the website edits it).
+
+@id Kajetan_Trzaskowski_1813
+@title Kajetan Trzaskowski — akt urodzenia nr 33 (1813)
+@image documents/images/Kajetan_Trzaskowski_1813.jpeg
+@original 12 kajetan trzaskowski 1813.jpg
+@language pl
+@script Polish cursive (Latin script), early 19th-century orthography (long s, i for j, -ey)
+@script_pl polskie pismo odręczne (alfabet łaciński), pisownia z początku XIX w. (długie s, „i” zamiast „j”, „-ey”)
+
+@fact Typ aktu = Akt urodzenia nr 33, akta stanu cywilnego gminy Puchaczów
+@fact Data spisania aktu = 7 sierpnia 1813, godz. 3:00 po południu
+@fact Urzędnik = ks. Tomasz Urbankiewicz, pleban puchaczowski, urzędnik stanu cywilnego
+@fact Dziecko = Kajetan Trzaskowski, płeć męska
+@fact Data urodzenia = 6 sierpnia 1813, o północy (godz. 12 w nocy), w domu ojca nr 55 w Puchaczowie
+@fact Ojciec = Łukasz Trzaskowski, rolnik, 45 lat, zam. w Puchaczowie
+@fact Matka = Zuzanna z Radomskich, 37 lat
+@fact Świadkowie = Szczepan Klimkiewicz, majster kunsztu młynarskiego, 41 lat, zam. w Puchaczowie; Andrzej Wróblewski, włościanin, 40 lat, zam. we wsi „Starey wsi” (odczyt niepewny) w gminie Puchaczów
+@fact Podpisał = ks. Tomasz Urbankiewicz, pleban puchaczowski, urzędnik stanu cywilnego; ojciec i świadkowie pisać nie umieli
+
+@note Akt urodzenia nie wspomina o chrzcie: to akt stanu cywilnego (od 1808 r. prowadzony przez proboszcza jako urzędnika stanu cywilnego). Ten sam pleban i ta sama formuła co w aktach z 1816–1822 r.
+@note Pisarz pisze „Puhaczowskim”, „Puhaczowie”, „Siudmego”, „szustym” (szóstym), „Siedm”, „Ociec”, „iest”, „ieden”, „maiącey”, „Stawaiącym”, „nieumieią”, „Swiadkowie”, „Męzkiey”, „Maystra Konsztu” (kunsztu); transkrypcja zachowuje tę pisownię. Kilka słów jest napisanych razem: „ogodzinie”, „nadniu”, „wpułnocy”, „poprzeczytaniu”.
+@note Liczebnik w numerze domu wygląda na „Pędziesiątym” (bez „i”, jak „piędziesiąt” w 1818 r. z „i”): po „P” jest pętla z ogonkiem (ę), kropka stoi dopiero nad „zi”. Możliwe „Piędziesiątym”.
+@note Miejsce zamieszkania drugiego świadka: „w Wsi” i słowo odczytane jako „Stareywsi” (= Starey wsi, Stara Wieś?), napisane razem; litery po „Sta” są niepewne (r, małe e, y z długim ogonem, w, s, i z kropką przesuniętą w prawo). Prosimy o sprawdzenie nazwy wsi.
+@note Imię ojca „Łukasz”: kreska „Ł” jest tylko małym ukośnikiem na lewo od pętli „L”.
+@note „oneyż” w zdaniu „poprzeczytaniu oneyż Stawaiącym” (po przeczytaniu go stawającym) jest niepewne.
+@note Szczepan Klimkiewicz, tu 41 lat i „Maystr Konsztu Młynarskiego”, był świadkiem także w akcie Agnieszki Krzychowiec z 1817 r. (tam „Mieszczanin”, 40 lat): wiek nie zgadza się dokładnie. Kajetan Trzaskowski (ur. 1813) jest zapewne ojcem Pawła Trzaskowskiego z 1847 r. („Kajetan Trzaskoski”).
+@note Na skanie widać pieczątkę „SPPCDL” u góry, numer strony „17” w prawym górnym rogu i początek następnego aktu („№ 34.”) na dole; nie są transkrybowane.
+
+@region header | Nagłówek | x=140-400
+@line y=80
+№~33.
+
+@region body | Treść aktu | x=70-1420
+@line y=155
+Roku Tysiącznego Osmsetnego Trzynastego, dnia, Siudmego miesiąca
+@line y=211
+Sierpnia, ogodzinie trzeciey popołudniu
+@line y=268
+Przed Nami Plebanem Puhaczowskim, Sprawuiącym Obowiązki Urzę-
+@line y=325
+dnika Stanu Cywilnego, Gminy Puhaczowskiey, Powiatu Chełmskiego
+@line y=385
+w Departamencie Lubelskim, Stawił się, Łukasz Trzaskowski Rolnik
+@line y=447
+liczący lat Czterdzieści pięć w Puhaczowie zamieszkały, y okazał Nam
+@line y=506
+Dziecię płci Męzkiey, które się Urodziło w domu Jego pod Numerem
+@line y=566
+Pędziesiątym{?„Pędziesiątym” lub „Piędziesiątym”: nie widać „i” po „P”} piątym, nadniu szustym, miesiąca Sierpnia, roku bieżącego
+@line y=626
+ogodzinie, dwunastey wpułnocy, Oświadczaiąc iż iest spłodzone z Niego, y Zu-
+@line y=689
+zanny z Radomskich Trzydzieści Siedm, lat maiącey, Jego, Małżonki, y ze
+@line y=750
+zyczeniem Jego iest nadać mu Imię Kajetan, Po uczynieniu powyż-
+@line y=808
+szego Oświadczenia y Okazania dziecięcia w Przytomności Szczepana
+@line y=869
+Klimkiewicza, Maystra Konsztu Młynarskiego, liczącego lat Czterdzieści
+@line y=933
+ieden, w Puhaczowie zamieszkałego, tudzież Andrzeja Wroblewskiego.
+@line y=997
+Włościanina, liczącego lat Czterdzieści w Wsi Stareywsi{?odczyt niepewny: „Starey wsi” (Stara Wieś?) napisane razem; litery po „Sta” niejasne} w Gminie Puha-
+@line y=1063
+czowskiey położoney zamieszkałego, Poczem, Akt niniejszy Urodzenia
+@line y=1130
+poprzeczytaniu oneyż{?niepewne: „oneyż” (= onegoż, tegoż)?} Stawaiącym podpisany został przez Nas, ile ze
+@line y=1190
+Ociec y Swiadkowie pisać nieumieią
+
+@region signature | Podpis | x=600-1420
+@line y=1256
+Xiądz Tomasz Urbankiewicz Pleban Puhaczowski
+@line y=1320
+Urzędnik Cywilny.

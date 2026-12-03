@@ -114,6 +114,13 @@ window.MANIFEST = [
   "data": "documents/data/Jozef_Tuszewski_1818.js"
  },
  {
+  "id": "Kajetan_Trzaskowski_1813",
+  "title": "Kajetan Trzaskowski — akt urodzenia nr 33 (1813)",
+  "language": "pl",
+  "image": "documents/images/Kajetan_Trzaskowski_1813.jpeg",
+  "data": "documents/data/Kajetan_Trzaskowski_1813.js"
+ },
+ {
   "id": "Marianna_Grabowska_1833",
   "title": "Marianna Grabowska — akt urodzenia nr 5 (1833)",
   "language": "pl",
