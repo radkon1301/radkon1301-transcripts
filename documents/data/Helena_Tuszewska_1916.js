@@ -199,7 +199,7 @@ window.TRANSCRIPTS["Helena_Tuszewska_1916"] = {
         196,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "„h” napisane z pętelką, wygląda jak „k”",
        "s": null
       },
@@ -1506,7 +1506,7 @@ window.TRANSCRIPTS["Helena_Tuszewska_1916"] = {
         156,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "3. litera „r” lub „s” (Hashol), 4. „h” lub „k”",
        "s": null
       },
