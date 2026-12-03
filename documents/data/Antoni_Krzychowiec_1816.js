@@ -1485,7 +1485,7 @@ window.TRANSCRIPTS["Antoni_Krzychowiec_1816"] = {
         90,
         40
        ],
-       "u": true,
+       "u": false,
        "n": "czyta się jak „Andreja”; „rz” niepewne",
        "s": null
       },
