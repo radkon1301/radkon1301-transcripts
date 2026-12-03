@@ -65,6 +65,13 @@ window.MANIFEST = [
   "data": "documents/data/Franciszek_Skorniewski_1901.js"
  },
  {
+  "id": "Franciszka_Borys_1881",
+  "title": "Franciszka Borys — akt urodzenia nr 142 (1881)",
+  "language": "ru",
+  "image": "documents/images/Franciszka_Borys_1881.jpeg",
+  "data": "documents/data/Franciszka_Borys_1881.js"
+ },
+ {
   "id": "Franciszka_Krzychowiec_1844",
   "title": "Franciszka Krzychowiec — akt urodzenia nr 59 (1844)",
   "language": "pl",

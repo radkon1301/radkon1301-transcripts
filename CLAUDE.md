@@ -355,6 +355,15 @@ find to its table.
   (`Krzychowiec` reads "Knychowiec", `Trzydzieści` "Tnydzieści"); `Czerwca` starts with a big
   looped `C` and its `z` looks like `r`. The hour of birth is `w Pułnocy` (midnight). The trade
   `Konsztu Szewskiego` was settled by the long `ſ` that drops below the line, as in `Szesnastego`.
+- **Russian cursive (Franciszka 1881):** Akt 142, Puchaczów (Nadrybie), signed "Ксендзъ Петръ
+  Дутковскій" (Piotr Dutkowski, still parish priest); a regular, slanting hand with lines ~62 px
+  apart, falling ~20–30 px to the right. Words run together a lot (`воспріемникамиего`,
+  `поихъ`, `Актъсей`), so `tools/rebox.py` tiles were grouped by hand and a few edges set with `xN`.
+  The scribe writes slashes for brackets around the new-style date (`двадцатого Декабря … года/
+  первого Января … года`), `-ого` for `-аго` in most numerals, `въ деревни`, `четыри`, and
+  `двохъ` (the vowel has no descender, so it is not `у`). The capital `Р` of `Ратки`/`Ратковъ` is a
+  looped letter like a `Д`; the witness `Ломы` and the godfather `Ско-ренъ` are uncertain. The
+  scan is a PNG; it was saved as JPEG.
 - **Puchaczów / Puhaczów:** the town was also spelled "Puhaczów" (the 1829
   record writes "Puhaczowie", "z Puhaczowa"). This is a period variant, not a
   scribal error: transcribe whichever form is written.
@@ -391,3 +400,4 @@ find to its table.
 | Marianna_Skoczylas_1842 | pl | checked word by word; boxes set along each line with tools/rebox.py and checked in the word gallery; Akt 50, 3 July 1842, Puchaczów, born 1 July in Turowola; father Józef Skoczylas, farmer, 28; mother Maryanna "z Stępków" (uncertain); witnesses Franciszek "Marcinka" (40) and "Jakóba Lipca" (60); godparents Kajetan "Trzaskoski" and Agnieszka "Kurkowa" (both uncertain); "rodzicami iego" kept as written; priest Jakub Dutkowski; not yet reviewed by the user |
 | Franciszka_Trzaskowska_1878 | ru | checked word by word; boxes set with tools/rebox.py and by pixel, checked in the word gallery; Polish translation done; Akt 70, 30 Jul (11 Aug) 1878, Puchaczów; father Paweł "Тржес-коскій" (= Trzaskowski, uncertain), 30; mother Marianna "урожденной Закашевской", 25; witnesses Stanisław "Палюха" (Paluch) and Stanisław "Мар-цишевскаго" (uncertain); baptised by vicar "Кириломъ Кораль-скимъ" (uncertain); godparents Andrzej "Гротъ" and Marianna "Дармохваловая"; priest Piotr Dutkowski; = the bride of Piotr 1897; not yet reviewed by the user |
 | Antoni_Krzychowiec_1816 | pl | checked word by word; boxes set with tools/rebox.py and checked in the word gallery; Akt 21, 9 June 1816, Puchaczów, born 7 June at midnight in house nr 77; father Łukasz Krzychowiec, farmer, 35; mother Ewa "z Trzaskowskich", 26; witnesses Andrzej "Gorajewski", master shoemaker ("Maystra Konsztu Szewskiego"), 32, and Jan "Tuszewski", farmer, 37; "na dniu" written twice; first witness's name reads like "Andreja" (uncertain); priest Tomasz Urbankiewicz; not yet reviewed by the user |
+| Franciszka_Borys_1881 | ru | checked word by word; boxes set with tools/rebox.py and checked in the word gallery; Polish translation done; Akt 142, 20 Dec 1881 (1 Jan 1882 n.s.), Puchaczów, born 18 (30) Dec 1881 in Nadrybie; father Tomasz "Борисъ" (Borys), 42; mother Marianna "урожденной Ратковъ" (z Ratków), 42; witnesses Adam "Ратки" (Ratka, 40) and Jan "Ломы" (Łoma?, uncertain, 41); baptised by vicar Henryk Kowalski; godparents Józef "Скоренъ" (uncertain) and Marianna "Борисова"; priest Piotr Dutkowski; not yet reviewed by the user |
