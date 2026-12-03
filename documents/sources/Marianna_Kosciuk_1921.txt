@@ -1,0 +1,75 @@
+# Source transcription file (see CLAUDE.md, "Source format").
+# Used ONCE to create documents/data/<id>.js with tools/build_document.py.
+# After that, the .js data file is the source of truth (the website edits it).
+
+@id Marianna_Kosciuk_1921
+@title Marianna Kościuk — akt urodzenia nr 13 (1921)
+@image documents/images/Marianna_Kosciuk_1921.jpeg
+@original 15 KosciukMarianna1921.jpg
+@language pl
+@script Polish cursive (Latin script)
+@script_pl polskie pismo odręczne (alfabet łaciński)
+
+@fact Typ aktu = Akt urodzenia i chrztu nr 13
+@fact Miejsce = wieś Swory
+@fact Data spisania aktu = 30 stycznia 1921, godz. 16:00 (czwarta po południu)
+@fact Dziecko = Maryanna (Marianna) Kościuk, płeć żeńska
+@fact Data urodzenia = 22 stycznia 1921, godz. 3:00 rano, wieś Swory
+@fact Ojciec = Paweł Kościuk, 27 lat, gospodarz rolnik, zam. w Sworach
+@fact Matka = Antonina z Chwalczuków (Chwalczuk), 20 lat
+@fact Świadkowie = Franciszek Chwalczuk (26 l.) i Prokop Kościuk (50 l.), gospodarze rolnicy z Swor
+@fact Rodzice chrzestni = Franciszek Chwalczuk i Anna Hodun (nazwisko niepewne)
+@fact Chrzcił = ksiądz proboszcz (podpisany niżej)
+@fact Podpis = Ks. A. Turek (?), utrzymujący księgi stanu cywilnego (odczyt niepewny)
+
+@note Imię dziecka w tekście aktu zapisano „Maryanna”, na marginesie „Marjanna”.
+@note W słowie „popołudniu” (wiersz 3) litery „ło” są poprawione przez pisarza grubszą kreską.
+@note Nazwisko matki chrzestnej odczytano jako „Hodun”: wielka litera „H” ma na początku małą dodatkową kreskę, którą można wziąć za „J”.
+@note Podpis duchownego jest skrócony i niewyraźny; „Turek” to odczyt niepewny.
+@note Liczby ołówkiem w prawym górnym rogu (3 i 5) to późniejsze numeracje; nie są częścią aktu. Na dole widać początek następnego aktu (nr 14), którego nie transkrybowano.
+
+@region margin | Margines | x=1340-1580
+@line y=138
+№~13.
+@line y=214
+Swory
+@line y=288
+Marjanna
+@line y=358
+Kościuk
+
+@region body | Treść aktu | x=40-1320
+@line y=152
+Działo się we wsi Sworach, dnia trzydziestego stycznia ty-
+@line y=223
+siąc dziewięćset dwudziestego pierwszego roku o godzinie czwartej
+@line y=294
+popołudniu. Stawił się Paweł Kościuk, dwadzieścia -
+@line y=366
+siedm lat mający, gospodarz rolnik zamieszkały w Sworach, w
+@line y=435
+obecności: Franciszka Chwalczuka dwadzieścia sześć lat
+@line y=507
+i Prokopa Kościuka pięćdziesiąt lat mających, obydwóch
+@line y=581
+gospodarzy rolników zamieszkałych w Sworach i okazał nam
+@line y=650
+dziecię płci żeńskiej urodzone we wsi Sworach, dnia dwu-
+@line y=720
+dziestego drugiego stycznia roku bieżącego o godzinie
+@line y=791
+trzeciej rano z jego małżonki Antoniny z Chwalczu-
+@line y=860
+ków, dwadzieścia lat mającej. Dziecięciu temu na Chrzcie
+@line y=933
+świętym w dniu dzisiejszym odbytym przez księdza proboszcza
+@line y=1007
+niżej podpisanego nadane zostało imię Maryanna, a
+@line y=1074
+rodzicami jej chrzestnymi byli: Franciszek Chwalczuk i Anna
+@line y=1145
+Hodun{?nazwisko niepewne; H ma na początku dodatkową kreskę} - Akt ten stawającemu i świadkom przeczytany
+@line y=1218
+i przez nas tylko podpisany został. —
+@line y=1287
+Utrzymujący księgi stanu cywilnego Ks.~A.~Turek{?podpis niewyraźny; odczyt niepewny}

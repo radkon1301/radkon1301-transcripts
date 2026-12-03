@@ -383,6 +383,12 @@ find to its table.
   an acute or the dot of an `i` ("Osim-", as in 1818); the minims can't be counted at this size.
   The father's name is written `Walety`. `tools/rebox.py` tiles worked with `--ends y,y --up 20
   --down 9`; the tile lists printed for several lines in one run are easy to mix up.
+- **Polish cursive (Marianna Kościuk 1921):** Akt 13, village Swory, a clear, calligraphic
+  20th-century hand with lines ~70 px apart and almost level (falling ~7–15 px to the right);
+  the margin (number, village, name) is on the right. `Sw` of `Sworach` starts with a long loop,
+  `H` of `Hodun` has an extra small stroke at the start, `z` is like `r` (`trzydziestego`). The
+  automatic boxes drifted on lines 1, 4, 7–10, 12, 15–17; they were reset with `tools/rebox.py`.
+  The priest's signature (`Ks. A. Turek`?) is unread.
 - **Puchaczów / Puhaczów:** the town was also spelled "Puhaczów" (the 1829
   record writes "Puhaczowie", "z Puhaczowa"). This is a period variant, not a
   scribal error: transcribe whichever form is written.
@@ -423,3 +429,4 @@ find to its table.
 | Helena_Tuszewska_1916 | pl | checked word by word; boxes set with tools/rebox.py and checked in the word gallery; Akt 8, 23 Jan 1916, Puchaczów (written "Puhaczów"), born 17 Jan; father Jan Tuszewski, farmer, 49; mother Franciszka "z Borysów", 30; witnesses Jan "Świdorowski" (49) and Franciszek Trzaskowski (34); godparents Jan Świdorowski and Anna "Harhol" (uncertain: "Hashol"?); "trydzieści", "gospodary" as written; priest Konstanty Harasim; not yet reviewed by the user |
 | Kajetan_Trzaskowski_1813 | pl | checked word by word; boxes set along each line with tools/rebox.py and checked in the word gallery; Akt 33, 7 Aug 1813, Puchaczów, born 6 Aug at midnight in house no. 55; father Łukasz Trzaskowski, farmer, 45; mother Zuzanna "z Radomskich", 37; witnesses Szczepan Klimkiewicz, master miller (41), and Andrzej "Wroblewski", peasant (40), of "Stareywsi" (uncertain); house number "Pędziesiątym" and "oneyż" uncertain; priest Tomasz Urbankiewicz; not yet reviewed by the user |
 | Katarzyna_Kowalczyk_1821 | pl | checked word by word; boxes set with tools/rebox.py and checked in the word gallery; Akt 68, 30 Oct 1821, Puchaczów, born 29 Oct; father "Walety" (= Walenty) Kowalczyk, farmer, 22; mother Maryanna "z Ukalskich", 18; witnesses Antoni Bartnicki (cooper, 24) and Franciszek Tuszewski (farmer, 40); "Ośmsetnego"/"Ośmnaście" (or "Osim-") uncertain; priest Tomasz Urbankiewicz; not yet reviewed by the user |
+| Marianna_Kosciuk_1921 | pl | checked word by word; boxes set with tools/rebox.py and checked in the word gallery; Akt 13, 30 Jan 1921, Swory, born 22 Jan; father Paweł Kościuk, 27, farmer; mother Antonina "z Chwalczuków", 20; witnesses Franciszek Chwalczuk (26) and Prokop Kościuk (50); godparents Franciszek Chwalczuk and Anna "Hodun" (uncertain); child "Maryanna" (margin "Marjanna"); signature "Ks. A. Turek" uncertain; not yet reviewed by the user |
