@@ -168,7 +168,7 @@ window.TRANSCRIPTS["Agnieszka_Krzychowiec_1817"] = {
         84,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "zapewne „siódmego”; trzecia litera wygląda na „u”",
        "s": null
       },
@@ -855,7 +855,7 @@ window.TRANSCRIPTS["Agnieszka_Krzychowiec_1817"] = {
         85,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "zapewne „siódmym”; trzecia litera wygląda na „u”",
        "s": null
       },
@@ -1199,7 +1199,7 @@ window.TRANSCRIPTS["Agnieszka_Krzychowiec_1817"] = {
        "s": null
       },
       {
-       "t": "Agnieszka",
+       "t": "Agniszka",
        "b": [
         343,
         326,
@@ -1331,7 +1331,7 @@ window.TRANSCRIPTS["Agnieszka_Krzychowiec_1817"] = {
         121,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "tak w rękopisie: „Mieszczana” zamiast „Mieszczanina”",
        "s": null
       },
@@ -1422,7 +1422,7 @@ window.TRANSCRIPTS["Agnieszka_Krzychowiec_1817"] = {
         80,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "Nazwisko świadka niepewne: po „Lis” stoi „o” i litera podobna do „c”, ale tak ten pisarz łączy „ow” (por. „Puchaczowskim”, „Krzychowiec”).",
        "s": null
       },
@@ -1799,7 +1799,7 @@ window.TRANSCRIPTS["Agnieszka_Krzychowiec_1817"] = {
         80,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "pierwsza litera niewyraźna; „Xiądz” = Ksiądz",
        "s": null
       },
