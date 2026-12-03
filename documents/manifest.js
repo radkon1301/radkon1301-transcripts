@@ -65,6 +65,13 @@ window.MANIFEST = [
   "data": "documents/data/Franciszka_Krzychowiec_1844.js"
  },
  {
+  "id": "Franciszka_Trzaskowska_1878",
+  "title": "Franciszka Trzaskowska — akt urodzenia nr 70 (1878)",
+  "language": "ru",
+  "image": "documents/images/Franciszka_Trzaskowska_1878.jpeg",
+  "data": "documents/data/Franciszka_Trzaskowska_1878.js"
+ },
+ {
   "id": "Jan_Tuszewski_1866",
   "title": "Jan Tuszewski — akt urodzenia nr 63 (1866)",
   "language": "pl",

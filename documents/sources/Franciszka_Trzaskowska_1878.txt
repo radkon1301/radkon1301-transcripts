@@ -1,0 +1,74 @@
+# Source transcription file (see CLAUDE.md, "Source format").
+# Used ONCE to create documents/data/<id>.js with tools/build_document.py.
+# After that, the .js data file is the source of truth (the website edits it).
+# Only Akt 70 is transcribed. The start of Akt 71 at the bottom and the
+# margin of the facing page on the right (73 Nadrybie, 74) are left out.
+
+@id Franciszka_Trzaskowska_1878
+@title Franciszka Trzaskowska — akt urodzenia nr 70 (1878)
+@image documents/images/Franciszka_Trzaskowska_1878.jpeg
+@original 6 akt.franciszka Trzaskowska1878.png
+@language ru
+@script Russian cursive, pre-1918 orthography (ѣ, і, ъ)
+@script_pl rosyjskie pismo odręczne, pisownia sprzed 1918 r. (ѣ, і, ъ)
+
+@fact Typ aktu = Akt urodzenia i chrztu nr 70 (akta stanu cywilnego parafii Puchaczów)
+@fact Data spisania aktu = 30 lipca (11 sierpnia) 1878, godz. 16:00 („въ четыри часа по полудни”), osada Puchaczów
+@fact Dziecko = Franciszka (w akcie „Францишка”) Trzaskowska, płeć żeńska
+@fact Data urodzenia = 30 lipca (11 sierpnia) 1878, godz. 2 w nocy („сего дня … въ два часа по полуночи”), osada Puchaczów
+@fact Ojciec = Paweł Trzaskowski (w akcie „Павелъ Тржес-коскій”, odczyt niepewny), mieszczanin („посадникъ”) z Puchaczowa, 30 lat
+@fact Matka = Marianna z Zakaszewskich („Маріанны урожденной Закашевской”), 25 lat
+@fact Świadkowie = Stanisław Paluch („Станислава Палюха”, 32 l.) i Stanisław Marciszewski („Мар-цишевскаго”, niepewne; 45 l.), mieszczanie z Puchaczowa
+@fact Chrzest = w dniu spisania aktu; ochrzcił ks. Cyryl Koralski (?) („Ксендзомъ Кириломъ Коральскимъ”, odczyt niepewny), wikariusz; imię Franciszka
+@fact Rodzice chrzestni = Andrzej Grot („Андрей Гротъ”) i Marianna Darmochwałowa („Маріанна Дармохваловая”)
+@fact Podpisał = ks. Piotr Dutkowski, proboszcz parafii Puchaczów, urzędnik stanu cywilnego; zgłaszający i świadkowie pisać nie umieli
+@fact Rodzina = Ta Franciszka to najpewniej panna młoda z aktu małżeństwa Piotra Skurniewskiego z 1897 r. (Piotr_Skorniewski_1897): Franciszka Trzaskowska, 18 lat w styczniu 1897, córka Pawła Trzaskowskiego i Marianny z Zakaszewskich. Ojciec Paweł to zapewne Paweł Trzaskowski urodzony 15 października 1847 (Pawel_Trzaskowski_1847; 30 lat w sierpniu 1878 się zgadza), a matka to zapewne Marianna Zakaszewska urodzona 29 stycznia 1852 (Marianna_Zakaszewska_1852). Ojciec chrzestny Andrzej Grot jest może z rodziny Antoniego Grota, ojca chrzestnego Marianny w 1852 r.
+
+@note Data podwójna: „тридцатаго Іюля / одинадцатаго Августа” = 30 lipca według kalendarza juliańskiego (starego stylu), 11 sierpnia według gregoriańskiego (w XIX w. różnica 12 dni).
+@note Nazwisko ojca jest przeniesione: „Тржес-” na końcu wiersza 2 i „коскій” na początku wiersza 3. Czytam „Тржес-коскій” (= Trzaskowski; w polskim akcie z 1847 r. „Trzaskoski”, bez „w”); piąta litera to raczej „е” niż „а”, a pierwsza litera wiersza 3 („к”) styka się z linią marginesu. W akcie z 1897 r. to samo nazwisko zapisano „Тржасковская”.
+@note Wiek matki: „двадцати пяти” (25 lat). „т” w „пяти” ma tu wysoką formę z kropką u góry, jak w „Актъ” i „Гротъ”; od góry przecina je laska „у” z „полуночи” w wierszu wyżej. Marianna Zakaszewska z aktu z 1852 r. miałaby w sierpniu 1878 r. 26 lat; podany wiek bywa przybliżony.
+@note Imię i nazwisko księdza, który ochrzcił dziecko, są niepewne: „Кириломъ” (= Cyrylem; pierwsza litera to duże „К” z kropką, jak w „Ксендзомъ”) i „Кораль-скимъ” (duże „К” z dużą pętlą u góry).
+@note Nazwisko ojca chrzestnego „Гротъ”: „т” ma wysoką formę z kropką u góry, tak jak w „Актъ” w następnym wierszu; to nie „ж” ani „з”.
+@note Pisownia aktu zachowana: „четыри” (= четыре), „одинадцатаго” (jedno „н”), „жительствую-щіи”, „воспріемниками его” (formuła męska przy dziewczynce, zamiast „ея”), „Дармохваловая”. Pisarz łączy słowa: „апоихъ” (= а по ихъ), „неграмотностинами” (= неграмотности нами).
+
+@region margin | Margines | x=60-275
+@line y=120
+|m1| 70
+@line y=282
+Пухачовъ
+
+@region body | Treść aktu | x=280-1720
+@line y=113
+|1| Состоялось въ посадѣ Пухачовѣ /тридцатаго Іюля/ одинадцатаго Августа тысяча восем-
+@line y=174
+сотъ семьдесятъ восьмаго года въ четыри часа по полудни. |2| Явился лично Павелъ Тржес-{?5. litera е lub а; = Trzaskowski}
+@line y=228
+коскій{?pierwsza litera styka się z linią marginesu} посадникъ въ посадѣ Пухачовѣ жительствующій тридцати лѣтъ отъ роду.
+@line y=281
+въ присутствіи Станислава Палюха тридцати двухъ лѣтъ и Станислава Мар-
+@line y=337
+цишевскаго{?może Марцинкевскаго} сорока пяти лѣтъ отъ роду. посадники въ посадѣ Пухачовѣ жительствую-
+@line y=390
+щіи{?może щихъ} и предъявилъ намъ младенца женскаго пола объявляя что онъ рожденъ въ посадѣ
+@line y=446
+Пухачовѣ сего дня текущаго мѣсяца и года въ два часа по полуночи, отъ законной его же-
+@line y=494
+ны Маріанны урожденной Закашевской двадцати пяти{?„т” w wysokiej formie, przecięte laską z wiersza wyżej} лѣтъ отъ роду. |3| Младенцу
+@line y=542
+этому при святомъ Крещеніи совершенномъ сего числа Ксендзомъ Кириломъ{?pierwsza litera К z kropką; = Cyrylem} Кораль-{?nazwisko niepewne}
+@line y=600
+скимъ Викаріемъ дано имя Францишка а воспріемниками его были Андрей Гротъ
+@line y=647
+и Маріанна Дармохваловая. |4| Актъ сей объявляющему и свидѣтелямъ прочитанъ
+@line y=695
+апоихъ неграмотностинами подписанъ. — |5| Настоятель Пухачовскаго Прихода совер-
+@line y=750
+шающій Акты гражданскаго состоянія. — Ксендзъ~Петръ~Дутковскій
+
+@translation pl
+[m1] Nr 70. Puchaczów.
+[1] Działo się w osadzie Puchaczów trzydziestego lipca (jedenastego sierpnia) tysiąc osiemset siedemdziesiątego ósmego roku o czwartej godzinie po południu.
+[2] Stawił się osobiście Paweł Trzaskowski, mieszczanin zamieszkały w osadzie Puchaczów, lat trzydzieści, w obecności Stanisława Palucha, lat trzydzieści dwa, i Stanisława Marciszewskiego, lat czterdzieści pięć, mieszczan zamieszkałych w osadzie Puchaczów, i okazał nam dziecię płci żeńskiej, oświadczając, że urodziło się ono w osadzie Puchaczów dnia dzisiejszego bieżącego miesiąca i roku o drugiej godzinie po północy, z jego prawnej żony Marianny z domu Zakaszewskiej, lat dwadzieścia pięć.
+[3] Dziecięciu temu na chrzcie świętym, odprawionym dnia dzisiejszego przez księdza Cyryla Koralskiego, wikariusza, nadano imię Franciszka, a rodzicami chrzestnymi byli Andrzej Grot i Marianna Darmochwałowa.
+[4] Akt ten zgłaszającemu i świadkom przeczytano, a z powodu ich niepiśmienności przez nas podpisano.
+[5] Proboszcz parafii Puchaczów, pełniący obowiązki urzędnika stanu cywilnego — ksiądz Piotr Dutkowski.
