@@ -776,14 +776,14 @@ window.TRANSCRIPTS["Kajetan_Trzaskowski_1813"] = {
      "y": 562,
      "words": [
       {
-       "t": "Pędziesiątym",
+       "t": "Piędziesiątym",
        "b": [
         70,
         533,
         215,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "„Pędziesiątym” lub „Piędziesiątym”: nie widać „i” po „P”",
        "s": null
       },
@@ -1638,7 +1638,7 @@ window.TRANSCRIPTS["Kajetan_Trzaskowski_1813"] = {
         197,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "odczyt niepewny: „Starey wsi” (Stara Wieś?) napisane razem; litery po „Sta” niejasne",
        "s": null
       },
@@ -1787,14 +1787,14 @@ window.TRANSCRIPTS["Kajetan_Trzaskowski_1813"] = {
        "s": null
       },
       {
-       "t": "oneyż",
+       "t": "onegoż",
        "b": [
         331,
         1119,
         148,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "niepewne: „oneyż” (= onegoż, tegoż)?",
        "s": null
       },
