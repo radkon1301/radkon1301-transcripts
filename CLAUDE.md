@@ -339,6 +339,14 @@ find to its table.
   formula "rodzicami iego Chrzestnymi" for a girl. The godparents' surnames are hard: the capital
   of `Trzaskoski` has the shape of the `T` of `Turowoli`, but the middle reads like "-wal·-" with no
   long `ſ`; `Kurkowa` starts with the 1842 `K` (a `V` with a big loop on the left).
+- **Polish cursive (Marianna Tuszewska 1824):** Akt 65, Puchaczów, signed "Xiądz Franciszek
+  Brzozowski Administrator" (the priest of 1833); a fluent, slanted hand with lines ~52 px apart,
+  rising ~20–45 px to the right, so pass `--ends` (from `tools/find_lines.py` on the left and right
+  thirds) to `tools/rebox.py`. The scribe writes `osmsetnego` (no `i`), `Puhaczowie`, `Parafij`;
+  `o` before `godzinie` is a filled dot. He repeats word starts (`ok. okazał`, `dzinie dzinie`).
+  `Oyciec` looks like "Bycie". The inbox file was named "Antonina 1824", but the child is
+  `Maryanna`; Antonina (1822) is her elder sister (same parents, same house nr 65). The first witness's
+  surname (`Siudlekiego`) is uncertain.
 - **Puchaczów / Puhaczów:** the town was also spelled "Puhaczów" (the 1829
   record writes "Puhaczowie", "z Puhaczowa"). This is a period variant, not a
   scribal error: transcribe whichever form is written.
@@ -373,3 +381,4 @@ find to its table.
 | Andrzej_Skorniewski_1816 | pl | banns record (second banns, 4 Feb 1816, Puchaczów, nr 8), checked word by word; boxes set along each line with tools/rebox.py and checked in the word gallery; groom Andrzej "Skorniowski", farmer, 24, parents Wojciech and "Marjanny" Skorniowski; bride Franciszka "Kwaśniowska" (letters "wa" corrected by the scribe), 17, parents Kasper and Tekla Kwaśniowski; "cztyry" written for cztery; "Sprawujący", "przybitą"; priest Tomasz Urbankiewicz; readings confirmed by the user |
 | Agnieszka_Krzychowiec_1817 | pl | checked word by word; boxes set with tools/rebox.py and checked in the word gallery; Akt 72, 27 Dec 1817, Puchaczów; father Ignacy Krzychowiec, farmer and townsman, 32; mother Franciszka "z Ukalskich", 25; witnesses Szczepan Klimkiewicz ("Mieszczana") and Mikołaj "Lisowskiego" (uncertain); "oswiaczaiąc", "siudmego" as written; priest Tomasz Urbankiewicz; not yet reviewed by the user |
 | Marianna_Skoczylas_1842 | pl | checked word by word; boxes set along each line with tools/rebox.py and checked in the word gallery; Akt 50, 3 July 1842, Puchaczów, born 1 July in Turowola; father Józef Skoczylas, farmer, 28; mother Maryanna "z Stępków" (uncertain); witnesses Franciszek "Marcinka" (40) and "Jakóba Lipca" (60); godparents Kajetan "Trzaskoski" and Agnieszka "Kurkowa" (both uncertain); "rodzicami iego" kept as written; priest Jakub Dutkowski; not yet reviewed by the user |
+| Marianna_Tuszewska_1824 | pl | checked word by word; boxes set along each sloping line with tools/rebox.py and checked in the word gallery; Akt 65, 5 Dec 1824, Puchaczów, house nr 65; inbox file named "Antonina", but the child is "Maryanna" (sister of Antonina 1822); father Maciej Tuszewski, farmer, 30; mother Jadwiga "z Skorniowskich", "dziewiętnaście" (20 in 1822); witnesses Michał "Siudlekiego" (uncertain) and Franciszek "Mistala", townsmen; "Oyciec" uncertain; signature "Woyciech Kwaśniowski" from Akt 64 at the top; priest Franciszek Brzozowski; not yet reviewed by the user |
