@@ -231,7 +231,7 @@ window.TRANSCRIPTS["Katarzyna_Kowalczyk_1821"] = {
         118,
         29
        ],
-       "u": true,
+       "u": false,
        "n": "nad „m” kreska: akcent („Ośm-”) albo kropka „i” („Osim-”)",
        "s": null
       },
@@ -620,7 +620,7 @@ window.TRANSCRIPTS["Katarzyna_Kowalczyk_1821"] = {
         70,
         29
        ],
-       "u": true,
+       "u": false,
        "n": "tak w rękopisie, bez „n”; = Walenty",
        "s": null
       },
@@ -978,7 +978,7 @@ window.TRANSCRIPTS["Katarzyna_Kowalczyk_1821"] = {
         41,
         29
        ],
-       "u": true,
+       "u": false,
        "n": "skrót: „miesiąca”",
        "s": null
       },
@@ -1091,7 +1091,7 @@ window.TRANSCRIPTS["Katarzyna_Kowalczyk_1821"] = {
         128,
         29
        ],
-       "u": true,
+       "u": false,
        "n": "litery „wia” poprawiane przez pisarza",
        "s": null
       },
@@ -1211,7 +1211,7 @@ window.TRANSCRIPTS["Katarzyna_Kowalczyk_1821"] = {
         109,
         29
        ],
-       "u": true,
+       "u": false,
        "n": "nad „m” kreska: akcent („Ośm-”) albo kropka „i” („Osim-”)",
        "s": null
       },
