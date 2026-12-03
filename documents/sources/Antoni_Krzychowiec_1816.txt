@@ -1,0 +1,78 @@
+# Source transcription file (see CLAUDE.md, "Source format").
+# Used ONCE to create documents/data/<id>.js with tools/build_document.py.
+# After that, the .js data file is the source of truth (the website edits it).
+
+@id Antoni_Krzychowiec_1816
+@title Antoni Krzychowiec — akt urodzenia nr 21 (1816)
+@image documents/images/Antoni_Krzychowiec_1816.jpeg
+@original 9 AntoniKrzychowiec1816.png
+@language pl
+@script Polish cursive (Latin script), early 19th-century orthography (long s, i for j, -ey)
+@script_pl polskie pismo odręczne (alfabet łaciński), pisownia z początku XIX w. (długie s, „i” zamiast „j”, „-ey”)
+
+@fact Typ aktu = Akt urodzenia nr 21, akta stanu cywilnego gminy Puchaczów
+@fact Data spisania aktu = 9 czerwca 1816, godz. 3:00 po południu
+@fact Urzędnik = ks. Tomasz Urbankiewicz, pleban puchaczowski, urzędnik stanu cywilnego
+@fact Dziecko = Antoni Krzychowiec, płeć męska
+@fact Data urodzenia = 7 czerwca 1816, o północy, w domu ojca nr 77 w Puchaczowie
+@fact Ojciec = Łukasz Krzychowiec, rolnik, 35 lat, zam. w Puchaczowie
+@fact Matka = Ewa z Trzaskowskich, 26 lat
+@fact Świadkowie = Andrzej Gorajewski, majster kunsztu szewskiego, 32 lata; Jan Tuszewski, rolnik, 37 lat; obaj zam. w Puchaczowie
+@fact Podpisał = ks. Tomasz Urbankiewicz, pleban puchaczowski, urzędnik stanu cywilnego; ojciec i świadkowie pisać nie umieli
+
+@note Akt urodzenia nie wspomina o chrzcie: to akt stanu cywilnego (od 1808 r. prowadzony przez proboszcza jako urzędnika stanu cywilnego).
+@note Pisarz pisze „Puhaczowskim”, „Puhaczowie” (wariant nazwy Puchaczów), „Męzkiey”, „Siudmem” (siódmym), „Konsztu” (kunsztu), „Maystra”, „Pułnocy” (północy); transkrypcja zachowuje tę pisownię.
+@note Data urodzenia: „na dniu Siudmem miesiąca Czerwca … ogodzinie Dwunastey w Pułnocy”, tj. 7 czerwca 1816 o północy. Pisarz powtórzył słowa „na dniu” na przełomie wierszy 8 i 9 („na / dniu na dniu”); transkrypcja zachowuje powtórzenie.
+@note Nazwa miesiąca „Czerwca” (wiersze 2 i 9): wielkie „C” z dużą pętlą, „z” wygląda jak „r”. Sąsiednie akty nr 19 i 20 na lewej stronie są z maja, co się zgadza.
+@note W tej ręce „rz” wygląda jak „n” („Krzychowiec” wygląda jak „Knychowiec”, „Trzydzieści” jak „Tnydzieści”), tak jak w zapowiedziach Andrzeja Skorniowskiego z 1816 r. (ten sam pleban).
+@note Imię pierwszego świadka czyta się jak „Andreja”; litery między „d” a „j” to zapewne „rz” (niepewne). Zawód „Maystra Konsztu Szewskiego”: długie „ſ” przed „k” schodzi poniżej linii, jak w „Szesnastego”.
+@note Drugi świadek, Jan Tuszewski („Tuszewskiego”), może być krewnym rodziny Tuszewskich z innych aktów (np. Antoniny 1822). Matka, Ewa z Trzaskowskich, nosi nazwisko rodziny Trzaskowskich z aktów z 1822 i 1847 r.
+@note Na skanie widać też lewą stronę z aktami nr 19 i 20 oraz początek aktu nr 22 pod podpisem; nie są transkrybowane. Pieczątka „SPPCDL” i numer strony „11” to późniejsze oznaczenia.
+
+@region header | Nagłówek | x=975-1100
+@line y=78
+№~21.
+
+@region body | Treść aktu | x=950-1720
+@line y=115
+Roku Tysiącznego Osmset Szesnastego. Dnia Dziewiątego
+@line y=146
+miesiąca Czerwca. ogodzinie. trzeciey popołudniu —
+@line y=183
+Przed Nami Plebanem Puhaczowskim, Sprawuiącym Obowiązki
+@line y=213
+Urzędnika Stanu Cywilnego, Gminy Puhaczowskiey Powiatu
+@line y=243
+Chełmskiego, w Departamencie Lubelskim, Stawił się Łukasz
+@line y=275
+Krzychowiec Rolnik liczący lat Trzydzieści pięć w Puhaczowie za-
+@line y=310
+mieszkały, y okazał Nam Dziecię płci Męzkiey, które się Uro-
+@line y=350
+dziło wdomu Jego pod Numerem, Siedemdziesiątym Siudmem, na
+@line y=385
+dniu na dniu Siudmem miesiąca Czerwca, roku bieżącego, ogodzi-
+@line y=415
+nie. Dwunastey w Pułnocy. Oswiadczaiąc iż iest Spłodzone z Nie-
+@line y=447
+go, y Ewy z Trzaskowskich Dwadzieścia Sześć lat maiącey Jego Mał-
+@line y=480
+żonki, y iż życzeniem Jego iest nadać mu Imie Antoni, Po Uczy-
+@line y=523
+nieniu powyższego Oswiadczenia y okazania dziecięcia, w przytomno-
+@line y=554
+ści Andrzeja{?czyta się jak „Andreja”; „rz” niepewne} Gorajewskiego. Maystra Konsztu Szewskiego, liczą-
+@line y=590
+cego lat Trzydzieści dwa. w Puhaczowie Zamieszkałego. tudzież
+@line y=621
+Jana Tuszewskiego, Rolnika, liczącego lat Trzydzieści siedm także
+@line y=652
+w Puhaczowie zamieszkałego, Poczem Akt ninieyszy Urodzenia, po prze-
+@line y=686
+czytaniu Onegoż Stawaiącym podpisany został przez Nas. ile że
+@line y=716
+Ociec y Swiadkowie pisać nieumieią —
+@line y=745
+Xiądz Tomasz Urbankiewicz Pleban Puhaczowski Urzę-
+@line y=776
+dnik Stanu Cywilnego

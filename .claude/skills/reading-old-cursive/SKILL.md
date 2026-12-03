@@ -112,6 +112,7 @@ Kłembukowski ("Kłembukowska", 1822 banns; capital = `K` of `Katarzyny`; the sa
 Skórnieski/Kwaśnieski/Graboska (1851 marriage, `w` dropped), Ignacy Krzychowiec ("Krzychowca", 1851), Dudziński ("Dudzinskie-go", 1851, uncertain), "Kłębukowskich" (1851, = Kłembukowski).
 Ignacy Krzychowiec (father, 1817; = the witness of 1851), "z Ukalskich" (1817), Szczepan Klimkiewicz and Mikołaj Lisowski (uncertain) (1817).
 Skoczylas (Józef, Turowola, 1842), "z Stępków" (uncertain), Marcinek ("Marcinka"), Lipiec ("Jakóba Lipca"), and, uncertain: Trzaskoski (Kajetan) and Kurkowa (Agnieszka) (1842, Akt 50).
+Łukasz Krzychowiec (father, 1816), "z Trzaskowskich" (Ewa, 1816), Gorajewski (Andrzej, master shoemaker, 1816), Jan Tuszewski (witness, 1816).
 Priests: Tomasz Urbankiewicz (1816, 1817, 1818, 1822), Jakub Dutkowski (1842, 1844), Piotr Dutkowski (1847, 1851, 1852),
 Antoni Ostrowski (1897, 1901, administrator of Puchaczów parish).
 M. Wrześniewski (1839, administrator of Puchaczów parish; signs "X: MWrzesniewski").
