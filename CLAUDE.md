@@ -339,6 +339,12 @@ find to its table.
   formula "rodzicami iego Chrzestnymi" for a girl. The godparents' surnames are hard: the capital
   of `Trzaskoski` has the shape of the `T` of `Turowoli`, but the middle reads like "-wal·-" with no
   long `ſ`; `Kurkowa` starts with the 1842 `K` (a `V` with a big loop on the left).
+- **Polish cursive (Helena 1916):** Akt 8, Puchaczów, a clear, regular hand of the civil-registry
+  clerk (Ks. Konstanty Harasim, administrator); lines ~46 px apart and level, so the `tools/rebox.py`
+  tiles worked almost everywhere. The scribe writes `Puhaczów`/`Puhaczowie`; in line 1 the `h` has a
+  knot and looks like `k`. `t` is tall with a loop and looks like `d` (`trzeciego`, `Konstantego`); `z`
+  looks like `r`. Before `y` the `z` of `rz` is not written: `trydzieści`, `gospodary` (but
+  `gospodarz`). Acts 4–7 and 9 on the same scan are in the same hand.
 - **Puchaczów / Puhaczów:** the town was also spelled "Puhaczów" (the 1829
   record writes "Puhaczowie", "z Puhaczowa"). This is a period variant, not a
   scribal error: transcribe whichever form is written.
@@ -373,3 +379,4 @@ find to its table.
 | Andrzej_Skorniewski_1816 | pl | banns record (second banns, 4 Feb 1816, Puchaczów, nr 8), checked word by word; boxes set along each line with tools/rebox.py and checked in the word gallery; groom Andrzej "Skorniowski", farmer, 24, parents Wojciech and "Marjanny" Skorniowski; bride Franciszka "Kwaśniowska" (letters "wa" corrected by the scribe), 17, parents Kasper and Tekla Kwaśniowski; "cztyry" written for cztery; "Sprawujący", "przybitą"; priest Tomasz Urbankiewicz; readings confirmed by the user |
 | Agnieszka_Krzychowiec_1817 | pl | checked word by word; boxes set with tools/rebox.py and checked in the word gallery; Akt 72, 27 Dec 1817, Puchaczów; father Ignacy Krzychowiec, farmer and townsman, 32; mother Franciszka "z Ukalskich", 25; witnesses Szczepan Klimkiewicz ("Mieszczana") and Mikołaj "Lisowskiego" (uncertain); "oswiaczaiąc", "siudmego" as written; priest Tomasz Urbankiewicz; not yet reviewed by the user |
 | Marianna_Skoczylas_1842 | pl | checked word by word; boxes set along each line with tools/rebox.py and checked in the word gallery; Akt 50, 3 July 1842, Puchaczów, born 1 July in Turowola; father Józef Skoczylas, farmer, 28; mother Maryanna "z Stępków" (uncertain); witnesses Franciszek "Marcinka" (40) and "Jakóba Lipca" (60); godparents Kajetan "Trzaskoski" and Agnieszka "Kurkowa" (both uncertain); "rodzicami iego" kept as written; priest Jakub Dutkowski; not yet reviewed by the user |
+| Helena_Tuszewska_1916 | pl | checked word by word; boxes set with tools/rebox.py and checked in the word gallery; Akt 8, 23 Jan 1916, Puchaczów (written "Puhaczów"), born 17 Jan; father Jan Tuszewski, farmer, 49; mother Franciszka "z Borysów", 30; witnesses Jan "Świdorowski" (49) and Franciszek Trzaskowski (34); godparents Jan Świdorowski and Anna "Harhol" (uncertain: "Hashol"?); "trydzieści", "gospodary" as written; priest Konstanty Harasim; not yet reviewed by the user |
