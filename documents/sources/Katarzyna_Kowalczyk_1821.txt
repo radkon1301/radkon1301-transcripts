@@ -1,0 +1,64 @@
+# Source transcription file (see CLAUDE.md, "Source format").
+# Used ONCE to create documents/data/<id>.js with tools/build_document.py.
+# After that, the .js data file is the source of truth (the website edits it).
+
+@id Katarzyna_Kowalczyk_1821
+@title Katarzyna Kowalczyk — akt urodzenia nr 68 (1821)
+@image documents/images/Katarzyna_Kowalczyk_1821.jpeg
+@original 13 katarzyna Kowalczyk1821(1).png
+@language pl
+@script Polish cursive (Latin script), early 19th-century orthography (long s, i for j, -ey)
+@script_pl polskie pismo odręczne (alfabet łaciński), pisownia z początku XIX w. (długie s, „i” zamiast „j”, „-ey”)
+
+@fact Typ aktu = Akt urodzenia nr 68, akta stanu cywilnego gminy Puchaczów
+@fact Data spisania aktu = 30 października 1821, godz. 6:00 wieczorem
+@fact Urzędnik = ks. Tomasz Urbankiewicz, pleban puchaczowski, urzędnik stanu cywilnego
+@fact Dziecko = Katarzyna Kowalczyk, płeć żeńska
+@fact Data urodzenia = 29 października 1821, godz. 15:00, w domu ojca nr 10 w Puchaczowie
+@fact Ojciec = Walenty („Walety”) Kowalczyk, rolnik, 22 lata, zam. w Puchaczowie
+@fact Matka = Maryanna z Ukalskich, 18 lat
+@fact Świadkowie = Antoni Bartnicki, bednarz, 24 lata; Franciszek Tuszewski, rolnik, 40 lat; obaj zam. w Puchaczowie
+@fact Podpisał = ks. Tomasz Urbankiewicz, pleban puchaczowski, urzędnik stanu cywilnego; ojciec i świadkowie pisać nie umieli
+
+@note Akt urodzenia nie wspomina o chrzcie: to akt stanu cywilnego (od 1808 r. prowadzony przez proboszcza jako urzędnika stanu cywilnego).
+@note Imię ojca zapisano „Walety” (bez „n”); zapewne Walenty. Pisarz pisze też „Puhaczów” (dawny wariant nazwy Puchaczów), „Ociec”, „iest”, „Jmie”, „trzeciey”, „maiącey”, „ninieyszy”, „Woiewodztwie”, „ileze” (= ile że, łącznie); transkrypcja zachowuje tę pisownię.
+@note „Ośmsetnego” i „Ośmnaście”: nad „m” stoi krótka kreska. Odczytano ją jako akcent („Ośm-”), ale może to być kropka litery „i” przesunięta nad „m” („Osim-”), jak w akcie Józefa Tuszewskiego z 1818 r. tego samego plebana. Skan jest mały i liczby laseczek nie da się pewnie policzyć.
+@note W słowie „Oswiadczaiąc” (początek 7. wiersza) pisarz poprawiał litery „wia”.
+@note Matka, Maryanna z Ukalskich, nosi to samo nazwisko co Franciszka z Ukalskich, matka Agnieszki Krzychowiec (1817), i świadek „Ukalski” z 1842 r. Antoni Bartnicki i Franciszek Tuszewski to nazwiska znane z innych aktów tej parafii.
+@note U góry skanu widać koniec poprzedniego aktu (nr 67) z podpisem tego samego plebana; u dołu początek następnego aktu (nr 69, z 10 listopada 1821 r.), który nie jest transkrybowany. Krzyżyk na prawym marginesie przy 5. wierszu i cyfra w prawym dolnym rogu nie są transkrybowane.
+
+@region prev | Koniec poprzedniego aktu | x=40-940
+@line y=21
+pisać nieumieią. X.~Tomasz Urbankiewicz Pleban Puhaczowski U.S.C.
+
+@region header | Numer aktu | x=20-260
+@line y=65
+Nro 68.
+
+@region body | Treść aktu | x=20-965
+@line y=113
+Roku Tysiącznego Ośmsetnego{?nad „m” kreska: akcent („Ośm-”) albo kropka „i” („Osim-”)} dwudziestego pierwszego dnia Trzydziestego, miesiąca Pazdziernika
+@line y=143
+o godzinie Szostey w Wieczor, Przed Nami Plebanem Puhaczowskim Sprawuiącym Obowiązki Urzę-
+@line y=175
+dnika Stanu Cywilnego Gminy Puhaczowskiey Powiatu Chełmskiego w Woiewodztwie Lubelskiem{?końcówka niepewna: „-kiem” albo „-kiey”}
+@line y=207
+Stawił się Walety{?tak w rękopisie, bez „n”; = Walenty} Kowalczyk Rolnik liczący lat dwadzieścia dwa, w Puhaczowie Zamieszkały
+@line y=238
+i Okazał nam dziecię Płci Żeńskiey które się Urodziło w domu Jego pod Numerem dziesiątym
+@line y=270
+na dniu dwudziestym dziewiątym mie{?skrót: „miesiąca”} Pazdziernika, roku bieżącego, o godzinie trzeciey po południu
+@line y=304
+Oswiadczaiąc{?litery „wia” poprawiane przez pisarza} iż iest Spłodzone z Niego i Maryanny z Ukalskich Ośmnaście{?nad „m” kreska: akcent („Ośm-”) albo kropka „i” („Osim-”)} lat maiącey Jego
+@line y=338
+Małżonki, i że życzeniem Jego iest nadać mu Jmie Katarzyna po uczynieniu powyższego Oswia-
+@line y=368
+czenia i Okazania Dziecięcia w Przytomności Antoniego Bartnickiego Bednarza liczącego
+@line y=400
+lat Dwadzieścia Cztery w Puhaczowie Zamieszkałego Tudzież Franciszka Tuszewskiego
+@line y=430
+Rolnika liczącego lat Czterdzieści także w Puhaczowie zamieszkałego. Poczem Akt ninieyszy
+@line y=462
+Urodzenia po przeczytaniu onegoż Stawaiącym podpisany został przez nas ileze Ociec i Swiad-
+@line y=497
+kowie pisać nieumieią Xiądz Tomasz Urbankiewicz Pleban Puhaczowski Urz. Akt. Cywilnego.

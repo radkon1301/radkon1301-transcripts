@@ -377,6 +377,12 @@ find to its table.
   `Ł` has only a small tick for its bar (`Łukasz`); `ł` is a long bar through a tall loop
   (`Młynarskiego`). Words are joined (`ogodzinie`, `nadniu`, `wpułnocy`, `poprzeczytaniu`).
   The witness's village (`Stareywsi`?) and `Pędziesiątym` (no `i`?) are uncertain.
+- **Polish cursive (Katarzyna 1821):** Akt 68, Puchaczów, a small scan (974 px wide) in the hand of
+  Tomasz Urbankiewicz's scribe (as 1817/1822); lines ~31 px apart and level. `ć` looks like `e`
+  (`nadać mu` reads like "nadaemu"). In `Ośmsetnego`/`Ośmnaście` a short stroke stands over the `m`:
+  an acute or the dot of an `i` ("Osim-", as in 1818); the minims can't be counted at this size.
+  The father's name is written `Walety`. `tools/rebox.py` tiles worked with `--ends y,y --up 20
+  --down 9`; the tile lists printed for several lines in one run are easy to mix up.
 - **Puchaczów / Puhaczów:** the town was also spelled "Puhaczów" (the 1829
   record writes "Puhaczowie", "z Puhaczowa"). This is a period variant, not a
   scribal error: transcribe whichever form is written.
@@ -416,3 +422,4 @@ find to its table.
 | Franciszka_Borys_1881 | ru | checked word by word; boxes set with tools/rebox.py and checked in the word gallery; Polish translation done; Akt 142, 20 Dec 1881 (1 Jan 1882 n.s.), Puchaczów, born 18 (30) Dec 1881 in Nadrybie; father Tomasz "Борисъ" (Borys), 42; mother Marianna "урожденной Ратковъ" (z Ratków), 42; witnesses Adam "Ратки" (Ratka, 40) and Jan "Ломы" (Łoma?, uncertain, 41); baptised by vicar Henryk Kowalski; godparents Józef "Скоренъ" (uncertain) and Marianna "Борисова"; priest Piotr Dutkowski; not yet reviewed by the user |
 | Helena_Tuszewska_1916 | pl | checked word by word; boxes set with tools/rebox.py and checked in the word gallery; Akt 8, 23 Jan 1916, Puchaczów (written "Puhaczów"), born 17 Jan; father Jan Tuszewski, farmer, 49; mother Franciszka "z Borysów", 30; witnesses Jan "Świdorowski" (49) and Franciszek Trzaskowski (34); godparents Jan Świdorowski and Anna "Harhol" (uncertain: "Hashol"?); "trydzieści", "gospodary" as written; priest Konstanty Harasim; not yet reviewed by the user |
 | Kajetan_Trzaskowski_1813 | pl | checked word by word; boxes set along each line with tools/rebox.py and checked in the word gallery; Akt 33, 7 Aug 1813, Puchaczów, born 6 Aug at midnight in house no. 55; father Łukasz Trzaskowski, farmer, 45; mother Zuzanna "z Radomskich", 37; witnesses Szczepan Klimkiewicz, master miller (41), and Andrzej "Wroblewski", peasant (40), of "Stareywsi" (uncertain); house number "Pędziesiątym" and "oneyż" uncertain; priest Tomasz Urbankiewicz; not yet reviewed by the user |
+| Katarzyna_Kowalczyk_1821 | pl | checked word by word; boxes set with tools/rebox.py and checked in the word gallery; Akt 68, 30 Oct 1821, Puchaczów, born 29 Oct; father "Walety" (= Walenty) Kowalczyk, farmer, 22; mother Maryanna "z Ukalskich", 18; witnesses Antoni Bartnicki (cooper, 24) and Franciszek Tuszewski (farmer, 40); "Ośmsetnego"/"Ośmnaście" (or "Osim-") uncertain; priest Tomasz Urbankiewicz; not yet reviewed by the user |

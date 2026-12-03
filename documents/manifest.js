@@ -121,6 +121,13 @@ window.MANIFEST = [
   "data": "documents/data/Kajetan_Trzaskowski_1813.js"
  },
  {
+  "id": "Katarzyna_Kowalczyk_1821",
+  "title": "Katarzyna Kowalczyk — akt urodzenia nr 68 (1821)",
+  "language": "pl",
+  "image": "documents/images/Katarzyna_Kowalczyk_1821.jpeg",
+  "data": "documents/data/Katarzyna_Kowalczyk_1821.js"
+ },
+ {
   "id": "Marianna_Grabowska_1833",
   "title": "Marianna Grabowska — akt urodzenia nr 5 (1833)",
   "language": "pl",
