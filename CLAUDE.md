@@ -339,6 +339,12 @@ find to its table.
   formula "rodzicami iego Chrzestnymi" for a girl. The godparents' surnames are hard: the capital
   of `Trzaskoski` has the shape of the `T` of `Turowoli`, but the middle reads like "-wal·-" with no
   long `ſ`; `Kurkowa` starts with the 1842 `K` (a `V` with a big loop on the left).
+- **Polish cursive (Marianna Kościuk 1921):** Akt 13, village Swory, a clear, calligraphic
+  20th-century hand with lines ~70 px apart and almost level (falling ~7–15 px to the right);
+  the margin (number, village, name) is on the right. `Sw` of `Sworach` starts with a long loop,
+  `H` of `Hodun` has an extra small stroke at the start, `z` is like `r` (`trzydziestego`). The
+  automatic boxes drifted on lines 1, 4, 7–10, 12, 15–17; they were reset with `tools/rebox.py`.
+  The priest's signature (`Ks. A. Turek`?) is unread.
 - **Puchaczów / Puhaczów:** the town was also spelled "Puhaczów" (the 1829
   record writes "Puhaczowie", "z Puhaczowa"). This is a period variant, not a
   scribal error: transcribe whichever form is written.
@@ -373,3 +379,4 @@ find to its table.
 | Andrzej_Skorniewski_1816 | pl | banns record (second banns, 4 Feb 1816, Puchaczów, nr 8), checked word by word; boxes set along each line with tools/rebox.py and checked in the word gallery; groom Andrzej "Skorniowski", farmer, 24, parents Wojciech and "Marjanny" Skorniowski; bride Franciszka "Kwaśniowska" (letters "wa" corrected by the scribe), 17, parents Kasper and Tekla Kwaśniowski; "cztyry" written for cztery; "Sprawujący", "przybitą"; priest Tomasz Urbankiewicz; readings confirmed by the user |
 | Agnieszka_Krzychowiec_1817 | pl | checked word by word; boxes set with tools/rebox.py and checked in the word gallery; Akt 72, 27 Dec 1817, Puchaczów; father Ignacy Krzychowiec, farmer and townsman, 32; mother Franciszka "z Ukalskich", 25; witnesses Szczepan Klimkiewicz ("Mieszczana") and Mikołaj "Lisowskiego" (uncertain); "oswiaczaiąc", "siudmego" as written; priest Tomasz Urbankiewicz; not yet reviewed by the user |
 | Marianna_Skoczylas_1842 | pl | checked word by word; boxes set along each line with tools/rebox.py and checked in the word gallery; Akt 50, 3 July 1842, Puchaczów, born 1 July in Turowola; father Józef Skoczylas, farmer, 28; mother Maryanna "z Stępków" (uncertain); witnesses Franciszek "Marcinka" (40) and "Jakóba Lipca" (60); godparents Kajetan "Trzaskoski" and Agnieszka "Kurkowa" (both uncertain); "rodzicami iego" kept as written; priest Jakub Dutkowski; not yet reviewed by the user |
+| Marianna_Kosciuk_1921 | pl | checked word by word; boxes set with tools/rebox.py and checked in the word gallery; Akt 13, 30 Jan 1921, Swory, born 22 Jan; father Paweł Kościuk, 27, farmer; mother Antonina "z Chwalczuków", 20; witnesses Franciszek Chwalczuk (26) and Prokop Kościuk (50); godparents Franciszek Chwalczuk and Anna "Hodun" (uncertain); child "Maryanna" (margin "Marjanna"); signature "Ks. A. Turek" uncertain; not yet reviewed by the user |

@@ -93,6 +93,13 @@ window.MANIFEST = [
   "data": "documents/data/Marianna_Grabowska_1833.js"
  },
  {
+  "id": "Marianna_Kosciuk_1921",
+  "title": "Marianna Kościuk — akt urodzenia nr 13 (1921)",
+  "language": "pl",
+  "image": "documents/images/Marianna_Kosciuk_1921.jpeg",
+  "data": "documents/data/Marianna_Kosciuk_1921.js"
+ },
+ {
   "id": "Marianna_Radko_1839",
   "title": "Marianna Radko — akt urodzenia nr 36 (1839)",
   "language": "pl",
