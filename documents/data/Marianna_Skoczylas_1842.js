@@ -1602,5 +1602,6 @@ window.TRANSCRIPTS["Marianna_Skoczylas_1842"] = {
  "status": {
   "boxes": "auto-detected; check with tools/overlay.py",
   "reviewed": false
- }
+ },
+ "hidden": true
 };

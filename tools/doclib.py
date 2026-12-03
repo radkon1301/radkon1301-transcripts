@@ -73,6 +73,8 @@ def rebuild_manifest():
         if not name.endswith(".js"):
             continue
         doc = load_doc(os.path.join(DATA_DIR, name))
+        if doc.get("hidden"):  # kept in the repo, but not listed on the site
+            continue
         entries.append({
             "id": doc["id"],
             "title": doc.get("title", doc["id"]),

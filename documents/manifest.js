@@ -149,13 +149,6 @@ window.MANIFEST = [
   "data": "documents/data/Marianna_Radko_1839.js"
  },
  {
-  "id": "Marianna_Skoczylas_1842",
-  "title": "Marianna Skoczylas — akt urodzenia nr 50 (1842)",
-  "language": "pl",
-  "image": "documents/images/Marianna_Skoczylas_1842.jpeg",
-  "data": "documents/data/Marianna_Skoczylas_1842.js"
- },
- {
   "id": "Marianna_Tuszewska_1824",
   "title": "Maryanna Tuszewska — akt urodzenia nr 65 (1824)",
   "language": "pl",
