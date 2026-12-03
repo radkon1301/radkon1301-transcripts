@@ -1,0 +1,71 @@
+# Source transcription file (see CLAUDE.md, "Source format").
+# Used ONCE to create documents/data/<id>.js with tools/build_document.py.
+# After that, the .js data file is the source of truth (the website edits it).
+
+@id Helena_Tuszewska_1916
+@title Helena Tuszewska — akt urodzenia nr 8 (1916)
+@image documents/images/Helena_Tuszewska_1916.jpeg
+@original 11 Helena Tuszewska1916.jpg
+@language pl
+@script Polish cursive (Latin script)
+@script_pl polskie pismo odręczne (alfabet łaciński)
+
+@fact Typ aktu = Akt urodzenia i chrztu nr 8
+@fact Parafia / miejsce = Puchaczów (w akcie „Puhaczów”)
+@fact Data spisania aktu = 23 stycznia 1916, godz. 13:00
+@fact Dziecko = Helena Tuszewska (płeć żeńska)
+@fact Data urodzenia = 17 stycznia 1916, godz. 9:00 rano, osada Puchaczów
+@fact Ojciec = Jan Tuszewski, gospodarz, 49 lat, zam. w osadzie Puchaczów
+@fact Matka = Franciszka z Borysów (Borys), 30 lat
+@fact Świadkowie = Jan Świdorowski (49 l.) i Franciszek Trzaskowski (34 l.), gospodarze z osady Puchaczów
+@fact Rodzice chrzestni = Jan Świdorowski i Anna Harhol (nazwisko niepewne)
+@fact Chrzcił = ks. Konstanty Harasim, administrator parafii Puchaczów i urzędnik stanu cywilnego
+
+@note Akt nr 8 na prawej stronie skanu, w środku. Na tej samej karcie są akty nr 4, 5, 6 (lewa strona) oraz 7 i 9 (prawa strona), pisane tą samą ręką; nie są tu transkrybowane.
+@note Pisarz pisze nazwę osady „Puhaczów” / „Puhaczowie” (wariant z epoki, por. akt z 1829 r.). W wierszu 1 litera „h” ma pętelkę i wygląda jak „k” („Pukaczowie”); w wierszu 4 i na marginesie jest wyraźne „h”.
+@note „trydzieści” (wiersze 5 i 9) i „gospodary” (wiersz 6) zapisano tak, jak w rękopisie: po „r” nie ma osobnej litery „z” (w „gospodarz” w wierszu 3 „z” jest wyraźne). Chodzi o „trzydzieści” i „gospodarzy”.
+@note Nazwisko matki chrzestnej odczytano „Harhol”; trzecia litera może być „r” lub „s” („Hashol”), czwarta „h” lub „k”. Do potwierdzenia.
+@note Pisarz pisze „t” wysoko, z pętlą, podobnie do „d” („trzeciego”, „Konstantego”), a „z” podobnie do „r”. „nieumieją” zapisano łącznie.
+@note Podpis „Ks. Konstanty Harasim” złożył administrator parafii.
+
+@region margin | Margines | x=3040-3340
+@line y=900
+8{b=3190,876,50,50}
+@line y=960
+Puhaczów
+@line y=1004
+Helena
+@line y=1048
+Tuszewska
+
+@region body | Treść aktu | x=1785-3010
+@line y=960
+Działo się w osadzie Puhaczowie{?„h” napisane z pętelką, wygląda jak „k”} dnia dwudziestego trzeciego Stycznia tysiąc
+@line y=1006
+dziewięćset szesnastego roku o godzinie pierwszej po południu. Stawił się
+@line y=1053
+Jan Tuszewski czterdzieści dziewięć lat mający gospodarz w osadzie Pu-
+@line y=1099
+haczowie zamieszkały w obecności Jana Świdorowskiego czterdzieści
+@line y=1146
+dziewięć lat i Franciszka Trzaskowskiego trydzieści cztery lat mających
+@line y=1193
+gospodary w osadzie Puhaczowie zamieszkałych i okazał Nam dziecię płci
+@line y=1239
+żeńskiej, oświadczając iż takowe urodzone w osadzie Puhaczowie
+@line y=1286
+siedemnastego Stycznia roku bieżącego o godzinie dziewiątej rano z jego
+@line y=1332
+ślubnej małżonki Franciszki z Borysów trydzieści lat mającej. Dzie-
+@line y=1379
+cięciu temu na chrzcie Świętym odbytem w dniu dzisiejszem przez
+@line y=1425
+Księdza Konstantego Harasima nadane zostało imię Helena, a rodzicami
+@line y=1470
+chrzestnemi byli Jan Świdorowski i Anna Harhol.{?3. litera „r” lub „s” (Hashol), 4. „h” lub „k”} Akt ten stawające-
+@line y=1517
+mu i świadkom przeczytany, a że pisać nieumieją przez Nas podpisany
+@line y=1563
+został. Za Administratora parafji Puhaczów i Utrzymującego Akta
+@line y=1615
+Stanu Cywilnego. Ks.~Konstanty~Harasim{b=2385,1596,460,62}

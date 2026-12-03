@@ -364,6 +364,12 @@ find to its table.
   `двохъ` (the vowel has no descender, so it is not `у`). The capital `Р` of `Ратки`/`Ратковъ` is a
   looped letter like a `Д`; the witness `Ломы` and the godfather `Ско-ренъ` are uncertain. The
   scan is a PNG; it was saved as JPEG.
+- **Polish cursive (Helena 1916):** Akt 8, Puchaczów, a clear, regular hand of the civil-registry
+  clerk (Ks. Konstanty Harasim, administrator); lines ~46 px apart and level, so the `tools/rebox.py`
+  tiles worked almost everywhere. The scribe writes `Puhaczów`/`Puhaczowie`; in line 1 the `h` has a
+  knot and looks like `k`. `t` is tall with a loop and looks like `d` (`trzeciego`, `Konstantego`); `z`
+  looks like `r`. Before `y` the `z` of `rz` is not written: `trydzieści`, `gospodary` (but
+  `gospodarz`). Acts 4–7 and 9 on the same scan are in the same hand.
 - **Puchaczów / Puhaczów:** the town was also spelled "Puhaczów" (the 1829
   record writes "Puhaczowie", "z Puhaczowa"). This is a period variant, not a
   scribal error: transcribe whichever form is written.
@@ -401,3 +407,4 @@ find to its table.
 | Franciszka_Trzaskowska_1878 | ru | checked word by word; boxes set with tools/rebox.py and by pixel, checked in the word gallery; Polish translation done; Akt 70, 30 Jul (11 Aug) 1878, Puchaczów; father Paweł "Тржес-коскій" (= Trzaskowski, uncertain), 30; mother Marianna "урожденной Закашевской", 25; witnesses Stanisław "Палюха" (Paluch) and Stanisław "Мар-цишевскаго" (uncertain); baptised by vicar "Кириломъ Кораль-скимъ" (uncertain); godparents Andrzej "Гротъ" and Marianna "Дармохваловая"; priest Piotr Dutkowski; = the bride of Piotr 1897; not yet reviewed by the user |
 | Antoni_Krzychowiec_1816 | pl | checked word by word; boxes set with tools/rebox.py and checked in the word gallery; Akt 21, 9 June 1816, Puchaczów, born 7 June at midnight in house nr 77; father Łukasz Krzychowiec, farmer, 35; mother Ewa "z Trzaskowskich", 26; witnesses Andrzej "Gorajewski", master shoemaker ("Maystra Konsztu Szewskiego"), 32, and Jan "Tuszewski", farmer, 37; "na dniu" written twice; first witness's name reads like "Andreja" (uncertain); priest Tomasz Urbankiewicz; not yet reviewed by the user |
 | Franciszka_Borys_1881 | ru | checked word by word; boxes set with tools/rebox.py and checked in the word gallery; Polish translation done; Akt 142, 20 Dec 1881 (1 Jan 1882 n.s.), Puchaczów, born 18 (30) Dec 1881 in Nadrybie; father Tomasz "Борисъ" (Borys), 42; mother Marianna "урожденной Ратковъ" (z Ratków), 42; witnesses Adam "Ратки" (Ratka, 40) and Jan "Ломы" (Łoma?, uncertain, 41); baptised by vicar Henryk Kowalski; godparents Józef "Скоренъ" (uncertain) and Marianna "Борисова"; priest Piotr Dutkowski; not yet reviewed by the user |
+| Helena_Tuszewska_1916 | pl | checked word by word; boxes set with tools/rebox.py and checked in the word gallery; Akt 8, 23 Jan 1916, Puchaczów (written "Puhaczów"), born 17 Jan; father Jan Tuszewski, farmer, 49; mother Franciszka "z Borysów", 30; witnesses Jan "Świdorowski" (49) and Franciszek Trzaskowski (34); godparents Jan Świdorowski and Anna "Harhol" (uncertain: "Hashol"?); "trydzieści", "gospodary" as written; priest Konstanty Harasim; not yet reviewed by the user |

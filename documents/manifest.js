@@ -86,6 +86,13 @@ window.MANIFEST = [
   "data": "documents/data/Franciszka_Trzaskowska_1878.js"
  },
  {
+  "id": "Helena_Tuszewska_1916",
+  "title": "Helena Tuszewska — akt urodzenia nr 8 (1916)",
+  "language": "pl",
+  "image": "documents/images/Helena_Tuszewska_1916.jpeg",
+  "data": "documents/data/Helena_Tuszewska_1916.js"
+ },
+ {
   "id": "Jan_Tuszewski_1866",
   "title": "Jan Tuszewski — akt urodzenia nr 63 (1866)",
   "language": "pl",
