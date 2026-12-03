@@ -115,16 +115,12 @@ Ignacy Krzychowiec (father, 1817; = the witness of 1851), "z Ukalskich" (1817), 
 Trzaskowski (Łukasz, father of Kajetan, 1813), "z Radomskich" (1813), Szczepan Klimkiewicz ("Maystr Konsztu Młynarskiego", 1813), Andrzej Wróblewski ("Wroblewskiego", 1813).
 Skoczylas (Józef, Turowola, 1842), "z Stępków" (uncertain), Marcinek ("Marcinka"), Lipiec ("Jakóba Lipca"), and, uncertain: Trzaskoski (Kajetan) and Kurkowa (Agnieszka) (1842, Akt 50).
 Trzaskowski ("Тржес-коскій", 1878, uncertain), Paluch ("Палюха"), Marciszewski ("Мар-цишевскаго", uncertain), Grot ("Андрей Гротъ"), Darmochwałowa ("Дармохваловая"), Cyryl Koralski ("Кириломъ Кораль-скимъ", vicar, uncertain) (1878, Akt 70).
-Priests: Tomasz Urbankiewicz (1816, 1817, 1818, 1822), Jakub Dutkowski (1842, 1844), Piotr Dutkowski (1847, 1851, 1852, 1878 as proboszcz),
 Łukasz Krzychowiec (father, 1816), "z Trzaskowskich" (Ewa, 1816), Gorajewski (Andrzej, master shoemaker, 1816), Jan Tuszewski (witness, 1816).
 Tuszewski (Jan, Puchaczów, 1916), "z Borysów" (Borys), Świdorowski (Jan), Trzaskowski (Franciszek), and, uncertain: Harhol (Anna; "Hashol"?) (1916, Akt 8).
 Kościuk (Paweł, Prokop), Chwalczuk ("z Chwalczuków") and Hodun (uncertain) — 1921, Swory.
-Priests: Tomasz Urbankiewicz (1816, 1817, 1818, 1822), Jakub Dutkowski (1842, 1844), Piotr Dutkowski (1847, 1851, 1852),
 Borys (Tomasz, Nadrybie, 1881, Russian "Борисъ"; godmother "Маріянна Борисова"), "урожденной Ратковъ" (= z Ratków) and Adam Ratka ("Ратки"), and, uncertain: Jan Łoma ("Яна Ломы") and Józef Skoreń ("Іосифъ Ско-ренъ") (1881, Akt 142); vicar Henryk Kowalski ("Генрихомъ Ковальскимъ", 1881).
-Priests: Tomasz Urbankiewicz (1816, 1817, 1818, 1822), Jakub Dutkowski (1842, 1844), Piotr Dutkowski (1847, 1851, 1852, and still parish priest in 1881, "Ксендзъ Петръ Дутковскій"),
-Priests: Tomasz Urbankiewicz (1813, 1816, 1817, 1818, 1822), Jakub Dutkowski (1842, 1844), Piotr Dutkowski (1847, 1851, 1852),
 Walenty ("Walety") Kowalczyk, Maryanna "z Ukalskich", Antoni Bartnicki (cooper) and Franciszek Tuszewski (1821, Akt 68).
-Priests: Tomasz Urbankiewicz (1816, 1817, 1818, 1821, 1822), Jakub Dutkowski (1842, 1844), Piotr Dutkowski (1847, 1851, 1852),
+Priests: Tomasz Urbankiewicz (1813, 1816, 1817, 1818, 1821, 1822), Jakub Dutkowski (1842, 1844), Piotr Dutkowski (1847, 1851, 1852, 1878 as proboszcz, and still parish priest in 1881, "Ксендзъ Петръ Дутковскій"),
 Antoni Ostrowski (1897, 1901, administrator of Puchaczów parish).
 Konstanty Harasim (1916, administrator of Puchaczów parish and civil-registry officer).
 M. Wrześniewski (1839, administrator of Puchaczów parish; signs "X: MWrzesniewski").
