@@ -339,6 +339,13 @@ find to its table.
   formula "rodzicami iego Chrzestnymi" for a girl. The godparents' surnames are hard: the capital
   of `Trzaskoski` has the shape of the `T` of `Turowoli`, but the middle reads like "-wal·-" with no
   long `ſ`; `Kurkowa` starts with the 1842 `K` (a `V` with a big loop on the left).
+- **Polish cursive (Kajetan 1813):** Akt 33, Puchaczów, priest Tomasz Urbankiewicz (signs
+  `Xiądz Tomasz Urbankiewicz`); a large, clear hand with lines ~60 px apart, rising ~25–45 px to
+  the right on the lower half, so pass `--ends` (from `tools/find_lines.py` on the left and right
+  thirds) to `tools/rebox.py` there. `rz` after `T` looks like `n` (`Trzynastego`, `Trzaskowski`);
+  `Ł` has only a small tick for its bar (`Łukasz`); `ł` is a long bar through a tall loop
+  (`Młynarskiego`). Words are joined (`ogodzinie`, `nadniu`, `wpułnocy`, `poprzeczytaniu`).
+  The witness's village (`Stareywsi`?) and `Pędziesiątym` (no `i`?) are uncertain.
 - **Puchaczów / Puhaczów:** the town was also spelled "Puhaczów" (the 1829
   record writes "Puhaczowie", "z Puhaczowa"). This is a period variant, not a
   scribal error: transcribe whichever form is written.
@@ -373,3 +380,4 @@ find to its table.
 | Andrzej_Skorniewski_1816 | pl | banns record (second banns, 4 Feb 1816, Puchaczów, nr 8), checked word by word; boxes set along each line with tools/rebox.py and checked in the word gallery; groom Andrzej "Skorniowski", farmer, 24, parents Wojciech and "Marjanny" Skorniowski; bride Franciszka "Kwaśniowska" (letters "wa" corrected by the scribe), 17, parents Kasper and Tekla Kwaśniowski; "cztyry" written for cztery; "Sprawujący", "przybitą"; priest Tomasz Urbankiewicz; readings confirmed by the user |
 | Agnieszka_Krzychowiec_1817 | pl | checked word by word; boxes set with tools/rebox.py and checked in the word gallery; Akt 72, 27 Dec 1817, Puchaczów; father Ignacy Krzychowiec, farmer and townsman, 32; mother Franciszka "z Ukalskich", 25; witnesses Szczepan Klimkiewicz ("Mieszczana") and Mikołaj "Lisowskiego" (uncertain); "oswiaczaiąc", "siudmego" as written; priest Tomasz Urbankiewicz; not yet reviewed by the user |
 | Marianna_Skoczylas_1842 | pl | checked word by word; boxes set along each line with tools/rebox.py and checked in the word gallery; Akt 50, 3 July 1842, Puchaczów, born 1 July in Turowola; father Józef Skoczylas, farmer, 28; mother Maryanna "z Stępków" (uncertain); witnesses Franciszek "Marcinka" (40) and "Jakóba Lipca" (60); godparents Kajetan "Trzaskoski" and Agnieszka "Kurkowa" (both uncertain); "rodzicami iego" kept as written; priest Jakub Dutkowski; not yet reviewed by the user |
+| Kajetan_Trzaskowski_1813 | pl | checked word by word; boxes set along each line with tools/rebox.py and checked in the word gallery; Akt 33, 7 Aug 1813, Puchaczów, born 6 Aug at midnight in house no. 55; father Łukasz Trzaskowski, farmer, 45; mother Zuzanna "z Radomskich", 37; witnesses Szczepan Klimkiewicz, master miller (41), and Andrzej "Wroblewski", peasant (40), of "Stareywsi" (uncertain); house number "Pędziesiątym" and "oneyż" uncertain; priest Tomasz Urbankiewicz; not yet reviewed by the user |
