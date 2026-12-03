@@ -1,0 +1,64 @@
+# Source transcription file (see CLAUDE.md, "Source format").
+# Used ONCE to create documents/data/<id>.js with tools/build_document.py.
+# After that, the .js data file is the source of truth (the website edits it).
+
+@id Marianna_Skoczylas_1842
+@title Marianna Skoczylas — akt urodzenia nr 50 (1842)
+@image documents/images/Marianna_Skoczylas_1842.jpeg
+@original 3 akt 1842(1).png
+@language pl
+@script Polish cursive (Latin script), 1840s orthography
+@script_pl polskie pismo odręczne (alfabet łaciński), pisownia z lat 40. XIX w.
+
+@fact Typ aktu = Akt urodzenia i chrztu nr 50 (akta stanu cywilnego parafii Puchaczów)
+@fact Miejsce spisania = Puchaczów (miasto), w akcie „w Mieście Puhaczowie”; na marginesie „Wieś Turowola”
+@fact Data spisania aktu = 3 lipca 1842, godz. 13:00 („o godzinie pierwszey popołudniu”)
+@fact Dziecko = Marianna (w akcie „Maryanna”) Skoczylas, płeć żeńska
+@fact Data urodzenia = 1 lipca 1842, godz. 8:00 („o godzinie ósmey zrana”), Turowola
+@fact Ojciec = Józef Skoczylas, rolnik, 28 lat („dwadzieścia osim”), zam. w Turowoli
+@fact Matka = Marianna („Maryanny”) z Stępków (nazwisko odczytane niepewnie), 25 lat
+@fact Świadkowie = Franciszek Marcinek („Franciszka Marcinka”, 40 l.) i Jakub Lipiec („Jakóba Lipca”, 60 l.), obaj rolnicy zam. w Turowoli
+@fact Chrzest = w dniu spisania aktu; imię Maryanna
+@fact Rodzice chrzestni = Kajetan Trzaskoski (odczyt niepewny) i Agnieszka Kurkowa (odczyt niepewny)
+@fact Podpisał = ks. Jakub (w akcie „Jakób”) Dutkowski, administrator parafii; stawający i świadkowie pisać nie umieli
+@note To ta sama ręka i ten sam ksiądz co w akcie Andrzeja Tuszewskiego nr 27 z 1842 r.: wąskie, pochylone pismo z drobnymi literami i dużymi zawijasami. Wiersze opadają w prawo o ok. 20–25 px. „r” wygląda jak „w”, „z” często bez ogonka.
+@note Nazwisko ojca odczytano „Skoczylas”: S, pętlowe k, o, c (podobne do „u”), z bez ogonka, y, l, a, s. To nazwisko występuje w okolicy (matka w akcie Marianny Radko z 1839 r. „z Skoczylasów”).
+@note Nazwisko panieńskie matki odczytano „z Stępków”; odczyt niepewny. Przed nazwiskiem stoi małe „z” z ogonkiem w dół. Po dużym „S” widać t, samogłoskę z ogonkiem (ę albo ą), p z długim ogonkiem, pętlowe k, o i w. Możliwe też „Stąpków”.
+@note Nazwisko chrzestnego odczytano „Trzaskoski”; odczyt niepewny. Duża litera ma kształt „T” z wyrazu „Turowoli”, dalej małe „w” (u tego pisarza tak wygląda „r”, a „z” bywa bez ogonka), „a”, wysoka litera bez dolnego ogonka (wygląda jak „l”, choć w „Trzaskoski” powinno tu stać długie „ſ”), kropka, potem wyraźne „koski”. Litery dosłownie to raczej „Twal·koski”. Kajetan Trzaskowski („Trzaskoski”) i jego żona Agnieszka z Krzychowców to rodzice Pawła z 1847 r.; to podpowiedź, nie dowód.
+@note Nazwisko chrzestnej odczytano „Kurkowa”; odczyt niepewny. Duże „K” ma postać „V” z dużą pętlą z lewej (jak w „Kowalczyków” z 1842 r.), dalej dwie krótkie kreski (u), litera podobna do „w” (r), pętlowe k, o, w, a. Brak litery z ogonkiem pod linią, więc raczej nie „Krzychowa”.
+@note Nazwisko pierwszego świadka odczytano „Marcinka” (dopełniacz od Marcinek); po „Marcin” widać pętlowe „k” i „a”.
+@note W wierszu 8 pisarz napisał „rodzicami iego Chrzestnymi” (jak dla chłopca), choć dziecko jest dziewczynką. Transkrypcja zachowuje ten zapis.
+@note Pisarz pisze łącznie m.in. „wMieście”, „ogodzinie”, „wTurowoli”, „wobecności”, „zrana”, „ziego”, „wdniu”, „nieumie-ią”. W transkrypcji pokazano je jako jeden wyraz ze spacją (jedna ramka).
+@note Pisownia oryginału: „Puhaczowie” (dawna forma nazwy Puchaczów), „-ey” zamiast „-ej” („pierwszey”, „żeńskiey”, „ósmey”, „maiącey”, „dzisieyszym”), „i” zamiast „j” („maiący”, „iego”, „Stawaiący”, „nieumie-ią”), „osim”, „Jakóba”, „Jakób”, „Xiądz”, „obydwoch”, „Maryanna”. Imię dziecka wpisano większymi, prostymi literami i podkreślono.
+@note Kreski i kropki (ą, ę, ś, ż…) są w skanie miejscami słabo widoczne. Transkrypcja podaje je tam, gdzie je widać lub gdzie wymaga ich wyraz.
+@note Na skanie widać też koniec aktu nr 49 u góry (chrzest Anny, chrzestni Sebastyan Gomuła i Maryanna Dziurowa), początek aktu nr 51 (Miasto Puhaczów) u dołu oraz fragmenty sąsiedniej strony księgi z prawej. Nie są transkrybowane.
+
+@region margin | Margines | x=225-395
+@line y=222
+Akt 50.
+@line y=268
+Wieś Turowo-
+@line y=302
+la.
+
+@region body | Treść aktu | x=385-1730
+@line y=279
+Działo się w~Mieście Puhaczowie dnia trzeciego Miesiąca Lipca Tysiąc Ośmset czterdziestego drugiego
+@line y=326
+roku o~godzinie pierwszey popołudniu Stawił się Józef Skoczylas{?Odczyt dość pewny: S, k, o, c, z bez ogonka, y, l, a, s} rolnik lat dwadzieścia osim maią-
+@line y=378
+cy w~Turowoli zamieszkały w~obecności Franciszka Marcinka{?Po „Marcin” pętlowe k i a; dopełniacz od Marcinek} lat czterdzieści i Jakóba Lipca
+@line y=434
+lat sześćdziesiąt maiących obydwoch rolników w~Turowoli zamieszkałych i okazał Nam dziecię płci
+@line y=488
+żeńskiey urodzone w~Turowoli dnia pierwszego Lipca bieżącego miesiąca i roku o~godzinie ósmey
+@line y=540
+zrana z~iego małżonki Maryanny z Stępków{?Odczyt niepewny: S, t, ę (albo ą), p, k, ó, w; możliwe „Stąpków”} lat dwadzieścia pięć maiącey. Dziecięciu temu na
+@line y=594
+Chrzcie świętym odbytym w~dniu dzisieyszym nadane zostało Imię Maryanna a ro-
+@line y=649
+dzicami iego Chrzestnymi byli Kajetan Trzaskoski{?Odczyt niepewny: litery to raczej „T-w-a-l-·-koski”; wysoka litera w środku nie ma ogonka pod linią jak „ſ”} i Agnieszka Kurkowa{?Odczyt niepewny: K, u, r (jak w), k, o, w, a}. Akt ten Stawaią-
+@line y=707
+cemu i świadkom przeczytany przez Nas podpisany, gdyż Stawaiący i świadkowie pisać nieumie-
+@line y=761
+ią. Xiądz Jakób Dutkowski Administrator.

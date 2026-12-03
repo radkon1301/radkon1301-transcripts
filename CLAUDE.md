@@ -333,6 +333,12 @@ find to its table.
   (`Krzychowiec`, `Lisowskiego`, `Puchaczowskim`); `z` looks like `r` (`życzeniem`). The scribe
   writes `oswiaczaiąc`/`oswiaczenia` without `d`, and `siudmego`/`siudmym`. `tools/rebox.py` tiles
   worked; group them by the tile labels' positions in `_tiles.png`.
+- **Polish cursive (Marianna Skoczylas 1842):** Akt 50 (Wieś Turowola), the same hand and priest
+  as Andrzej 1842 (Jakub Dutkowski); lines ~54 px apart, falling ~20 px to the right.
+  `tools/rebox.py` tiles worked, with a few edges set by pixel (`xN`). The scribe kept the boy's
+  formula "rodzicami iego Chrzestnymi" for a girl. The godparents' surnames are hard: the capital
+  of `Trzaskoski` has the shape of the `T` of `Turowoli`, but the middle reads like "-wal·-" with no
+  long `ſ`; `Kurkowa` starts with the 1842 `K` (a `V` with a big loop on the left).
 - **Puchaczów / Puhaczów:** the town was also spelled "Puhaczów" (the 1829
   record writes "Puhaczowie", "z Puhaczowa"). This is a period variant, not a
   scribal error: transcribe whichever form is written.
@@ -366,3 +372,4 @@ find to its table.
 | Franciszek_Skorniewski_1851 | pl | marriage record (Akt 16, 23 Feb 1851, Puchaczów), checked word by word; boxes set along each sloping line with tools/rebox.py and checked in the word gallery; groom Franciszek "Skórnieski", 22, widower since 19 July 1850, son of "Jędrzej" and Franciszka "z Kwaśnieskich"; bride "Maryanna Graboska", 18, daughter of Walenty and Agnieszka "z Kłębukowskich" (uncertain; "Kłembukowska" in 1822/1833); witnesses Ignacy "Krzychowiec" (63) and Mateusz "Dudzinski" (uncertain, 37); banns 9, 16 and 23 Feb; groom's own signature; priest Piotr Dutkowski; not yet reviewed by the user |
 | Andrzej_Skorniewski_1816 | pl | banns record (second banns, 4 Feb 1816, Puchaczów, nr 8), checked word by word; boxes set along each line with tools/rebox.py and checked in the word gallery; groom Andrzej "Skorniowski", farmer, 24, parents Wojciech and "Marjanny" Skorniowski; bride Franciszka "Kwaśniowska" (letters "wa" corrected by the scribe), 17, parents Kasper and Tekla Kwaśniowski; "cztyry" written for cztery; "Sprawujący", "przybitą"; priest Tomasz Urbankiewicz; readings confirmed by the user |
 | Agnieszka_Krzychowiec_1817 | pl | checked word by word; boxes set with tools/rebox.py and checked in the word gallery; Akt 72, 27 Dec 1817, Puchaczów; father Ignacy Krzychowiec, farmer and townsman, 32; mother Franciszka "z Ukalskich", 25; witnesses Szczepan Klimkiewicz ("Mieszczana") and Mikołaj "Lisowskiego" (uncertain); "oswiaczaiąc", "siudmego" as written; priest Tomasz Urbankiewicz; not yet reviewed by the user |
+| Marianna_Skoczylas_1842 | pl | checked word by word; boxes set along each line with tools/rebox.py and checked in the word gallery; Akt 50, 3 July 1842, Puchaczów, born 1 July in Turowola; father Józef Skoczylas, farmer, 28; mother Maryanna "z Stępków" (uncertain); witnesses Franciszek "Marcinka" (40) and "Jakóba Lipca" (60); godparents Kajetan "Trzaskoski" and Agnieszka "Kurkowa" (both uncertain); "rodzicami iego" kept as written; priest Jakub Dutkowski; not yet reviewed by the user |
