@@ -389,6 +389,14 @@ find to its table.
   `H` of `Hodun` has an extra small stroke at the start, `z` is like `r` (`trzydziestego`). The
   automatic boxes drifted on lines 1, 4, 7–10, 12, 15–17; they were reset with `tools/rebox.py`.
   The priest's signature (`Ks. A. Turek`?) is unread.
+- **Polish cursive (Marianna Tuszewska 1824):** Akt 65, Puchaczów, signed "Xiądz Franciszek
+  Brzozowski Administrator" (the priest of 1833); a fluent, slanted hand with lines ~52 px apart,
+  rising ~20–45 px to the right, so pass `--ends` (from `tools/find_lines.py` on the left and right
+  thirds) to `tools/rebox.py`. The scribe writes `osmsetnego` (no `i`), `Puhaczowie`, `Parafij`;
+  `o` before `godzinie` is a filled dot. He repeats word starts (`ok. okazał`, `dzinie dzinie`).
+  `Oyciec` looks like "Bycie". The inbox file was named "Antonina 1824", but the child is
+  `Maryanna`; Antonina (1822) is her elder sister (same parents, same house nr 65). The first witness's
+  surname (`Siudlekiego`) is uncertain.
 - **Puchaczów / Puhaczów:** the town was also spelled "Puhaczów" (the 1829
   record writes "Puhaczowie", "z Puhaczowa"). This is a period variant, not a
   scribal error: transcribe whichever form is written.
@@ -430,3 +438,4 @@ find to its table.
 | Kajetan_Trzaskowski_1813 | pl | checked word by word; boxes set along each line with tools/rebox.py and checked in the word gallery; Akt 33, 7 Aug 1813, Puchaczów, born 6 Aug at midnight in house no. 55; father Łukasz Trzaskowski, farmer, 45; mother Zuzanna "z Radomskich", 37; witnesses Szczepan Klimkiewicz, master miller (41), and Andrzej "Wroblewski", peasant (40), of "Stareywsi" (uncertain); house number "Pędziesiątym" and "oneyż" uncertain; priest Tomasz Urbankiewicz; not yet reviewed by the user |
 | Katarzyna_Kowalczyk_1821 | pl | checked word by word; boxes set with tools/rebox.py and checked in the word gallery; Akt 68, 30 Oct 1821, Puchaczów, born 29 Oct; father "Walety" (= Walenty) Kowalczyk, farmer, 22; mother Maryanna "z Ukalskich", 18; witnesses Antoni Bartnicki (cooper, 24) and Franciszek Tuszewski (farmer, 40); "Ośmsetnego"/"Ośmnaście" (or "Osim-") uncertain; priest Tomasz Urbankiewicz; not yet reviewed by the user |
 | Marianna_Kosciuk_1921 | pl | checked word by word; boxes set with tools/rebox.py and checked in the word gallery; Akt 13, 30 Jan 1921, Swory, born 22 Jan; father Paweł Kościuk, 27, farmer; mother Antonina "z Chwalczuków", 20; witnesses Franciszek Chwalczuk (26) and Prokop Kościuk (50); godparents Franciszek Chwalczuk and Anna "Hodun" (uncertain); child "Maryanna" (margin "Marjanna"); signature "Ks. A. Turek" uncertain; not yet reviewed by the user |
+| Marianna_Tuszewska_1824 | pl | checked word by word; boxes set along each sloping line with tools/rebox.py and checked in the word gallery; Akt 65, 5 Dec 1824, Puchaczów, house nr 65; inbox file named "Antonina", but the child is "Maryanna" (sister of Antonina 1822); father Maciej Tuszewski, farmer, 30; mother Jadwiga "z Skorniowskich", "dziewiętnaście" (20 in 1822); witnesses Michał "Siudlekiego" (uncertain) and Franciszek "Mistala", townsmen; "Oyciec" uncertain; signature "Woyciech Kwaśniowski" from Akt 64 at the top; priest Franciszek Brzozowski; not yet reviewed by the user |

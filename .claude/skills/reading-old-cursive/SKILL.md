@@ -110,6 +110,7 @@ Grabowski (Walenty, weaver, 1833), Kłembukowski ("z Kłembukowskich", 1833; cap
 Skorniowski (Andrzej, son of Wojciech and Marianna ("Marjanny"), 1816 banns), Kwaśniowski (Franciszka, daughter of Kasper and Tekla, 1816).
 Kłembukowski ("Kłembukowska", 1822 banns; capital = `K` of `Katarzyny`; the same family as 1833), Żmurek ("z Żmurków"), and, uncertain: Rychterowicz ("z Rychterowiczów"), Kaniuka and Jędruszak (1822).
 Skórnieski/Kwaśnieski/Graboska (1851 marriage, `w` dropped), Ignacy Krzychowiec ("Krzychowca", 1851), Dudziński ("Dudzinskie-go", 1851, uncertain), "Kłębukowskich" (1851, = Kłembukowski).
+Maciej Tuszewski and Jadwiga "z Skorniowskich" (1822, 1824), Michał "Siudlekiego" (uncertain; Siudlecki?) and Franciszek "Mistala" (1824), Woyciech Kwaśniowski (own signature, 1824, Akt 64).
 Ignacy Krzychowiec (father, 1817; = the witness of 1851), "z Ukalskich" (1817), Szczepan Klimkiewicz and Mikołaj Lisowski (uncertain) (1817).
 Trzaskowski (Łukasz, father of Kajetan, 1813), "z Radomskich" (1813), Szczepan Klimkiewicz ("Maystr Konsztu Młynarskiego", 1813), Andrzej Wróblewski ("Wroblewskiego", 1813).
 Skoczylas (Józef, Turowola, 1842), "z Stępków" (uncertain), Marcinek ("Marcinka"), Lipiec ("Jakóba Lipca"), and, uncertain: Trzaskoski (Kajetan) and Kurkowa (Agnieszka) (1842, Akt 50).

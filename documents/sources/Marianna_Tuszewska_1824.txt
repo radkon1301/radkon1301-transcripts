@@ -1,0 +1,87 @@
+# Source transcription file (see CLAUDE.md, "Source format").
+# Used ONCE to create documents/data/<id>.js with tools/build_document.py.
+# After that, the .js data file is the source of truth (the website edits it).
+
+@id Marianna_Tuszewska_1824
+@title Maryanna Tuszewska — akt urodzenia nr 65 (1824)
+@image documents/images/Marianna_Tuszewska_1824.jpeg
+@original 18 Tuszewska Antonina 1824(1).jpg
+@language pl
+@script Polish cursive (Latin script), early 19th-century orthography (long s, i for j, -ey)
+@script_pl polskie pismo odręczne (alfabet łaciński), pisownia z początku XIX w. (długie s, „i” zamiast „j”, „-ey”)
+
+@fact Typ aktu = Akt urodzenia nr 65, akta stanu cywilnego gminy Puchaczów
+@fact Data spisania aktu = 5 grudnia 1824, godz. 14:00 („o godzinie drugiey po południu”)
+@fact Urzędnik = ks. Franciszek Brzozowski, administrator parafii puchaczowskiej, urzędnik stanu cywilnego gminy Puchaczów
+@fact Dziecko = Maryanna (Marianna) Tuszewska, płeć żeńska
+@fact Data urodzenia = 5 grudnia 1824, godz. 9:00 („dziewiątey przed południem”), w domu ojca nr 65 w Puchaczowie
+@fact Ojciec = Maciej Tuszewski, rolnik, 30 lat, zam. w Puchaczowie
+@fact Matka = Jadwiga z Skorniowskich (Skorniewskich), 19 lat (tak w akcie)
+@fact Świadkowie = Michał Siudlecki (?; nazwisko niepewne), 30 lat; Franciszek Mistal, 25 lat; obaj mieszczanie zam. w Puchaczowie
+@fact Podpisał = ks. Franciszek Brzozowski; ojciec i świadkowie pisać nie umieli
+
+@note Plik w skrzynce nazywał się „18 Tuszewska Antonina 1824”, ale dziecku z tego aktu nadano imię „Maryanna”. Antonina Tuszewska, córka tych samych rodziców (Maciej i Jadwiga z Skorniowskich), urodziła się 14 października 1822 (osobny akt na tej stronie). Ten akt dotyczy więc jej młodszej siostry.
+@note Wiek rodziców nie zgadza się dokładnie z aktem z 1822 r.: tam Maciej ma 28 lat, a Jadwiga 20; tu Maciej ma 30 lat, a Jadwiga „dziewiętnaście”. Takie rozbieżności są w aktach częste; transkrypcja podaje to, co napisano.
+@note Numer domu „Szesć dzie-siątym piątym” (65) zgadza się z aktem Antoniny z 1822 r. (tam „…esdziesiątym piątym”).
+@note Nazwisko pierwszego świadka jest niepewne: litery „S-i-u-d”, potem wysoka litera z pętlą („l” albo część „k”) i „-ekiego”; możliwe odczyty „Siudleckiego”, „Siudeckiego”.
+@note Drugi świadek, Franciszek „Mistal”, to zapewne ta sama rodzina co świadek „Mieśtal” z aktu Marianny Zakaszewskiej (1852).
+@note Słowo przed „i Świadkowie” wygląda jak „Bycie”; w formule jest tu „Ociec” (ojciec), więc odczytano „Oyciec” jako niepewne.
+@note Rok zapisano „osmsetnego” (bez „i”, inaczej niż „osim-” w akcie z 1818 r.). Pisarz pisze „Puhaczowie”, „Puhaczowskiey” (dawny wariant nazwy Puchaczów), „Parafij”, „iest”, „iego”, „obydwuch”, „ninieyszy”, „nadać mu imię” (rodzaj męski „mu” mimo dziewczynki).
+@note Po „Cywilnego” w 4. wierszu stoi drobny znak podobny do krzyżyka; nie jest to wyraz, więc go nie transkrybowano.
+@note Pisarz dwa razy zaczął to samo słowo: w 7. wierszu przed „okazał” stoi „ok.”, a w 10. wierszu „dzinie” (koniec „go-dzinie”) jest napisane dwa razy. Oba powtórzenia zostawiono w transkrypcji.
+@note W podpisie słowo „Urzędnik” jest skrócone („Urzędnk.” albo „Urzędn.”).
+@note Na górze skanu jest koniec poprzedniego aktu (nr 64): koniec podpisu urzędnika („…ywilnego”) i własnoręczny podpis „Woyciech Kwaśniowski”. Na dole zaczyna się akt nr 66 („Roku Tysiącznego osmsetnego dwudziestego czwar-…”); tego aktu nie transkrybowano.
+
+@region prev | Podpis z poprzedniego aktu | x=560-1240
+@line y=8
+ywilnego{?Koniec słowa „Cywilnego” z podpisu urzędnika pod aktem nr 64; początek ucięty}
+@line y=72
+Woyciech Kwaśniowski
+
+@region margin | Margines | x=70-330
+@line y=45
+Nº 65.
+
+@region body | Treść aktu | x=60-1240
+@line y=127
+Roku Tysiącznego osmsetnego dwudziestego czwartego dnia
+@line y=184
+piątego Grudnia o godzinie drugiey po południu
+@line y=231
+Przed Nami Administratorem Parafij Puhaczowskiey
+@line y=284
+Urzędnikiem Stanu Cywilnego Gminy Puhaczowskiey Po-
+@line y=338
+wiatu Chełmskiego w Woiewodztwie Lubelskim. Stawił
+@line y=388
+się Maciey Tuszewski lat trzydzieści liczący Rolnik w Pu-
+@line y=445
+haczowie zamieszkały y ok.{?Początek „okazał” napisany dwa razy} okazał nam dziecię płci żeńskiey
+@line y=504
+Które urodziło się w domu iego pod Numerem Szesć dzie-
+@line y=561
+siątym piątym na dniu piątym grudnia roku bieżącego o go-
+@line y=617
+dzinie dzinie{?Słowo napisane drugi raz} dziewiątey przed południem, oświadczaiąc iż
+@line y=668
+iest Spłodzone z niego, i Jadwigi z Skorniowskich lat
+@line y=726
+dziewiętnaście{?Wiek matki; w akcie z 1822 r. miała 20 lat} maiącey Małżonki, i że życzeniem iego
+@line y=782
+iest nadać mu imię Maryanna. Po uczynieniu powyższe-
+@line y=834
+go oświadczenia i okazaniu dziecięcia w przytomności Mi-
+@line y=887
+chała Siudlekiego{?Litery po „Siud” niepewne: „l”, „le” lub część „k”; może „Siudleckiego” albo „Siudeckiego”} lat trzydzieści liczącego y Franciszka
+@line y=936
+Mistala lat dwadzieścia pięć liczącego obydwuch mieszczan
+@line y=984
+w Puhaczowie zamieszkałych, ninieyszy Akt Urodzenia
+@line y=1040
+po przeczytaniu onego stawaiącym podpisany został przez
+@line y=1100
+Nas Oyciec{?Wygląda jak „Bycie”; formuła ma tu „Ociec”/„Oyciec”} i Świadkowie pisać nieumieią.
+@line y=1142
+Xiądz{?Skrót, pierwsze litery niewyraźne} Franciszek Brzozowski Administrator Parafij
+@line y=1185
+Puhaczowskiey Urzędnik{?Napisane skrótem („Urzędnk.” albo „Urzędn.”)} Stanu Cywilnego
