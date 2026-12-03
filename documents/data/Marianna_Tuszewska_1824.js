@@ -700,23 +700,11 @@ window.TRANSCRIPTS["Marianna_Tuszewska_1824"] = {
        "s": null
       },
       {
-       "t": "ok.",
-       "b": [
-        570,
-        418,
-        62,
-        42
-       ],
-       "u": true,
-       "n": "Przed „okazał” stoi „ok” z kropką: zapewne początek tego słowa napisany dwa razy (pisarz zaczął od nowa).",
-       "s": null
-      },
-      {
        "t": "okazał",
        "b": [
-        635,
+        577,
         410,
-        93,
+        151,
         45
        ],
        "u": false,
@@ -1050,7 +1038,7 @@ window.TRANSCRIPTS["Marianna_Tuszewska_1824"] = {
         123,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "Słowo „dzinie” napisane drugi raz (pisarz powtórzył koniec „godzinie” z poprzedniego wiersza).",
        "s": null
       },
@@ -1240,7 +1228,7 @@ window.TRANSCRIPTS["Marianna_Tuszewska_1824"] = {
         274,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "Wiek matki; w akcie z 1822 r. miała 20 lat",
        "s": null
       },
@@ -1540,14 +1528,14 @@ window.TRANSCRIPTS["Marianna_Tuszewska_1824"] = {
        "g": 6
       },
       {
-       "t": "Siudlekiego",
+       "t": "Siedleckiego",
        "b": [
         225,
         866,
         225,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "Litery po „Siud” niepewne: „l”, „le” lub część „k”; może „Siudleckiego” albo „Siudeckiego”",
        "s": null
       },
