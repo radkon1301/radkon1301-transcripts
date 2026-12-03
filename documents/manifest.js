@@ -30,6 +30,13 @@ window.MANIFEST = [
   "data": "documents/data/Antoni_Giej_1913.js"
  },
  {
+  "id": "Antoni_Krzychowiec_1816",
+  "title": "Antoni Krzychowiec — akt urodzenia nr 21 (1816)",
+  "language": "pl",
+  "image": "documents/images/Antoni_Krzychowiec_1816.jpeg",
+  "data": "documents/data/Antoni_Krzychowiec_1816.js"
+ },
+ {
   "id": "Antonina_Tuszewska_1822",
   "title": "Antonina Tuszewska — akt urodzenia (1822)",
   "language": "pl",
