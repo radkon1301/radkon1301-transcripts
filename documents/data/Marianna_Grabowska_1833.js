@@ -186,7 +186,7 @@ window.TRANSCRIPTS["Marianna_Grabowska_1833"] = {
         218,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "wygląda jak „Dwudziate”: „es” ściśnięte w jedną literę podobną do „a”",
        "s": null,
        "g": 1
@@ -658,14 +658,14 @@ window.TRANSCRIPTS["Marianna_Grabowska_1833"] = {
        "s": null
       },
       {
-       "t": "Rudnickiego",
+       "t": "Rucińskiego",
        "b": [
         522,
         357,
         325,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "nazwisko niepewne: „Rud…ickiego”; litera po „d” wygląda jak „o” z kropką",
        "s": null
       },
@@ -701,7 +701,7 @@ window.TRANSCRIPTS["Marianna_Grabowska_1833"] = {
         94,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "koniec słowa wchodzi w linię marginesu",
        "s": null
       }
@@ -1721,7 +1721,7 @@ window.TRANSCRIPTS["Marianna_Grabowska_1833"] = {
         173,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "„X.” = Ksiądz; „F.” = inicjał imienia",
        "s": null
       },
