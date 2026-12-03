@@ -17,15 +17,15 @@
 @fact Data i miejsce urodzenia = 18 (30) grudnia 1881, godz. 4 rano, wieś Nadrybie
 @fact Ojciec = Tomasz Borys („Томашъ Борисъ”), chłop, lat 42, zamieszkały w Nadrybiu
 @fact Matka = Marianna z Ratków („Маріянны урожденной Ратковъ”), lat 42
-@fact Świadkowie = Adam Ratka (40 l.) i Jan Łoma (?) („Яна Ломы”, 41 l.), chłopi z Nadrybia
+@fact Świadkowie = Adam Ratka (40 l.) i Jan Choma („Яна Хомы”, 41 l.), chłopi z Nadrybia
 @fact Chrzest = tego samego dnia, ks. Henryk Kowalski, wikariusz
-@fact Rodzice chrzestni = Józef Skoreń (?) („Іосифъ Скоренъ”) i Marianna Borysowa („Маріянна Борисова”)
+@fact Rodzice chrzestni = Józef Skoreń („Іосифъ Скоренъ”) i Marianna Borysowa („Маріянна Борисова”)
 @fact Podpisał = ks. Piotr Dutkowski („Ксендзъ Петръ Дутковскій”), proboszcz parafii Puchaczów, urzędnik stanu cywilnego
 @note Pisarz zapisuje nawiasy jako ukośniki: „двадцатого Декабря … перваго года/ первого Января … второго года” = 20 grudnia 1881 (1 stycznia 1882), data według starego i nowego stylu (w XIX w. różnica 12 dni); tak samo „восемьнадцатого/ тридцатого Декабря” = 18 (30) grudnia.
 @note Pisownia pisarza zachowana: końcówki „-ого” zamiast „-аго” w liczebnikach („двадцатого”, „второго”, „восемьнадцатого”), ale „перваго”, „женскаго”, „текущаго”; „въ деревни” (zamiast „въ деревнѣ”), „четыри” (zamiast „четыре”), „что онъ рожденъ” i „воспріемниками его” (o dziewczynce), „Маріянны”, „Пухачовѣ”.
 @note „двохъ” (dwa razy, wiek ojca i matki): trzecia litera nie ma ogonka w dół jak „у” tego pisarza, więc odczytano „о” (polskie „dwóch”); może to być też „а”. Znaczenie i tak: czterdzieści dwa lata.
 @note Nazwisko panieńskie matki „Ратковъ” to dopełniacz liczby mnogiej (= z Ratków); świadek Adam „Ратки” (= Ratka) jest najpewniej jej krewnym. Nazwisko Ratka występuje w Nadrybiu już w akcie z 1839 r. (Marianna_Radko_1839: świadek Tomasz Ratka).
-@note Niepewne odczyty: świadek „Ломы” (Łoma?): wielka litera ma pętlę po lewej i kształt „Л”, ale może to być inna litera; ojciec chrzestny „Ско-ренъ” (Skoreń?): litery czytelne, nazwisko nietypowe.
+@note Świadek „Хомы” = Jana Chomy (Jan Choma); rosyjski nie ma „ch”, więc pisarz pisze „Х”. Pierwsza litera była najpierw błędnie odczytana jako „Л” („Ломы”, Łoma). Nazwisko ojca chrzestnego „Ско-ренъ” (Skoreń) potwierdzone. Oba odczyty potwierdził użytkownik.
 @note W słowie „Надрыбю” w 7. wierszu ostatnie litery są poprawione przez pisarza (napisane grubiej na innych).
 @note Na marginesie: numer strony „48.”, numer aktu „142.” i nazwa wsi „Надрыбь” (Nadrybie). U dołu skanu widać początek aktu nr 143.
 
@@ -49,7 +49,7 @@
 @line y=395
 дрыбю сорока двохъ{?Trzecia litera bez ogonka w dół, więc nie „у”: „о” albo „а” (= dwóch)} лѣтъ отъ роду, въ присутствіи Адама Ратки сорока лѣтъ и
 @line y=458
-Яна Ломы{?Wielka litera z pętlą po lewej, kształt „Л”; odczyt nazwiska niepewny (Łoma?)} сорока одинъ годъ отъ роду крестьянъ жительствующіе въ деревни
+Яна Хомы сорока одинъ годъ отъ роду крестьянъ жительствующіе въ деревни
 @line y=522
 Надрыбю, и предъявилъ намъ младенца женскаго пола объявляя что онъ рожденъ
 @line y=580
@@ -63,7 +63,7 @@
 @line y=825
 каріемъ дано имя Францишка а воспріемниками его были Іосифъ Ско-
 @line y=886
-ренъ{?Nazwisko „Скоренъ” (Skoreń?) czytelne, ale nietypowe} и Маріянна Борисова. |4| Актъ сей объявляющему и свидѣтелямъ
+ренъ и Маріянна Борисова. |4| Актъ сей объявляющему и свидѣтелямъ
 @line y=940
 прочитанъ и по ихъ неграмотности нами подписанъ. |5| Настоятель Пуха-
 @line y=1000
@@ -74,7 +74,7 @@
 @translation pl
 [m1] Nr 142. Nadrybie.
 [1] Działo się w osadzie Puchaczów dwudziestego grudnia tysiąc osiemset osiemdziesiątego pierwszego roku (pierwszego stycznia tysiąc osiemset osiemdziesiątego drugiego roku) o drugiej godzinie po południu.
-[2] Stawił się osobiście Tomasz Borys, chłop zamieszkały we wsi Nadrybie, lat czterdzieści dwa, w obecności Adama Ratki, lat czterdzieści, i Jana Łomy (?), lat czterdzieści jeden, chłopów zamieszkałych we wsi Nadrybie, i okazał nam dziecię płci żeńskiej, oświadczając, że urodziło się ono we wsi Nadrybie osiemnastego (trzydziestego) grudnia bieżącego roku o czwartej godzinie rano z jego prawej żony Marianny z domu Ratków, lat czterdzieści dwa.
-[3] Dziecięciu temu na chrzcie świętym, odprawionym dnia dzisiejszego przez księdza Henryka Kowalskiego, wikariusza, nadano imię Franciszka, a rodzicami chrzestnymi byli Józef Skoreń (?) i Marianna Borysowa.
+[2] Stawił się osobiście Tomasz Borys, chłop zamieszkały we wsi Nadrybie, lat czterdzieści dwa, w obecności Adama Ratki, lat czterdzieści, i Jana Chomy, lat czterdzieści jeden, chłopów zamieszkałych we wsi Nadrybie, i okazał nam dziecię płci żeńskiej, oświadczając, że urodziło się ono we wsi Nadrybie osiemnastego (trzydziestego) grudnia bieżącego roku o czwartej godzinie rano z jego prawej żony Marianny z domu Ratków, lat czterdzieści dwa.
+[3] Dziecięciu temu na chrzcie świętym, odprawionym dnia dzisiejszego przez księdza Henryka Kowalskiego, wikariusza, nadano imię Franciszka, a rodzicami chrzestnymi byli Józef Skoreń i Marianna Borysowa.
 [4] Akt ten oświadczającemu i świadkom przeczytany, a z powodu ich niepiśmienności przez nas podpisany.
 [5] Proboszcz parafii puchaczowskiej, prowadzący akta stanu cywilnego, ksiądz Piotr Dutkowski.

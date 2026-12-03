@@ -24,6 +24,7 @@ Each one came from reading what the record *should* say, not what is written:
 | 1844 | `Jędrzyczka` (godmother) | `Jazdżyczka` | corrected by the user on review; the shape after `J` was explained as `ę`. The surname Jazdżyk appears in 1839 |
 | 1847 | `Gmucha` (witness) | `Żmurka` | corrected by the user on review; the loop above the line is the `Ż`, and `-rka` was read as `-cha` |
 | 1816 | `Maryanny` | `Marjanny` | corrected by the user on review; the `r` merges with the `j` |
+| 1881 (ru) | `Ломы` (witness, "Łoma") | `Хомы` (= Chomy, Jan Choma) | corrected by the user on review; the capital `Х` has a loop on the left and was taken for `Л`. Russian has no `ch`: Polish `Ch-` surnames are written with `Х` |
 
 Names, numbers and archaic spellings are where errors cluster. The formula
 helps with the rest of the text, but it can't tell you a name.
@@ -118,7 +119,7 @@ Trzaskowski ("Тржес-коскій", 1878, uncertain), Paluch ("Палюха"
 Łukasz Krzychowiec (father, 1816), "z Trzaskowskich" (Ewa, 1816), Gorajewski (Andrzej, master shoemaker, 1816), Jan Tuszewski (witness, 1816).
 Tuszewski (Jan, Puchaczów, 1916), "z Borysów" (Borys), Świdorowski (Jan), Trzaskowski (Franciszek), and, uncertain: Harhol (Anna; "Hashol"?) (1916, Akt 8).
 Kościuk (Paweł, Prokop), Chwalczuk ("z Chwalczuków") and Hodun (uncertain) — 1921, Swory.
-Borys (Tomasz, Nadrybie, 1881, Russian "Борисъ"; godmother "Маріянна Борисова"), "урожденной Ратковъ" (= z Ratków) and Adam Ratka ("Ратки"), and, uncertain: Jan Łoma ("Яна Ломы") and Józef Skoreń ("Іосифъ Ско-ренъ") (1881, Akt 142); vicar Henryk Kowalski ("Генрихомъ Ковальскимъ", 1881).
+Borys (Tomasz, Nadrybie, 1881, Russian "Борисъ"; godmother "Маріянна Борисова"), "урожденной Ратковъ" (= z Ratków) and Adam Ratka ("Ратки"), Jan Choma ("Яна Хомы", first misread "Ломы": Russian writes Polish `Ch` as `Х`) and Józef Skoreń ("Іосифъ Ско-ренъ") (1881, Akt 142); vicar Henryk Kowalski ("Генрихомъ Ковальскимъ", 1881).
 Walenty ("Walety") Kowalczyk, Maryanna "z Ukalskich", Antoni Bartnicki (cooper) and Franciszek Tuszewski (1821, Akt 68).
 Priests: Tomasz Urbankiewicz (1813, 1816, 1817, 1818, 1821, 1822), Jakub Dutkowski (1842, 1844), Piotr Dutkowski (1847, 1851, 1852, 1878 as proboszcz, and still parish priest in 1881, "Ксендзъ Петръ Дутковскій"),
 Antoni Ostrowski (1897, 1901, administrator of Puchaczów parish).

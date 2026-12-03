@@ -30,7 +30,7 @@ window.TRANSCRIPTS["Franciszka_Borys_1881"] = {
   },
   {
    "k": "Świadkowie",
-   "v": "Adam Ratka (40 l.) i Jan Łoma (?) („Яна Ломы”, 41 l.), chłopi z Nadrybia"
+   "v": "Adam Ratka (40 l.) i Jan Choma („Яна Хомы”, 41 l.), chłopi z Nadrybia"
   },
   {
    "k": "Chrzest",
@@ -38,7 +38,7 @@ window.TRANSCRIPTS["Franciszka_Borys_1881"] = {
   },
   {
    "k": "Rodzice chrzestni",
-   "v": "Józef Skoreń (?) („Іосифъ Скоренъ”) i Marianna Borysowa („Маріянна Борисова”)"
+   "v": "Józef Skoreń („Іосифъ Скоренъ”) i Marianna Borysowa („Маріянна Борисова”)"
   },
   {
    "k": "Podpisał",
@@ -50,9 +50,9 @@ window.TRANSCRIPTS["Franciszka_Borys_1881"] = {
   "Pisownia pisarza zachowana: końcówki „-ого” zamiast „-аго” w liczebnikach („двадцатого”, „второго”, „восемьнадцатого”), ale „перваго”, „женскаго”, „текущаго”; „въ деревни” (zamiast „въ деревнѣ”), „четыри” (zamiast „четыре”), „что онъ рожденъ” i „воспріемниками его” (o dziewczynce), „Маріянны”, „Пухачовѣ”.",
   "„двохъ” (dwa razy, wiek ojca i matki): trzecia litera nie ma ogonka w dół jak „у” tego pisarza, więc odczytano „о” (polskie „dwóch”); może to być też „а”. Znaczenie i tak: czterdzieści dwa lata.",
   "Nazwisko panieńskie matki „Ратковъ” to dopełniacz liczby mnogiej (= z Ratków); świadek Adam „Ратки” (= Ratka) jest najpewniej jej krewnym. Nazwisko Ratka występuje w Nadrybiu już w akcie z 1839 r. (Marianna_Radko_1839: świadek Tomasz Ratka).",
-  "Niepewne odczyty: świadek „Ломы” (Łoma?): wielka litera ma pętlę po lewej i kształt „Л”, ale może to być inna litera; ojciec chrzestny „Ско-ренъ” (Skoreń?): litery czytelne, nazwisko nietypowe.",
   "W słowie „Надрыбю” w 7. wierszu ostatnie litery są poprawione przez pisarza (napisane grubiej na innych).",
-  "Na marginesie: numer strony „48.”, numer aktu „142.” i nazwa wsi „Надрыбь” (Nadrybie). U dołu skanu widać początek aktu nr 143."
+  "Na marginesie: numer strony „48.”, numer aktu „142.” i nazwa wsi „Надрыбь” (Nadrybie). U dołu skanu widać początek aktu nr 143.",
+  "Świadek „Хомы” = Jana Chomy (Jan Choma); rosyjski nie ma „ch”, więc pisarz pisze „Х”. Pierwsza litera była najpierw błędnie odczytana jako „Л” („Ломы”, Łoma). Nazwisko ojca chrzestnego „Ско-ренъ” (Skoreń) potwierdzone. Oba odczyty potwierdził użytkownik."
  ],
  "regions": [
   {
@@ -728,15 +728,14 @@ window.TRANSCRIPTS["Franciszka_Borys_1881"] = {
        "s": "2"
       },
       {
-       "t": "Ломы",
+       "t": "Хомы",
        "b": [
         377,
         414,
         116,
         46
        ],
-       "u": true,
-       "n": "Wielka litera z pętlą po lewej, kształt „Л”; odczyt nazwiska niepewny (Łoma?)",
+       "n": "Polska pisownia: Choma („Chomy”); w rosyjskim nie ma „ch”, więc pisarz pisze „Х” (odczyt potwierdzony przez użytkownika; wcześniej błędnie „Ломы”)",
        "s": "2"
       },
       {
@@ -1587,8 +1586,6 @@ window.TRANSCRIPTS["Franciszka_Borys_1881"] = {
         72,
         46
        ],
-       "u": false,
-       "n": "",
        "s": "3",
        "g": 7
       }
@@ -1605,10 +1602,9 @@ window.TRANSCRIPTS["Franciszka_Borys_1881"] = {
         99,
         46
        ],
-       "u": true,
-       "n": "Nazwisko „Скоренъ” (Skoreń?) czytelne, ale nietypowe",
        "s": "3",
-       "g": 7
+       "g": 7,
+       "n": "Skoreń (odczyt potwierdzony przez użytkownika)"
       },
       {
        "t": "и",
@@ -1957,11 +1953,11 @@ window.TRANSCRIPTS["Franciszka_Borys_1881"] = {
    },
    {
     "id": "2",
-    "text": "Stawił się osobiście Tomasz Borys, chłop zamieszkały we wsi Nadrybie, lat czterdzieści dwa, w obecności Adama Ratki, lat czterdzieści, i Jana Łomy (?), lat czterdzieści jeden, chłopów zamieszkałych we wsi Nadrybie, i okazał nam dziecię płci żeńskiej, oświadczając, że urodziło się ono we wsi Nadrybie osiemnastego (trzydziestego) grudnia bieżącego roku o czwartej godzinie rano z jego prawej żony Marianny z domu Ratków, lat czterdzieści dwa."
+    "text": "Stawił się osobiście Tomasz Borys, chłop zamieszkały we wsi Nadrybie, lat czterdzieści dwa, w obecności Adama Ratki, lat czterdzieści, i Jana Chomy, lat czterdzieści jeden, chłopów zamieszkałych we wsi Nadrybie, i okazał nam dziecię płci żeńskiej, oświadczając, że urodziło się ono we wsi Nadrybie osiemnastego (trzydziestego) grudnia bieżącego roku o czwartej godzinie rano z jego prawej żony Marianny z domu Ratków, lat czterdzieści dwa."
    },
    {
     "id": "3",
-    "text": "Dziecięciu temu na chrzcie świętym, odprawionym dnia dzisiejszego przez księdza Henryka Kowalskiego, wikariusza, nadano imię Franciszka, a rodzicami chrzestnymi byli Józef Skoreń (?) i Marianna Borysowa."
+    "text": "Dziecięciu temu na chrzcie świętym, odprawionym dnia dzisiejszego przez księdza Henryka Kowalskiego, wikariusza, nadano imię Franciszka, a rodzicami chrzestnymi byli Józef Skoreń i Marianna Borysowa."
    },
    {
     "id": "4",
