@@ -328,6 +328,11 @@ find to its table.
   the `K` is the V-like `K` of 1842 (`Krzychowca`, `Kwaśnieskich`, `Kłębukowskich`). The groom
   signed in his own, unpractised hand. The archive watermark and a red marker on the left are on
   the digital copy.
+- **Polish cursive (Agnieszka 1817):** Akt 72, Puchaczów, a small scan (974 px wide) in the hand of
+  Tomasz Urbankiewicz's scribe; lines ~32 px apart and almost level. `ow` looks like `ocw`/`auw`
+  (`Krzychowiec`, `Lisowskiego`, `Puchaczowskim`); `z` looks like `r` (`życzeniem`). The scribe
+  writes `oswiaczaiąc`/`oswiaczenia` without `d`, and `siudmego`/`siudmym`. `tools/rebox.py` tiles
+  worked; group them by the tile labels' positions in `_tiles.png`.
 - **Puchaczów / Puhaczów:** the town was also spelled "Puhaczów" (the 1829
   record writes "Puhaczowie", "z Puhaczowa"). This is a period variant, not a
   scribal error: transcribe whichever form is written.
@@ -360,3 +365,4 @@ find to its table.
 | Walenty_Grabowski_1822 | pl | banns record (second banns, 3 Feb 1822, Puchaczów), checked word by word; boxes set along each sloping line with tools/rebox.py and checked in the word gallery; groom Walenty Grabowski, journeyman weaver, 21, parents Mikołaj and Katarzyna "z Żmurków"; bride Agnieszka "Kłembukowska" (both occurrences confirmed by the user; = "z Kłembukowskich" in 1833), 19, parents Łukasz and Jadwiga "z Rychterowiczów" (uncertain); priest Tomasz Urbankiewicz; top fragment of the previous banns (bride from Nadrybie) transcribed as `prev`; reviewed by the user |
 | Franciszek_Skorniewski_1851 | pl | marriage record (Akt 16, 23 Feb 1851, Puchaczów), checked word by word; boxes set along each sloping line with tools/rebox.py and checked in the word gallery; groom Franciszek "Skórnieski", 22, widower since 19 July 1850, son of "Jędrzej" and Franciszka "z Kwaśnieskich"; bride "Maryanna Graboska", 18, daughter of Walenty and Agnieszka "z Kłębukowskich" (uncertain; "Kłembukowska" in 1822/1833); witnesses Ignacy "Krzychowiec" (63) and Mateusz "Dudzinski" (uncertain, 37); banns 9, 16 and 23 Feb; groom's own signature; priest Piotr Dutkowski; not yet reviewed by the user |
 | Andrzej_Skorniewski_1816 | pl | banns record (second banns, 4 Feb 1816, Puchaczów, nr 8), checked word by word; boxes set along each line with tools/rebox.py and checked in the word gallery; groom Andrzej "Skorniowski", farmer, 24, parents Wojciech and "Marjanny" Skorniowski; bride Franciszka "Kwaśniowska" (letters "wa" corrected by the scribe), 17, parents Kasper and Tekla Kwaśniowski; "cztyry" written for cztery; "Sprawujący", "przybitą"; priest Tomasz Urbankiewicz; readings confirmed by the user |
+| Agnieszka_Krzychowiec_1817 | pl | checked word by word; boxes set with tools/rebox.py and checked in the word gallery; Akt 72, 27 Dec 1817, Puchaczów; father Ignacy Krzychowiec, farmer and townsman, 32; mother Franciszka "z Ukalskich", 25; witnesses Szczepan Klimkiewicz ("Mieszczana") and Mikołaj "Lisowskiego" (uncertain); "oswiaczaiąc", "siudmego" as written; priest Tomasz Urbankiewicz; not yet reviewed by the user |

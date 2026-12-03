@@ -1,0 +1,63 @@
+# Source transcription file (see CLAUDE.md, "Source format").
+# Used ONCE to create documents/data/<id>.js with tools/build_document.py.
+# After that, the .js data file is the source of truth (the website edits it).
+
+@id Agnieszka_Krzychowiec_1817
+@title Agnieszka Krzychowiec — akt urodzenia nr 72 (1817)
+@image documents/images/Agnieszka_Krzychowiec_1817.jpeg
+@original 1 Agnieszka Krzychowiec1817.png
+@language pl
+@script Polish cursive (Latin script), early 19th-century orthography (long s, i for j, -ey)
+@script_pl polskie pismo odręczne (alfabet łaciński), pisownia z początku XIX w. (długie s, „i” zamiast „j”, „-ey”)
+
+@fact Typ aktu = Akt urodzenia nr 72, akta stanu cywilnego gminy Puchaczów
+@fact Data spisania aktu = 27 grudnia 1817, godz. 8:00 rano
+@fact Urzędnik = ks. Tomasz Urbankiewicz, pleban puchaczowski, urzędnik stanu cywilnego
+@fact Dziecko = Agnieszka Krzychowiec, płeć żeńska
+@fact Data urodzenia = 27 grudnia 1817, w domu ojca nr 1 w Puchaczowie
+@fact Ojciec = Ignacy Krzychowiec, rolnik i mieszczanin, 32 lata, zam. w Puchaczowie
+@fact Matka = Franciszka z Ukalskich, 25 lat
+@fact Świadkowie = Szczepan Klimkiewicz, mieszczanin, 40 lat; Mikołaj Lisowski, mieszczanin, 31 lat; obaj zam. w miasteczku Puchaczów
+@fact Podpisał = ks. Tomasz Urbankiewicz, pleban puchaczowski, urzędnik stanu cywilnego; ojciec i świadkowie pisać nie umieli
+
+@note Akt urodzenia nie wspomina o chrzcie: to akt stanu cywilnego (od 1808 r. prowadzony przez proboszcza jako urzędnika stanu cywilnego).
+@note Pisarz pisze „oswiaczaiąc” i „oswiaczenia” bez „d” (oświadczając, oświadczenia), „siudmego”/„siudmym” (siódmego, siódmym), „Siedymnastego”, „Ociec”, „iest”, „iego”, „maiącey”, „ieden”, „Woiewództwie”; transkrypcja zachowuje tę pisownię.
+@note Skan ma małą rozdzielczość, więc kropki i kreski (ż, ś, ń, ł, ę) są słabo widoczne. Gdzie ich nie widać wyraźnie, transkrypcja podaje je tak jak w formule.
+@note Matka, Franciszka z Ukalskich, nosi to samo nazwisko co świadek i ojciec chrzestny „Ukalski” z aktu Andrzeja Tuszewskiego z 1842 r. Ignacy Krzychowiec (63 lata) był świadkiem na ślubie Franciszka Skorniewskiego w 1851 r., co zgadza się z wiekiem 32 lat w 1817 r.
+@note U góry skanu widać koniec poprzedniego aktu (nr 71) z podpisem tego samego plebana, a na lewym marginesie, przy 11. wierszu, cyfrę „6” — nie są transkrybowane.
+
+@region header | Nagłówek | x=120-320
+@line y=45
+№~72.
+
+@region body | Treść aktu | x=125-925
+@line y=100
+Roku Tysiącznego Ośmset Siedymnastego dnia dwudziestego siudmego{?zapewne „siódmego”; trzecia litera wygląda na „u”} Miesiąca Grudnia
+@line y=132
+ogodzinie ósmey zrana — Przed Nami Plebanem Puchaczowskim Sprawuiącym Obowiązki
+@line y=163
+Urzędnika Stanu Cywilnego Gminy Puchaczowskiey Powiatu Chełmskiego w~Woiewództwie Lubel-
+@line y=195
+skim — Stawił się Ignacy Krzychowiec Rolnik i Mieszczanin liczący lat Trzydzieści dwa
+@line y=228
+w~Puchaczowie zamieszkały, i okazał nam Dziecie płci Żeńskiey, które się uro-
+@line y=258
+dziło wdomu iego pod Numerem pierwszym, na dniu dwudziestym siudmym{?zapewne „siódmym”; trzecia litera wygląda na „u”} Miesiąca
+@line y=290
+Grudnia roku bieżącego, oswiaczaiąc iż iest zpłodzone z~niego i Franciszki z
+@line y=322
+Ukalskich Małżonki Jego dwadzieścia pięć lat maiącey, i że życzeniem iego
+@line y=355
+iest nadać mu Imie Agnieszka — Po~uczynieniu powyższego oswiaczenia i~okazania
+@line y=385
+Dziecięcia w~przytomności Szczepana Klimkiewicza Mieszczana{?tak w rękopisie: „Mieszczana” zamiast „Mieszczanina”} liczącego lat czter-
+@line y=416
+dzieści, tudzież Mikołaia Lisowskiego{?nazwisko niepewne; „ow” jak w „Puchaczowskim”} Mieszczanina liczącego lat Trzydzieści ieden w~Mias-
+@line y=449
+teczku Puchaczowie zamieszkałych — Poczym Akt ninieyszy Urodzenia poprzeczytaniu onegoż
+@line y=477
+stawaiącym, podpisanym został przez Nas, ile że Ociec i Swiadkowie pisać nieumieią —
+@line y=506
+Xiądz{?pierwsza litera niewyraźna; „Xiądz” = Ksiądz} Tomasz Urbankiewicz Pleban Puhaczowski
+@line y=540
+Urzędnik Stanu Cywilnego

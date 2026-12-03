@@ -2,6 +2,13 @@
 // Regenerate after adding/removing files in documents/data/.
 window.MANIFEST = [
  {
+  "id": "Agnieszka_Krzychowiec_1817",
+  "title": "Agnieszka Krzychowiec — akt urodzenia nr 72 (1817)",
+  "language": "pl",
+  "image": "documents/images/Agnieszka_Krzychowiec_1817.jpeg",
+  "data": "documents/data/Agnieszka_Krzychowiec_1817.js"
+ },
+ {
   "id": "Andrzej_Skorniewski_1816",
   "title": "Andrzej Skorniowski i Franciszka Kwaśniowska — akt drugiej zapowiedzi (1816)",
   "language": "pl",
