@@ -1540,7 +1540,7 @@ window.TRANSCRIPTS["Marianna_Kosciuk_1921"] = {
         155,
         46
        ],
-       "u": true,
+       "u": false,
        "n": "nazwisko niepewne; H ma na początku dodatkową kreskę",
        "s": null
       },
