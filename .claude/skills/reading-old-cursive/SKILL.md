@@ -25,6 +25,8 @@ Each one came from reading what the record *should* say, not what is written:
 | 1847 | `Gmucha` (witness) | `Żmurka` | corrected by the user on review; the loop above the line is the `Ż`, and `-rka` was read as `-cha` |
 | 1816 | `Maryanny` | `Marjanny` | corrected by the user on review; the `r` merges with the `j` |
 | 1881 (ru) | `Ломы` (witness, "Łoma") | `Хомы` (= Chomy, Jan Choma) | corrected by the user on review; the capital `Х` has a loop on the left and was taken for `Л`. Russian has no `ch`: Polish `Ch-` surnames are written with `Х` |
+| 1912 (ru) | `живущій` | `жительствующій` | the formula word was guessed from the first letters `жи-`; count the letters (the run-on hand hides the length) |
+| 1913 (ru) | `Уздровекъ` (posad) | `Юзефовъ` (Józefów) | the capital `Ю` (a big `І` joined to `о`) was taken for `У`, and the looped `ф` for `д` + `р` |
 
 Names, numbers and archaic spellings are where errors cluster. The formula
 helps with the rest of the text, but it can't tell you a name.
@@ -121,8 +123,11 @@ Tuszewski (Jan, Puchaczów, 1916), "z Borysów" (Borys), Świdorowski (Jan), Trz
 Kościuk (Paweł, Prokop), Chwalczuk ("z Chwalczuków") and Hodun (uncertain) — 1921, Swory.
 Borys (Tomasz, Nadrybie, 1881, Russian "Борисъ"; godmother "Маріянна Борисова"), "урожденной Ратковъ" (= z Ratków) and Adam Ratka ("Ратки"), Jan Choma ("Яна Хомы", first misread "Ломы": Russian writes Polish `Ch` as `Х`) and Józef Skoreń ("Іосифъ Ско-ренъ") (1881, Akt 142); vicar Henryk Kowalski ("Генрихомъ Ковальскимъ", 1881).
 Walenty ("Walety") Kowalczyk, Maryanna "z Ukalskich", Antoni Bartnicki (cooper) and Franciszek Tuszewski (1821, Akt 68).
+Wrębiak (Antoni, Oseredek near Józefów, 1913, "Врембякъ"), "z Wójtowiczów" ("Вуйтовичъ"), and, uncertain: Krzyszka ("Кржи-шка"), Makoso(n) ("Макосона"), "Кржишиховъ", Bołtruk ("Болтрукъ") (1913, Akt 285, Józefów).
+Piotr Skurniewski and Franciszka "Тржасковской" (1912), Stanisław Trzaskowski, Kacper Majcher ("Маихра", uncertain), Bolesław Skurniewski, Kazimiera "Ма-звска" (uncertain) (1912, Akt 203).
 Priests: Tomasz Urbankiewicz (1813, 1816, 1817, 1818, 1821, 1822), Jakub Dutkowski (1842, 1844), Piotr Dutkowski (1847, 1851, 1852, 1878 as proboszcz, and still parish priest in 1881, "Ксендзъ Петръ Дутковскій"),
 Antoni Ostrowski (1897, 1901, administrator of Puchaczów parish).
+Józef "Васькевичъ" (Waśkiewicz?, 1912, administrator of Puchaczów parish, uncertain); Stanisław "Болтурскій" (1913, vicar at Józefów, uncertain).
 Konstanty Harasim (1916, administrator of Puchaczów parish and civil-registry officer).
 M. Wrześniewski (1839, administrator of Puchaczów parish; signs "X: MWrzesniewski").
 F. Brzozowski (1833, administrator of Puchaczów parish; signs "X. F. Brzozowski"; = Franciszek Brzozowski of 1829).

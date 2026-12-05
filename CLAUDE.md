@@ -399,6 +399,18 @@ find to its table.
   `Oyciec` looks like "Bycie". The inbox file was named "Antonina 1824", but the child is
   `Maryanna`; Antonina (1822) is her elder sister (same parents, same house nr 65). The first witness's
   surname (`Siudlekiego`) is uncertain.
+- **Russian cursive (Andrzej Wrębiak 1913):** Akt 285 of the posad **Józefów** (Biłgoraj deanery, not
+  Puchaczów), village Oseredek (`Осередекъ`); a large, regular hand, lines ~61 px apart and level, so the
+  automatic boxes worked except at run-together words. The capital `Ю` of `Юзефовъ` looks like a big `І`
+  joined to `о`, and `ф` is a tall loop with a descender (first read as "Уздровекъ"). The scribe underlines
+  `ш` and overlines `т`, which helps count minims. Latin-script forms are in slashes (`/Antoni Wrębiak/`,
+  `/Katarzyny z Wójtowiczów/`). The witnesses', godparents' and priest's surnames are uncertain.
+- **Russian cursive (Franciszek 1912):** Akt 203, Puchaczów, a two-page scan (3500 px wide), only Akt 203
+  (bottom right) is transcribed. A faint, fast hand with lines ~47 px apart; `т` is a tall `f`-like stroke
+  (as in 1878), `д` is `g`-like, and words run together (`неграмотныеАдминистраторъ`), so the automatic
+  boxes failed on most lines; all body lines were reset with `tools/rebox.py --set`, and the Polish
+  annotation in the margin was boxed by pixel. `жительствующій` was first misread as "живущій": count the
+  letters. A Polish margin note records the child's marriage to Helena Tuszewska (16 May 1937).
 - **Puchaczów / Puhaczów:** the town was also spelled "Puhaczów" (the 1829
   record writes "Puhaczowie", "z Puhaczowa"). This is a period variant, not a
   scribal error: transcribe whichever form is written.
@@ -441,3 +453,5 @@ find to its table.
 | Katarzyna_Kowalczyk_1821 | pl | checked word by word; boxes set with tools/rebox.py and checked in the word gallery; Akt 68, 30 Oct 1821, Puchaczów, born 29 Oct; father "Walety" (= Walenty) Kowalczyk, farmer, 22; mother Maryanna "z Ukalskich", 18; witnesses Antoni Bartnicki (cooper, 24) and Franciszek Tuszewski (farmer, 40); "Ośmsetnego"/"Ośmnaście" (or "Osim-") uncertain; priest Tomasz Urbankiewicz; not yet reviewed by the user |
 | Marianna_Kosciuk_1921 | pl | checked word by word; boxes set with tools/rebox.py and checked in the word gallery; Akt 13, 30 Jan 1921, Swory, born 22 Jan; father Paweł Kościuk, 27, farmer; mother Antonina "z Chwalczuków", 20; witnesses Franciszek Chwalczuk (26) and Prokop Kościuk (50); godparents Franciszek Chwalczuk and Anna "Hodun" (uncertain); child "Maryanna" (margin "Marjanna"); signature "Ks. A. Turek" uncertain; not yet reviewed by the user |
 | Marianna_Tuszewska_1824 | pl | checked word by word; boxes set along each sloping line with tools/rebox.py and checked in the word gallery; Akt 65, 5 Dec 1824, Puchaczów, house nr 65; inbox file named "Antonina", but the child is "Maryanna" (sister of Antonina 1822); father Maciej Tuszewski, farmer, 30; mother Jadwiga "z Skorniowskich", "dziewiętnaście" (20 in 1822); witnesses Michał "Siudlekiego" (uncertain) and Franciszek "Mistala", townsmen; "Oyciec" uncertain; signature "Woyciech Kwaśniowski" from Akt 64 at the top; priest Franciszek Brzozowski; not yet reviewed by the user |
+| Andrzej_Wrebiak_1913 | ru | checked word by word; boxes checked in the word gallery (line 8 reset with tools/rebox.py); Polish translation done; Akt 285, 17 (30) Nov 1913, posad Józefów (Biłgoraj deanery), born 11 (24) Nov in Oseredek; father Antoni Wrębiak ("Врембякъ"), 42, peasant; mother Katarzyna "z Wójtowiczów", 28; witnesses Antoni "Кржи-шка" and Kazimierz "Макосона" (both uncertain); baptised by vicar Stanisław "Болтурскимъ" (uncertain); godparents Antoni "Кржишиховъ" and Marianna "Болтрукъ" (both uncertain); dean's signature unread; not yet reviewed by the user |
+| Franciszek_Skorniewski_1912 | ru | checked word by word; boxes set with tools/rebox.py and by pixel, checked in the word gallery; Polish translation done; Akt 203, 13 (26) Dec 1912, Puchaczów, born 15 (28) Nov 1912; father Piotr Skurniewski, 35; mother Franciszka "урожденной Тржасковской", 35 (= the couple of 1897); witnesses Stanisław Trzaskowski (35) and Kasper "Маихра" (Majcher?, 30); godparents Bolesław Skurniewski and Kazimiera "Ма-звска" (uncertain); late registration "по причинѣ неявки отца"; signed by the father and priest Józef "Васькевичъ" (uncertain); margin note: married Helena Tuszewska 16 May 1937; not yet reviewed by the user |

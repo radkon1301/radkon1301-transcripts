@@ -1,0 +1,99 @@
+# Source transcription file (see CLAUDE.md, "Source format").
+# Used ONCE to create documents/data/<id>.js with tools/build_document.py.
+# After that, the .js data file is the source of truth (the website edits it).
+# Only Akt 203 (bottom of the right page) is transcribed; Akts 198–202 on the
+# same opening are left out.
+
+@id Franciszek_Skorniewski_1912
+@title Franciszek Skorniewski — akt urodzenia nr 203 (1912)
+@image documents/images/Franciszek_Skorniewski_1912.jpeg
+@original FranciszekSkornieski1912.jpg
+@language ru
+@script Russian cursive, pre-1918 orthography (ѣ, і, ъ)
+@script_pl rosyjskie pismo odręczne, pisownia sprzed 1918 r. (ѣ, і, ъ)
+
+@fact Typ aktu = Akt urodzenia nr 203 (akta stanu cywilnego parafii Puchaczów)
+@fact Data spisania aktu = 13 (26) grudnia 1912, godz. 4 po południu, osada Puchaczów
+@fact Dziecko = Franciszek Skurniewski (w akcie: „Францишекъ /Franciszek/”, na marginesie „Францишекъ Скурневскій”)
+@fact Data i miejsce urodzenia = 15 (28) listopada 1912, godz. 3 po południu, Puchaczów
+@fact Ojciec = Piotr Skurniewski („Петръ Скурневскій”), mieszczanin rolnik z Puchaczowa, lat 35
+@fact Matka = Franciszka z Trzaskowskich („Францишки урожденной Тржасковской”), lat 35
+@fact Świadkowie = Stanisław Trzaskowski („Тржасковскаго”), lat 35, i Kacper Majcher („Каспра Маихра”, niepewne), lat 30, mieszczanie rolnicy z Puchaczowa
+@fact Chrzest = 13 (26) grudnia 1912, w dniu spisania aktu (ksiądz nie jest wymieniony)
+@fact Rodzice chrzestni = Bolesław Skurniewski („Болеславъ Скурневскій”) i Kazimiera „Ма-звска” (nazwisko niepewne)
+@fact Podpisał = ks. Józef „Васькевичъ” (nazwisko niepewne), administrator parafii Puchaczów, urzędnik stanu cywilnego; akt podpisał też ojciec
+@fact Adnotacja = ślub Franciszka Skórniewskiego z Heleną Tuszewską w kościele parafii Puchaczów, 16 maja 1937
+@note Rodzice to najpewniej Piotr Skurniewski i Franciszka Trzaskowska, których akt małżeństwa z 1897 r. jest w zbiorze (Piotr_Skorniewski_1897); akt urodzenia Franciszki z 1878 r. też (Franciszka_Trzaskowska_1878). Wiek 35 lat nie zgadza się dokładnie: Piotr miał 23 lata w 1897 r. (więc ok. 38 w 1912), Franciszka urodziła się w 1878 r. (więc 34).
+@note Akt spisano prawie miesiąc po urodzeniu (15/28 listopada → 13/26 grudnia). Pisarz to wyjaśnia: „опозданіе въ списаніе сего акта послѣдовало по причинѣ неявки отца младенца” (opóźnienie nastąpiło z powodu niestawienia się ojca dziecka).
+@note Adnotacja na marginesie (po polsku, inną ręką): „Franciszek Skórniewski zawarł związek małżeński z Heleną Tuszewską w kościele parafii Puchaczów dnia 16-V-1937 r.”, z podpisem. Helena Tuszewska to najpewniej Helena urodzona w 1916 r., której akt jest w zbiorze (Helena_Tuszewska_1916).
+@note W tym piśmie „т” ma dwie postacie: jak „m” i jak wysokie „f” (tak samo w akcie z 1878 r.); „д” pisane jak „g”. Słowa często są pisane razem („неграмотныеАдминистраторъ”, „жительствующій”); w transkrypcji rozdzielone.
+@note Niepewne: nazwisko drugiego świadka „Маихра” (litery „М а и х р а”, bez widocznego daszka nad „и”; = Majcher?), nazwisko matki chrzestnej rozdzielone „Ма-” / „звска” (po „Ма-” w następnym wierszu laska, „з” z pętlą w dół, potem „в с к а”; może „Ма-зевска”?), podpis księdza „Кс. Іосифъ Васькевичъ”.
+
+@region margin | Margines | x=3150-3420
+@line y=1773
+|m1| №~203
+@line y=1823
+Пухачевъ.
+@line y=1886
+Францишекъ
+@line y=1944
+Скурневскій
+
+@region annotation | Adnotacja | x=3150-3420
+@line y=1986
+|a1| Franciszek Skór=
+@line y=2032
+niewski zawarł
+@line y=2073
+związek mał=
+@line y=2119
+żeński z Heleną
+@line y=2152
+Tuszewską w ko=
+@line y=2194
+ściele parafii
+@line y=2223
+Puchaczów
+@line y=2265
+dnia 16-V-1937 r.
+@line y=2345
+[podpis]{?Podpis pod adnotacją nieodczytany}
+
+@region body | Treść aktu | x=1810-3165
+@line y=1814
+|1| Состоялось въ посадѣ Пухачевъ тринадцатаго/двадцать шестаго Декабря тысяча
+@line y=1862
+девятьсотъ двенадцатаго года въ четыре часа пополудни |2| Явился Петръ Скур-
+@line y=1910
+невскій мѣщанинъ земледѣлецъ тридцати пяти лѣтъ жительствующій въ Пухачевѣ въ присут-
+@line y=1954
+ствіи Станислава Тржасковскаго тридцати пяти лѣтъ и Каспра Маихра{?Nazwisko niepewne: litery „М а и х р а” (= Majchra, od Majcher?); nad „и” nie widać daszka} тридцати
+@line y=2003
+лѣтъ отъ роду обоихъ мѣщанъ земледѣльцевъ жительствующихъ въ Пухачевѣ и предъявилъ
+@line y=2049
+Намъ младенца мужескаго пола объявляя что онъ родился въ Пухачевѣ пятнадцатаго/
+@line y=2095
+двадцать восьмаго Ноября текущаго года въ три часа пополудни отъ законной
+@line y=2144
+его жены Францишки урожденной Тржасковской тридцати пяти лѣтъ отъ роду
+@line y=2191
+|3| Младенцу этому при Святомъ Крещеніи совершенномъ сего числа дано имя Фран-
+@line y=2237
+цишекъ /Franciszek/ а воспріемниками его были Болеславъ Скурневскій и Казимира Ма-{?Nazwisko matki chrzestnej niepewne, zob. „звска” w następnym wierszu}
+@line y=2285
+звска.{?Niepewne: na początku laska (może „і” albo „е”), potem „з” z pętlą w dół, „в”, „с”, „к”, „а”; może „Ма-зевска”} |4| опозданіе въ списаніе сего акта послѣдовало по причинѣ неявки отца младенца
+@line y=2331
+|5| Актъ сей объявляющему и свидѣтелямъ прочитанъ Нами и Отцемъ только по-
+@line y=2378
+писанъ свидѣтели неграмотные Администраторъ Пухачевскаго Прихода содер-
+@line y=2424
+жащій Акты гражданскаго состоянія Кс.~Іосифъ~Васькевичъ{?Podpis; nazwisko niepewne: „Васькевичъ” (Waśkiewicz?)}
+
+@translation pl
+[m1] Nr 203. Puchaczów. Franciszek Skurniewski.
+[a1] Franciszek Skórniewski zawarł związek małżeński z Heleną Tuszewską w kościele parafii Puchaczów dnia 16 maja 1937 r. (podpis)
+[1] Działo się w osadzie Puchaczów trzynastego (dwudziestego szóstego) grudnia tysiąc dziewięćset dwunastego roku o czwartej godzinie po południu.
+[2] Stawił się Piotr Skurniewski, mieszczanin rolnik, lat trzydzieści pięć, zamieszkały w Puchaczowie, w obecności Stanisława Trzaskowskiego, lat trzydzieści pięć, i Kacpra Majchra (?), lat trzydzieści, obu mieszczan rolników zamieszkałych w Puchaczowie, i okazał Nam dziecię płci męskiej, oświadczając, że urodziło się ono w Puchaczowie piętnastego (dwudziestego ósmego) listopada bieżącego roku o trzeciej godzinie po południu z jego prawnej żony Franciszki z domu Trzaskowskiej, lat trzydzieści pięć.
+[3] Dziecięciu temu na chrzcie świętym, odprawionym dnia dzisiejszego, nadano imię Franciszek (Franciszek), a rodzicami chrzestnymi byli Bolesław Skurniewski i Kazimiera Ma…ska (?).
+[4] Opóźnienie w spisaniu tego aktu nastąpiło z powodu niestawienia się ojca dziecięcia.
+[5] Akt ten oświadczającemu i świadkom przeczytany, przez Nas i ojca tylko podpisany; świadkowie są niepiśmienni. Administrator parafii Puchaczów, urzędnik stanu cywilnego, ks. Józef Waśkiewicz (?).

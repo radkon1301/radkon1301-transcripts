@@ -1,0 +1,80 @@
+# Source transcription file (see CLAUDE.md, "Source format").
+# Used ONCE to create documents/data/<id>.js with tools/build_document.py.
+# After that, the .js data file is the source of truth (the website edits it).
+# Only Akt 285 is transcribed; the start of the next act at the bottom is left out.
+
+@id Andrzej_Wrebiak_1913
+@title Andrzej Wrębiak — akt urodzenia nr 285 (1913)
+@image documents/images/Andrzej_Wrebiak_1913.jpeg
+@original Andrzej Wrębiak 1913.jpg
+@language ru
+@script Russian cursive, pre-1918 orthography (ѣ, і, ъ)
+@script_pl rosyjskie pismo odręczne, pisownia sprzed 1918 r. (ѣ, і, ъ)
+
+@fact Typ aktu = Akt urodzenia nr 285 (akta stanu cywilnego parafii Józefów, dekanat biłgorajski)
+@fact Data spisania aktu = 17 (30) listopada 1913, godz. 3 po południu, osada Józefów („посадъ Юзефовъ”)
+@fact Dziecko = Andrzej Wrębiak (w akcie: „Андрей /Andrzej/”, na marginesie „Андрей Врембякъ”)
+@fact Data i miejsce urodzenia = 11 (24) listopada 1913, godz. 9 wieczorem, wieś Oseredek („Осередекъ”)
+@fact Ojciec = Antoni Wrębiak („Антонъ Врембякъ /Antoni Wrębiak/”), chłop z Oseredka, lat 42
+@fact Matka = Katarzyna z Wójtowiczów („Екатерины урожденной Вуйтовичъ /Katarzyny z Wójtowiczów/”), lat 28
+@fact Świadkowie = Antoni „Кржишка” (Krzyszka? niepewne), lat 28, i Kazimierz „Макосона” (Makoso? niepewne), lat 26, chłopi z Oseredka
+@fact Chrzest = tego samego dnia (17/30 listopada 1913), ks. Stanisław „Болтурскій” (niepewne), miejscowy wikariusz
+@fact Rodzice chrzestni = Antoni „Кржишиховъ” (niepewne) i Marianna „Болтрукъ” (Bołtruk? niepewne)
+@fact Podpisał = dziekan biłgorajski, urzędnik stanu cywilnego (podpis łacińskimi literami nieodczytany)
+@note Miejscowość aktu to „посадъ Юзефовъ” (osada Józefów, dziś Józefów w powiecie biłgorajskim); wieś „Осередекъ” to Oseredek koło Józefowa. Pierwsza litera „Ю” jest napisana jak duże „I” połączone z „o”, a „ф” ma pętlę w górę i laskę w dół.
+@note Pisarz zapisuje nawiasy jako ukośniki: „семнадцатаго/тридцатаго/ Ноября” = 17 (30) listopada, data według starego i nowego stylu (po 1900 r. różnica 13 dni). Nazwiska ojca, matki i imię dziecka są powtórzone łacińskimi literami: „/Antoni Wrębiak/”, „/Katarzyny z Wójtowiczów/”, „/Andrzej/”.
+@note Nazwiska świadków, chrzestnych i księdza są niepewne i warto je sprawdzić: pierwszy świadek „Кржи-шка” (przeniesione do następnego wiersza; litery „К р ж и” i „ш к а”, „ш” podkreślone), drugi świadek „Макосона”, chrzestny „Кржишиховъ” (po „ж” jest 5–6 laseczek, końcówka „-ховъ” albo „-ковъ”), chrzestna „Болтрукъ” (albo „Балтрокъ”), ksiądz „Болтурскимъ” (albo „Балтурскимъ”). Pisarz podkreśla „ш” i nadkreśla „т”, co pomaga liczyć laseczki.
+@note Ostatni wiersz: „зав. А. Г. Состоянія.- Деканъ Билгорайскаго Деканата” = urzędnik stanu cywilnego, dziekan dekanatu biłgorajskiego. Podpis pod aktem (łacińskimi literami, zaczyna się „K. P. Ku…”) nie został odczytany.
+
+@region margin | Margines | x=60-390
+@line y=78
+|m1| №~285
+@line y=147
+Осередекъ
+@line y=206
+Андрей
+@line y=266
+Врембякъ.
+
+@region body | Treść aktu | x=400-2075
+@line y=91
+|1| Состоялось въ посадѣ Юзефовъ семнадцатаго/тридцатаго/ Ноября
+@line y=152
+тысяча девятьсотъ тринадцатаго года. въ три часа пополудни |2| Явил-
+@line y=213
+ся лично: Антонъ Врембякъ. /Antoni Wrębiak/ сорока двухъ лѣтъ отъ
+@line y=273
+роду, крестьянинъ изъ деревни Осередекъ, въ присутствіи Антонія Кржи-{?Nazwisko niepewne: „Кржи-” + „шка” w następnym wierszu (Krzyszka?)}
+@line y=335
+шка,{?Zob. „Кржи-”: „ш” podkreślone, potem „к” i „а” (albo „о”)} двадцати восьми лѣтъ и Казимира Макосона{?Nazwisko niepewne: „Макосона”; litery po „к” nie są pewne} двадцати
+@line y=395
+шести лѣтъ отъ роду крестьянъ изъ деревни Осередекъ, и предъявилъ
+@line y=457
+Намъ младенца мужескаго пола, объявляя что онъ родился въ Осе-
+@line y=514
+редекъ, одиннадцатаго/двадцать четвёртаго/ Ноября, сего года, въ
+@line y=578
+девять часовъ, вечера, отъ законной его жены, Екатерины урожден-
+@line y=637
+ной Вуйтовичъ /Katarzyny z Wójtowiczów/ двадцати восьми лѣтъ отъ
+@line y=700
+роду. |3| Младенцу этому при Святомъ Крещеніи совершенномъ се-
+@line y=760
+го числа, Ксендзомъ Станиславомъ Болтурскимъ{?Nazwisko niepewne: „Болтурскимъ” albo „Балтурскимъ”; nad „т” kreska, jak zwykle u tego pisarza} мѣстнымъ
+@line y=821
+Викаріемъ, дано имя: Андрей /Andrzej/ а воспріемниками его
+@line y=882
+были: Антонъ Кржишиховъ,{?Nazwisko niepewne: wielka litera jak „К” z kreską w lewo, potem „р ж”, 5–6 laseczek z podkreślonym „ш”, „х” albo „к”, „о”, „въ”} и Маріанна Болтрукъ,{?Nazwisko niepewne: „Болтрукъ” (Bołtruk?) albo „Балтрокъ”} |4| Актъ сей
+@line y=944
+объявляющему и Свидѣтелямъ неграмотнымъ прочитанъ, Нами
+@line y=1005
+только подписанъ. зав. А. Г. Состоянія.- Деканъ Билгорайскаго Декана-
+@line y=1058
+та. K.~P.~Ku…{?Podpis łacińskimi literami nieodczytany; zaczyna się „K. P. Ku…”}
+
+@translation pl
+[m1] Nr 285. Oseredek. Andrzej Wrębiak.
+[1] Działo się w osadzie Józefów siedemnastego (trzydziestego) listopada tysiąc dziewięćset trzynastego roku o trzeciej godzinie po południu.
+[2] Stawił się osobiście Antoni Wrębiak (Antoni Wrębiak), lat czterdzieści dwa, chłop ze wsi Oseredek, w obecności Antoniego Krzyszki (?), lat dwadzieścia osiem, i Kazimierza Makosona (?), lat dwadzieścia sześć, chłopów ze wsi Oseredek, i okazał Nam dziecię płci męskiej, oświadczając, że urodziło się ono w Oseredku jedenastego (dwudziestego czwartego) listopada bieżącego roku o dziewiątej godzinie wieczorem z jego prawnej żony Katarzyny z domu Wójtowicz (Katarzyny z Wójtowiczów), lat dwadzieścia osiem.
+[3] Dziecięciu temu na chrzcie świętym, odprawionym dnia dzisiejszego przez księdza Stanisława Bołturskiego (?), miejscowego wikariusza, nadano imię Andrzej (Andrzej), a rodzicami chrzestnymi byli Antoni Krzyszychow (?) i Marianna Bołtruk (?).
+[4] Akt ten oświadczającemu i niepiśmiennym świadkom przeczytany, przez Nas tylko podpisany. Urzędnik stanu cywilnego, dziekan dekanatu biłgorajskiego. (podpis)

@@ -23,6 +23,13 @@ window.MANIFEST = [
   "data": "documents/data/Andrzej_Tuszewski_1842.js"
  },
  {
+  "id": "Andrzej_Wrebiak_1913",
+  "title": "Andrzej Wrębiak — akt urodzenia nr 285 (1913)",
+  "language": "ru",
+  "image": "documents/images/Andrzej_Wrebiak_1913.jpeg",
+  "data": "documents/data/Andrzej_Wrebiak_1913.js"
+ },
+ {
   "id": "Antoni_Giej_1913",
   "title": "Antoni Giej — akt urodzenia nr 8 (1913)",
   "language": "ru",
@@ -63,6 +70,13 @@ window.MANIFEST = [
   "language": "ru",
   "image": "documents/images/Franciszek_Skorniewski_1901.jpeg",
   "data": "documents/data/Franciszek_Skorniewski_1901.js"
+ },
+ {
+  "id": "Franciszek_Skorniewski_1912",
+  "title": "Franciszek Skorniewski — akt urodzenia nr 203 (1912)",
+  "language": "ru",
+  "image": "documents/images/Franciszek_Skorniewski_1912.jpeg",
+  "data": "documents/data/Franciszek_Skorniewski_1912.js"
  },
  {
   "id": "Franciszka_Borys_1881",
